@@ -1,0 +1,116 @@
+# Stufe tx_muster | Start 2026-11-29 22:32:53 | Sender: ir-rf-dmx-test10tx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-29 22:14:35 +0100 | Empfaenger: ir-rf-dmx-test10rx (ir-rf-dmx-test10rx_2026-11-28.ota.bin), ESPHome 2026.11.1, uebersetzt 2026-11-28 15:50:13 +0100 | Dauer 300 s
+2026-11-29 22:32:55.253 [I][dmxtest:071]: SENDER 13: Muster gesetzt, Nummer 134
+2026-11-29 22:32:58.250 [I][dmxtest:071]: SENDER 14: Muster gesetzt, Nummer 164
+2026-11-29 22:32:59.864 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-29 22:32:59.864 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-29 22:32:59.864 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-29 22:32:59.969 [C][dmx:223]: DMX Hub:
+2026-11-29 22:32:59.969 [C][dmx:224]:   UART: 1
+2026-11-29 22:32:59.969 [C][dmx:225]:   Mode: 1
+2026-11-29 22:32:59.969 [C][dmx:226]:   TX Pin: GPIO17
+2026-11-29 22:32:59.969 [C][dmx:227]:   RX Pin: GPIO16
+2026-11-29 22:32:59.969 [C][dmx:230]:   RTS Pin: GPIO4
+2026-11-29 22:32:59.969 [C][dmx:233]:   TX interval: 25 ms
+2026-11-29 22:33:01.301 [I][dmxtest:071]: SENDER 15: Muster gesetzt, Nummer 194
+2026-11-29 22:33:04.267 [I][dmxtest:071]: SENDER 16: Muster gesetzt, Nummer 224
+# Messfenster beginnt 2026-11-29 22:33:08.265
+2026-11-29 22:33:10.308 [I][dmxtest:071]: SENDER 18: Muster gesetzt, Nummer 28
+2026-11-29 22:33:13.294 [I][dmxtest:071]: SENDER 19: Muster gesetzt, Nummer 58
+2026-11-29 22:33:16.271 [I][dmxtest:071]: SENDER 20: Muster gesetzt, Nummer 88
+2026-11-29 22:33:19.319 [I][dmxtest:071]: SENDER 21: Muster gesetzt, Nummer 118
+2026-11-29 22:33:22.300 [I][dmxtest:071]: SENDER 22: Muster gesetzt, Nummer 148
+2026-11-29 22:33:25.275 [I][dmxtest:071]: SENDER 23: Muster gesetzt, Nummer 178
+2026-11-29 22:33:28.330 [I][dmxtest:071]: SENDER 24: Muster gesetzt, Nummer 208
+2026-11-29 22:33:31.299 [I][dmxtest:071]: SENDER 25: Muster gesetzt, Nummer 238
+2026-11-29 22:33:34.297 [I][dmxtest:071]: SENDER 26: Muster gesetzt, Nummer 12
+2026-11-29 22:33:37.354 [I][dmxtest:071]: SENDER 27: Muster gesetzt, Nummer 42
+2026-11-29 22:33:40.310 [I][dmxtest:071]: SENDER 28: Muster gesetzt, Nummer 72
+2026-11-29 22:33:43.281 [I][dmxtest:071]: SENDER 29: Muster gesetzt, Nummer 102
+2026-11-29 22:33:46.278 [I][dmxtest:071]: SENDER 30: Muster gesetzt, Nummer 132
+2026-11-29 22:33:49.321 [I][dmxtest:071]: SENDER 31: Muster gesetzt, Nummer 162
+2026-11-29 22:33:52.292 [I][dmxtest:071]: SENDER 32: Muster gesetzt, Nummer 192
+2026-11-29 22:33:55.281 [I][dmxtest:071]: SENDER 33: Muster gesetzt, Nummer 222
+2026-11-29 22:33:58.332 [I][dmxtest:071]: SENDER 34: Muster gesetzt, Nummer 252
+2026-11-29 22:34:01.308 [I][dmxtest:071]: SENDER 35: Muster gesetzt, Nummer 26
+2026-11-29 22:34:04.287 [I][dmxtest:071]: SENDER 36: Muster gesetzt, Nummer 56
+2026-11-29 22:34:07.327 [I][dmxtest:071]: SENDER 37: Muster gesetzt, Nummer 86
+2026-11-29 22:34:10.298 [I][dmxtest:071]: SENDER 38: Muster gesetzt, Nummer 116
+2026-11-29 22:34:13.291 [I][dmxtest:071]: SENDER 39: Muster gesetzt, Nummer 146
+2026-11-29 22:34:16.355 [I][dmxtest:071]: SENDER 40: Muster gesetzt, Nummer 176
+2026-11-29 22:34:19.330 [I][dmxtest:071]: SENDER 41: Muster gesetzt, Nummer 206
+2026-11-29 22:34:22.294 [I][dmxtest:071]: SENDER 42: Muster gesetzt, Nummer 236
+2026-11-29 22:34:25.297 [I][dmxtest:071]: SENDER 43: Muster gesetzt, Nummer 10
+2026-11-29 22:34:28.337 [I][dmxtest:071]: SENDER 44: Muster gesetzt, Nummer 40
+2026-11-29 22:34:31.305 [I][dmxtest:071]: SENDER 45: Muster gesetzt, Nummer 70
+2026-11-29 22:34:34.302 [I][dmxtest:071]: SENDER 46: Muster gesetzt, Nummer 100
+2026-11-29 22:34:37.347 [I][dmxtest:071]: SENDER 47: Muster gesetzt, Nummer 130
+2026-11-29 22:34:40.301 [I][dmxtest:071]: SENDER 48: Muster gesetzt, Nummer 160
+2026-11-29 22:34:43.303 [I][dmxtest:071]: SENDER 49: Muster gesetzt, Nummer 190
+2026-11-29 22:34:46.343 [I][dmxtest:071]: SENDER 50: Muster gesetzt, Nummer 220
+2026-11-29 22:34:49.312 [I][dmxtest:071]: SENDER 51: Muster gesetzt, Nummer 250
+2026-11-29 22:34:52.303 [I][dmxtest:071]: SENDER 52: Muster gesetzt, Nummer 24
+2026-11-29 22:34:55.370 [I][dmxtest:071]: SENDER 53: Muster gesetzt, Nummer 54
+2026-11-29 22:34:58.341 [I][dmxtest:071]: SENDER 54: Muster gesetzt, Nummer 84
+2026-11-29 22:35:01.312 [I][dmxtest:071]: SENDER 55: Muster gesetzt, Nummer 114
+2026-11-29 22:35:04.307 [I][dmxtest:071]: SENDER 56: Muster gesetzt, Nummer 144
+2026-11-29 22:35:07.333 [I][dmxtest:071]: SENDER 57: Muster gesetzt, Nummer 174
+2026-11-29 22:35:10.319 [I][dmxtest:071]: SENDER 58: Muster gesetzt, Nummer 204
+2026-11-29 22:35:13.312 [I][dmxtest:071]: SENDER 59: Muster gesetzt, Nummer 234
+2026-11-29 22:35:16.376 [I][dmxtest:071]: SENDER 60: Muster gesetzt, Nummer 8
+2026-11-29 22:35:19.335 [I][dmxtest:071]: SENDER 61: Muster gesetzt, Nummer 38
+2026-11-29 22:35:22.311 [I][dmxtest:071]: SENDER 62: Muster gesetzt, Nummer 68
+2026-11-29 22:35:25.372 [I][dmxtest:071]: SENDER 63: Muster gesetzt, Nummer 98
+2026-11-29 22:35:28.343 [I][dmxtest:071]: SENDER 64: Muster gesetzt, Nummer 128
+2026-11-29 22:35:31.316 [I][dmxtest:071]: SENDER 65: Muster gesetzt, Nummer 158
+2026-11-29 22:35:34.319 [I][dmxtest:071]: SENDER 66: Muster gesetzt, Nummer 188
+2026-11-29 22:35:37.353 [I][dmxtest:071]: SENDER 67: Muster gesetzt, Nummer 218
+2026-11-29 22:35:40.325 [I][dmxtest:071]: SENDER 68: Muster gesetzt, Nummer 248
+2026-11-29 22:35:43.324 [I][dmxtest:071]: SENDER 69: Muster gesetzt, Nummer 22
+2026-11-29 22:35:46.364 [I][dmxtest:071]: SENDER 70: Muster gesetzt, Nummer 52
+2026-11-29 22:35:49.333 [I][dmxtest:071]: SENDER 71: Muster gesetzt, Nummer 82
+2026-11-29 22:35:52.326 [I][dmxtest:071]: SENDER 72: Muster gesetzt, Nummer 112
+2026-11-29 22:35:55.375 [I][dmxtest:071]: SENDER 73: Muster gesetzt, Nummer 142
+2026-11-29 22:35:58.348 [I][dmxtest:071]: SENDER 74: Muster gesetzt, Nummer 172
+2026-11-29 22:36:01.343 [I][dmxtest:071]: SENDER 75: Muster gesetzt, Nummer 202
+2026-11-29 22:36:04.386 [I][dmxtest:071]: SENDER 76: Muster gesetzt, Nummer 232
+2026-11-29 22:36:07.360 [I][dmxtest:071]: SENDER 77: Muster gesetzt, Nummer 6
+2026-11-29 22:36:10.333 [I][dmxtest:071]: SENDER 78: Muster gesetzt, Nummer 36
+2026-11-29 22:36:13.383 [I][dmxtest:071]: SENDER 79: Muster gesetzt, Nummer 66
+2026-11-29 22:36:16.367 [I][dmxtest:071]: SENDER 80: Muster gesetzt, Nummer 96
+2026-11-29 22:36:19.338 [I][dmxtest:071]: SENDER 81: Muster gesetzt, Nummer 126
+2026-11-29 22:36:22.339 [I][dmxtest:071]: SENDER 82: Muster gesetzt, Nummer 156
+2026-11-29 22:36:25.378 [I][dmxtest:071]: SENDER 83: Muster gesetzt, Nummer 186
+2026-11-29 22:36:28.348 [I][dmxtest:071]: SENDER 84: Muster gesetzt, Nummer 216
+2026-11-29 22:36:31.342 [I][dmxtest:071]: SENDER 85: Muster gesetzt, Nummer 246
+2026-11-29 22:36:34.396 [I][dmxtest:071]: SENDER 86: Muster gesetzt, Nummer 20
+2026-11-29 22:36:37.344 [I][dmxtest:071]: SENDER 87: Muster gesetzt, Nummer 50
+2026-11-29 22:36:40.344 [I][dmxtest:071]: SENDER 88: Muster gesetzt, Nummer 80
+2026-11-29 22:36:43.402 [I][dmxtest:071]: SENDER 89: Muster gesetzt, Nummer 110
+2026-11-29 22:36:46.371 [I][dmxtest:071]: SENDER 90: Muster gesetzt, Nummer 140
+2026-11-29 22:36:49.349 [I][dmxtest:071]: SENDER 91: Muster gesetzt, Nummer 170
+2026-11-29 22:36:52.348 [I][dmxtest:071]: SENDER 92: Muster gesetzt, Nummer 200
+2026-11-29 22:36:55.383 [I][dmxtest:071]: SENDER 93: Muster gesetzt, Nummer 230
+2026-11-29 22:36:58.357 [I][dmxtest:071]: SENDER 94: Muster gesetzt, Nummer 4
+2026-11-29 22:37:01.354 [I][dmxtest:071]: SENDER 95: Muster gesetzt, Nummer 34
+2026-11-29 22:37:04.396 [I][dmxtest:071]: SENDER 96: Muster gesetzt, Nummer 64
+2026-11-29 22:37:07.363 [I][dmxtest:071]: SENDER 97: Muster gesetzt, Nummer 94
+2026-11-29 22:37:10.361 [I][dmxtest:071]: SENDER 98: Muster gesetzt, Nummer 124
+2026-11-29 22:37:13.405 [I][dmxtest:071]: SENDER 99: Muster gesetzt, Nummer 154
+2026-11-29 22:37:16.376 [I][dmxtest:071]: SENDER 100: Muster gesetzt, Nummer 184
+2026-11-29 22:37:19.364 [I][dmxtest:071]: SENDER 101: Muster gesetzt, Nummer 214
+2026-11-29 22:37:22.416 [I][dmxtest:071]: SENDER 102: Muster gesetzt, Nummer 244
+2026-11-29 22:37:27.843 [I][dmxtest:071]: SENDER 103: Muster gesetzt, Nummer 18
+2026-11-29 22:37:28.483 [I][dmxtest:071]: SENDER 104: Muster gesetzt, Nummer 48
+2026-11-29 22:37:31.739 [I][dmxtest:071]: SENDER 105: Muster gesetzt, Nummer 78
+2026-11-29 22:37:34.381 [I][dmxtest:071]: SENDER 106: Muster gesetzt, Nummer 108
+2026-11-29 22:37:37.368 [I][dmxtest:071]: SENDER 107: Muster gesetzt, Nummer 138
+2026-11-29 22:37:40.366 [I][dmxtest:071]: SENDER 108: Muster gesetzt, Nummer 168
+2026-11-29 22:37:43.407 [I][dmxtest:071]: SENDER 109: Muster gesetzt, Nummer 198
+2026-11-29 22:37:46.381 [I][dmxtest:071]: SENDER 110: Muster gesetzt, Nummer 228
+2026-11-29 22:37:49.371 [I][dmxtest:071]: SENDER 111: Muster gesetzt, Nummer 2
+2026-11-29 22:37:52.419 [I][dmxtest:071]: SENDER 112: Muster gesetzt, Nummer 32
+2026-11-29 22:37:55.389 [I][dmxtest:071]: SENDER 113: Muster gesetzt, Nummer 62
+2026-11-29 22:37:58.373 [I][dmxtest:071]: SENDER 114: Muster gesetzt, Nummer 92
+2026-11-29 22:38:01.414 [I][dmxtest:071]: SENDER 115: Muster gesetzt, Nummer 122
+2026-11-29 22:38:04.400 [I][dmxtest:071]: SENDER 116: Muster gesetzt, Nummer 152
+2026-11-29 22:38:07.390 [I][dmxtest:071]: SENDER 117: Muster gesetzt, Nummer 182

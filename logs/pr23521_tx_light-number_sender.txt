@@ -1,0 +1,176 @@
+# Stufe tx_licht_zahl | Start 2026-11-29 22:38:56 | Sender: ir-rf-dmx-test12tx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-29 22:17:23 +0100 | Empfaenger: ir-rf-dmx-test12rx (ir-rf-dmx-test12rx_2026-11-28.ota.bin), ESPHome 2026.11.1, uebersetzt 2026-11-28 16:40:54 +0100 | Dauer 150 s
+2026-11-29 22:38:58.984 [I][dmxtest:125]: SCHRITT 11: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:38:58.985 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:38:58.985 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:38:58.985 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:39:02.941 [I][dmxtest:125]: SCHRITT 12: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:39:02.941 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:39:02.941 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:39:02.941 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:39:03.045 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-29 22:39:03.045 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-29 22:39:03.045 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-29 22:39:03.198 [C][dmx:223]: DMX Hub:
+2026-11-29 22:39:03.198 [C][dmx:224]:   UART: 1
+2026-11-29 22:39:03.198 [C][dmx:225]:   Mode: 1
+2026-11-29 22:39:03.198 [C][dmx:226]:   TX Pin: GPIO17
+2026-11-29 22:39:03.198 [C][dmx:227]:   RX Pin: GPIO16
+2026-11-29 22:39:03.198 [C][dmx:230]:   RTS Pin: GPIO4
+2026-11-29 22:39:03.198 [C][dmx:233]:   TX interval: 25 ms
+2026-11-29 22:39:06.941 [I][dmxtest:125]: SCHRITT 13: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:39:06.941 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:39:06.941 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:39:06.941 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+# Messfenster beginnt 2026-11-29 22:39:09.967
+2026-11-29 22:39:10.972 [I][dmxtest:125]: SCHRITT 14: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:39:10.972 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:39:10.972 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:39:10.972 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:39:14.957 [I][dmxtest:125]: SCHRITT 15: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:39:14.957 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:39:14.957 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:39:14.957 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:39:18.960 [I][dmxtest:125]: SCHRITT 16: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:39:18.960 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:39:18.960 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:39:18.960 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:39:22.948 [I][dmxtest:125]: SCHRITT 17: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:39:22.948 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:39:22.948 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:39:22.948 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:39:27.065 [I][dmxtest:125]: SCHRITT 18: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:39:27.065 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:39:27.065 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:39:27.065 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:39:31.037 [I][dmxtest:125]: SCHRITT 19: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:39:31.037 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:39:31.037 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:39:31.037 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:39:34.941 [I][dmxtest:125]: SCHRITT 20: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:39:34.941 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:39:34.941 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:39:34.941 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:39:38.951 [I][dmxtest:125]: SCHRITT 21: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:39:38.951 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:39:38.951 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:39:38.951 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:39:42.969 [I][dmxtest:125]: SCHRITT 22: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:39:42.969 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:39:42.969 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:39:42.970 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:39:47.008 [I][dmxtest:125]: SCHRITT 23: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:39:47.008 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:39:47.008 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:39:47.008 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:39:51.002 [I][dmxtest:125]: SCHRITT 24: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:39:51.002 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:39:51.002 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:39:51.002 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:39:55.203 [I][dmxtest:125]: SCHRITT 25: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:39:55.203 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:39:55.203 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:39:55.204 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:39:58.993 [I][dmxtest:125]: SCHRITT 26: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:39:58.993 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:39:58.993 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:39:58.994 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:40:02.945 [I][dmxtest:125]: SCHRITT 27: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:40:02.945 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:40:02.945 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:40:02.945 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:40:06.950 [I][dmxtest:125]: SCHRITT 28: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:40:06.950 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:40:06.950 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:40:06.950 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:40:10.944 [I][dmxtest:125]: SCHRITT 29: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:40:10.944 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:40:10.944 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:40:10.944 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:40:15.017 [I][dmxtest:125]: SCHRITT 30: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:40:15.017 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:40:15.017 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:40:15.017 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:40:18.960 [I][dmxtest:125]: SCHRITT 31: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:40:18.960 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:40:18.960 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:40:18.960 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:40:22.952 [I][dmxtest:125]: SCHRITT 32: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:40:22.952 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:40:22.952 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:40:22.952 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:40:26.974 [I][dmxtest:125]: SCHRITT 33: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:40:26.974 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:40:26.974 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:40:26.974 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:40:30.946 [I][dmxtest:125]: SCHRITT 34: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:40:30.946 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:40:30.946 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:40:30.946 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:40:34.948 [I][dmxtest:125]: SCHRITT 35: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:40:34.948 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:40:34.948 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:40:34.948 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:40:39.240 [I][dmxtest:125]: SCHRITT 36: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:40:39.240 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:40:39.240 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:40:39.240 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:40:42.969 [I][dmxtest:125]: SCHRITT 37: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:40:42.969 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:40:42.969 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:40:42.969 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:40:47.132 [I][dmxtest:125]: SCHRITT 38: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:40:47.133 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:40:47.133 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:40:47.133 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:40:51.020 [I][dmxtest:125]: SCHRITT 39: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:40:51.020 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:40:51.020 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:40:51.020 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:40:55.007 [I][dmxtest:125]: SCHRITT 40: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:40:55.007 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:40:55.007 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:40:55.007 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:40:59.001 [I][dmxtest:125]: SCHRITT 41: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:40:59.001 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:40:59.001 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:40:59.001 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:41:02.969 [I][dmxtest:125]: SCHRITT 42: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:41:02.969 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:41:02.969 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:41:02.969 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:41:06.956 [I][dmxtest:125]: SCHRITT 43: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:41:06.956 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:41:06.956 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:41:06.956 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:41:10.974 [I][dmxtest:125]: SCHRITT 44: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:41:10.974 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:41:10.974 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:41:10.974 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:41:14.942 [I][dmxtest:125]: SCHRITT 45: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:41:14.942 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:41:14.942 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:41:14.942 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:41:19.081 [I][dmxtest:125]: SCHRITT 46: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:41:19.081 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:41:19.081 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:41:19.081 [I][dmx:302]: Light write: type=1 values=255,0,0,0
+2026-11-29 22:41:22.971 [I][dmxtest:125]: SCHRITT 47: k7=1 k30=128 k50=0 255 128 k60=255 255 255 255
+2026-11-29 22:41:22.971 [I][dmx:302]: Light write: type=0 values=128,0,0,0
+2026-11-29 22:41:22.971 [I][dmx:302]: Light write: type=2 values=255,255,255,255
+2026-11-29 22:41:22.971 [I][dmx:302]: Light write: type=1 values=0,255,128,0
+2026-11-29 22:41:26.962 [I][dmxtest:125]: SCHRITT 48: k7=127 k30=51 k50=128 128 128 k60=128 128 128 128
+2026-11-29 22:41:26.962 [I][dmx:302]: Light write: type=0 values=51,0,0,0
+2026-11-29 22:41:26.962 [I][dmx:302]: Light write: type=2 values=128,128,128,128
+2026-11-29 22:41:26.962 [I][dmx:302]: Light write: type=1 values=128,128,128,0
+2026-11-29 22:41:30.946 [I][dmxtest:125]: SCHRITT 49: k7=255 k30=0 k50=51 204 0 k60=0 0 255 0
+2026-11-29 22:41:30.946 [I][dmx:302]: Light write: type=0 values=0,0,0,0
+2026-11-29 22:41:30.946 [I][dmx:302]: Light write: type=2 values=0,0,255,0
+2026-11-29 22:41:30.946 [I][dmx:302]: Light write: type=1 values=51,204,0,0
+2026-11-29 22:41:34.942 [I][dmxtest:125]: SCHRITT 50: k7=200 k30=204 k50=0 0 255 k60=0 255 0 255
+2026-11-29 22:41:34.942 [I][dmx:302]: Light write: type=0 values=204,0,0,0
+2026-11-29 22:41:34.942 [I][dmx:302]: Light write: type=2 values=0,255,0,255
+2026-11-29 22:41:34.942 [I][dmx:302]: Light write: type=1 values=0,0,255,0
+2026-11-29 22:41:38.957 [I][dmxtest:125]: SCHRITT 51: k7=0 k30=255 k50=255 0 0 k60=255 0 0 0
+2026-11-29 22:41:38.957 [I][dmx:302]: Light write: type=0 values=255,0,0,0
+2026-11-29 22:41:38.957 [I][dmx:302]: Light write: type=2 values=255,0,0,0
+2026-11-29 22:41:38.957 [I][dmx:302]: Light write: type=1 values=255,0,0,0
