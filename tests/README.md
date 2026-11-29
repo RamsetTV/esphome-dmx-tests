@@ -20,6 +20,10 @@ The comments in the files are in English. **The log strings and identifiers are 
 | `dmx512_rx` receiving, stress sender | `ir-rf-dmx-test5` | `ir-rf-dmx-test4` | `dmx512_rx_stress-sender.txt` |
 | same, plus forced flash writes every second | `ir-rf-dmx-test5` | `ir-rf-dmx-test8b` | `dmx512_rx_stress-sender_flash-stress.txt` |
 | `dmx512_rx` receiving, steady sender | `ir-rf-dmx-test11tx` | `ir-rf-dmx-test4` | `dmx512_rx_steady-sender.txt` |
+| Retest, component of #23521 receiving, steady sender | `ir-rf-dmx-test11tx` | `ir-rf-dmx-test6_pr23521` | `pr23521_rx_steady-sender.txt` |
+| Retest, component of #23521 receiving, stress sender | `ir-rf-dmx-test5_wifi` | `ir-rf-dmx-test6_pr23521` | `pr23521_rx_stress-sender.txt`, `pr23521_rx_stress-sender_sender.txt` |
+| Retest, component of #23521 sending a pattern through `set_slots()` | `ir-rf-dmx-test10tx_pr23521` | `ir-rf-dmx-test10rx` | `pr23521_tx_pattern_sender.txt`, `pr23521_tx_pattern_receiver.txt` |
+| Retest, component of #23521 sending through its light and number platforms | `ir-rf-dmx-test12tx_pr23521` | `ir-rf-dmx-test12rx` | `pr23521_tx_light-number_sender.txt`, `pr23521_tx_light-number_receiver.txt` |
 
 The first line of most logs contains the stage of the test runner (`Stufe`), the firmware image and the start time. Image names with a letter suffix (`test4c`, `test6b`, `test8c`) are later builds of the same YAML file.
 
@@ -40,6 +44,7 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
 1. Copy `secrets.yaml.example` to `secrets.yaml` and enter the WiFi name and password.
 2. `dmx512_rx` is taken from `../components`.
 3. The files that use the PR component expect it in `components_commit/dmx`, `components_commit_diag/dmx` and `components_commit_diag2/dmx` next to the YAML files. These folders are not part of this repository. See `../pr22528_local_changes/README.md`.
+4. The files of the retest (`*_pr23521.yaml`, `ir-rf-dmx-test5_wifi.yaml`) need no local copy. They were built with ESPHome installed from the branch of pull request #23521 (`pip install git+https://github.com/KoenBreeman/ESPHome_fork@65ab3a4e3d69d5ee4ad0b12902473b3749ce2cc4`). `dmx512_rx` does not compile with ESP-IDF 6.1.1 because it includes `soc/uart_periph.h`. The two checking receivers were therefore used as built on 2026-11-28.
 
 **Warning:** The senders write all slots, including slot 1. Do not run them while real DMX fixtures are connected to the line.
 
@@ -80,5 +85,6 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
 | `Anfang gegen gemeldete Groesse: gleich / kleiner / groesser` | length of the new leading part compared with the reported packet size: equal / smaller / larger |
 | `SENDER n: Muster gesetzt, Nummer k` | sender line: pattern number k was written with `set_slots()` |
 | `SENDER: N Rahmen gesendet (x je s)` | frames sent (per second) |
+| `SENDER: Betriebsart n (.. Kanaele, Rahmen an Rahmen), seit s s` | stress sender with WiFi: current mode n (slots per frame; `Rahmen an Rahmen` = frames back to back, `Pause` = pause between frames), s seconds in this mode |
 | `SCHRITT n: k7=.. k30=.. k50=.. k60=..` | step n of the light/number test: expected values of slot 7, slot 30, slots 50-52, slots 60-63 |
 | `WERTE: ... Kanaele N \| k7=.. ...` | values that the receiver sees on those slots; `Rahmen` = frames received so far |
