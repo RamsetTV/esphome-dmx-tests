@@ -1,0 +1,60 @@
+--- a/components/dmx/dmx.h
++++ b/components/dmx/dmx.h
+@@ -88,6 +88,20 @@
+ static constexpr size_t DMX_DYNAMIC_SENSOR_COUNT = 0;
+ #endif
+ 
++// DIAGNOSE (nur fuer den lokalen Test, nicht Teil des Antrags): was dmx_receive je Aufruf meldet
++struct DmxCommitDiag {
++  uint32_t aufrufe = 0;          // Aufrufe von dmx_receive in loop()
++  uint32_t empfangen = 0;        // davon mit Rueckgabe > 0
++  uint32_t groesse[5] = {0, 0, 0, 0, 0};   // packet.size == 513 / 201 / 25 / 14 / anders
++  uint32_t min_g = 0xFFFF, max_g = 0;
++  uint32_t err_ok = 0, err_kurz = 0, err_andere = 0;
++  uint32_t sc_fremd = 0, rdm = 0;
++  uint32_t rueckgabe_ungleich = 0;   // Rueckgabewert von dmx_receive != packet.size
++  uint32_t letzte_groesse = 0;       // packet.size des zuletzt uebernommenen Pakets
++  uint32_t schleife_max_ms = 0, schleife_summe_ms = 0, schleife_n = 0, schleife_letzte = 0;
++};
++inline DmxCommitDiag dmx_commit_diag;
++
+ namespace esphome::dmx {
+ 
+ enum class DMXMode : uint8_t {
+--- a/components/dmx/dmx.cpp
++++ b/components/dmx/dmx.cpp
+@@ -323,7 +323,33 @@
+   if (this->mode_ == DMXMode::DMX_MODE_RX) {
+     dmx_packet_t packet{};
+ 
+-    const size_t received_size = dmx_receive(this->dmx_port_, &packet, 1);
++    const size_t received_size = dmx_receive(this->dmx_port_, &packet, 30);  // VERSUCH: 30 statt 1 Tick Wartezeit
++    {  // DIAGNOSE, aendert das Verhalten nicht
++      DmxCommitDiag &g = dmx_commit_diag;
++      g.aufrufe++;
++      const uint32_t t = millis();
++      if (g.schleife_letzte != 0) {
++        const uint32_t dt = t - g.schleife_letzte;
++        g.schleife_summe_ms += dt;
++        g.schleife_n++;
++        if (dt > g.schleife_max_ms) g.schleife_max_ms = dt;
++      }
++      g.schleife_letzte = t;
++      if (received_size > 0) {
++        g.empfangen++;
++        const uint32_t ps = (uint32_t) packet.size;
++        g.groesse[ps == 513 ? 0 : ps == 201 ? 1 : ps == 25 ? 2 : ps == 14 ? 3 : 4]++;
++        if (ps < g.min_g) g.min_g = ps;
++        if (ps > g.max_g) g.max_g = ps;
++        if (packet.err == DMX_OK) g.err_ok++;
++        else if (packet.err == DMX_ERR_NOT_ENOUGH_SLOTS) g.err_kurz++;
++        else g.err_andere++;
++        if (packet.sc != 0) g.sc_fremd++;
++        if (packet.is_rdm) g.rdm++;
++        if (received_size != packet.size) g.rueckgabe_ungleich++;
++        g.letzte_groesse = ps;
++      }
++    }
+ 
+     if (received_size > 0) {
+       // Handle valid RDM packets immediately.
