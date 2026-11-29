@@ -1,8 +1,67 @@
-# Test report for ESPHome pull request #22528 (DMX send and receive)
+# Test reports for the ESPHome DMX component (pull requests #22528 and #23521)
 
-This report describes the status on 2026-11-28. Pull request: <https://github.com/esphome/esphome/pull/22528>
+Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed on 2026-11-29. Its author split it into [#23521](https://github.com/esphome/esphome/pull/23521) (send, receive, light, number, sensor) and [#23522](https://github.com/esphome/esphome/pull/23522) (RDM). I repeated my tests with #23521 the same evening. That retest comes first. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
 
 All numbers come from the logs in [`logs/`](logs/). The firmware that produced each log is listed in [`tests/README.md`](tests/README.md).
+
+## Retest of pull request #23521 (2026-11-29)
+
+The receive problem described in section 4.3 no longer occurs. With the stress sender, 4 of 5,516 samples were incomplete. On 2026-11-28 it was 14,343 of 25,304. Sending worked without errors again. There was no crash, no restart and no warning from the component.
+
+### What was tested
+
+| Item | Value |
+|---|---|
+| Component | unchanged, branch `dmx-core` of the pull request, commit `65ab3a4e` |
+| Software | ESPHome 2026.12.0-dev installed from that branch, ESP-IDF 6.1.1, esp_dmx at commit `56a9ba4e` |
+| Hardware | the same two boards as in section 2, connected with one DMX cable and terminated at both ends |
+| My senders and receivers | The steady sender and the two checking receivers are the binaries of 2026-11-28 (ESPHome 2026.11.1). The stress sender was rebuilt with WiFi so that it can be updated over the air. |
+
+Later commits up to `5598f622` do not change `dmx.cpp` or `dmx.h`. They change the validation and let the number platform publish its state. I did not test them separately.
+
+The component was not modified this time. The diagnostic counters of section 4.3 (packet sizes, loop interval) are therefore not available for these runs.
+
+### Receiving (`mode: rx`)
+
+| Sender | Duration | Samples | complete | leading part new, rest older |
+|---|---|---|---|---|
+| steady sender, 512 slots, 28.7 frames/s | 240 s | 3,275 | 3,275 | 0 |
+| stress sender | 10 min | 5,516 | 5,512 | 4 |
+
+Of the 5,512 complete samples, 1,754 had 512 slots, 381 had 200, 1,660 had 24 and 1,717 had 13. Slot 2 matched slot 1 in every sample.
+
+Three of the four incomplete samples fall into the second in which the sender changed its mode (twice from 13 to 512 slots, once from 24 to 200). The fourth happened in the first seconds after the receiver had started. While the sender stayed in one mode, every sample was complete.
+
+The main loop sees fewer packets than before, about 9 per second in the stress run instead of about 42. The rate depends on the sender mode:
+
+| Sender mode | Frames per second sent | Samples per second |
+|---|---|---|
+| 512 slots, back to back | 39.4 | 3.6 |
+| 512 slots, 3 ms pause | 28.7 | 10.2 |
+| 24 slots, back to back | 676 | 12.1 |
+| 200 slots, back to back | 96.0 | 3.0 |
+| 13 slots, 30 ms pause | 30.9 | 14.3 |
+
+A sample is counted whenever slot 1 shows a new frame number in the main loop. With the steady sender the rate is 12 per second, the same as on 2026-11-28. I did not look into why frames that are sent back to back arrive less often.
+
+### Sending (`mode: tx`)
+
+| Test | Duration | Result |
+|---|---|---|
+| Pattern written with `set_slots(1, buf, 512)`, a new pattern every 100 ms, the receiver checks every frame | about 5 min | 10,405 frames of 512 slots, 0 faulty, no pattern number skipped, 32.3 to 32.7 frames/s, no warning |
+| Light platform (dimmer, rgb, rgbw) and number platform, a new set of values every 4 s | about 160 s | 41 steps, every set of values arrived correctly and in the right order, 31.2 frames/s |
+
+`dmx_wait_sent` never returned false.
+
+In the light and number test the receiver reports the slots once per second. 138 of 162 reports matched one of the five sets of values exactly. The other 24 were taken at a step change and show the new number value together with the old light values. My test firmware sets the three lights and the number in the same lambda. The log of the sender shows the `Light write` lines after the line of my lambda, so the number reaches the DMX buffer first and the lights follow a moment later. A frame that is sent in between carries both. No report contained a value that was not part of the test. On 2026-11-28 this did not show (146 of 146).
+
+The line `Light write: type=... values=...` is still logged at level INFO for every light change, 123 times in this run.
+
+### Not covered by the retest
+
+- RDM. It is now in pull request #23522.
+- The sensor platform, entities in Home Assistant and the other points listed in section 6.
+- A released ESPHome version. All firmware that contains the component was built on the branch of the pull request.
 
 ## 1. Summary
 
@@ -151,13 +210,14 @@ These values show the following:
 - The tested version is an adapted copy. See section 2.
 - The receive component `dmx512_rx`, the test firmware, the check programs and the evaluation were created with AI assistance, to make the test procedure faster. The values are plausible to me, and I followed the log output while the tests were running. I therefore have no doubts about their correctness.
 - The stress sender is an extreme test case and **not** a typical DMX signal. I used it because I wanted to be certain.
+- The retest of 2026-11-29 was prepared, run and evaluated with AI assistance as well. The runs were automated. I set up the boards and the wiring beforehand.
 
 ## 8. Contents of this repository
 
 - [`components/dmx512_rx/`](components/dmx512_rx/) – my receive component
-- [`tests/`](tests/) – all test configurations and check programs (senders, receivers, sample checker)
-- [`pr22528_local_changes/`](pr22528_local_changes/) – the two diagnostic patches
-- [`logs/`](logs/) – the logs of all runs named above
+- [`tests/`](tests/) – all test configurations and check programs (senders, receivers, sample checker). The files ending in `_pr23521` and `ir-rf-dmx-test5_wifi.yaml` belong to the retest.
+- [`pr22528_local_changes/`](pr22528_local_changes/) – the two diagnostic patches (used for #22528 only)
+- [`logs/`](logs/) – the logs of all runs named above. The logs of the retest start with `pr23521_`.
 
 The comments in the files are in English. The log lines and identifiers are in German, as they were recorded. A glossary is at the end of [`tests/README.md`](tests/README.md).
 
