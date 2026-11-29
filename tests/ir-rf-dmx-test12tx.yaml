@@ -1,0 +1,128 @@
+# =====================================================================
+#  Test firmware 12tx - SENDER using the `dmx` component from ESPHome PR #22528 (mode: tx):
+#  test of the LIGHT and NUMBER platforms of PR #22528 (local copy as in test firmware 6).
+#  A new step every 4 s: dimmer (slot 30), RGB (50-52), RGBW (60-63), number (slot 7).
+#  The line "[dmxtest] SCHRITT n: ..." gives the expected DMX values; the receiver (test firmware 12rx)
+#  reports every second what arrives on these slots. Gamma 1.0 and transition 0 s so that the values are exact.
+# =====================================================================
+
+esphome:
+  name: ir-rf-dmx-test12tx
+  friendly_name: IR-RF DMX-Test 12 Sender Licht und Zahl (Commit)
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_commit
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  logs:
+    light: INFO
+    number: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+light:
+  - platform: dmx
+    id: l_dim
+    name: "DMX Dimmer"
+    dmx_id: dmx_bus
+    first_channel: 30
+    type: dimmer
+    gamma_correct: 1.0
+    default_transition_length: 0s
+    restore_mode: ALWAYS_OFF
+  - platform: dmx
+    id: l_rgb
+    name: "DMX RGB"
+    dmx_id: dmx_bus
+    first_channel: 50
+    type: rgb
+    gamma_correct: 1.0
+    default_transition_length: 0s
+    restore_mode: ALWAYS_OFF
+  - platform: dmx
+    id: l_rgbw
+    name: "DMX RGBW"
+    dmx_id: dmx_bus
+    first_channel: 60
+    type: rgbw
+    gamma_correct: 1.0
+    default_transition_length: 0s
+    restore_mode: ALWAYS_OFF
+
+number:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channels:
+      - channel: 7
+        id: n_7
+        name: "DMX Out 7"
+
+interval:
+  - interval: 4s
+    then:
+      - lambda: |-
+          static uint32_t n = 0;
+          // Steps: dimmer brightness | RGB (r, g, b, brightness) | RGBW (r, g, b, w, brightness) | number
+          static const float DIM[5] = {1.0f, 0.5f, 0.2f, 0.0f, 0.8f};
+          static const float RGB[5][4] = {{1, 0, 0, 1.0f}, {0, 1, 0.5f, 1.0f}, {1, 1, 1, 0.5f}, {0.25f, 1, 0, 0.8f}, {0, 0, 1, 1.0f}};
+          static const float RGBW[5][5] = {{1, 0, 0, 0, 1.0f}, {1, 1, 1, 1, 1.0f}, {1, 1, 1, 1, 0.5f}, {0, 0, 1, 0, 1.0f}, {0, 1, 0, 1, 1.0f}};
+          static const float ZAHL[5] = {0, 1, 127, 255, 200};
+          const int k = n % 5;
+          n++;
+          {
+            auto c = id(l_dim).make_call();
+            c.set_transition_length(0);
+            if (DIM[k] > 0) { c.set_state(true); c.set_brightness(DIM[k]); } else { c.set_state(false); }
+            c.perform();
+          }
+          {
+            auto c = id(l_rgb).make_call();
+            c.set_transition_length(0);
+            c.set_state(true); c.set_brightness(RGB[k][3]); c.set_rgb(RGB[k][0], RGB[k][1], RGB[k][2]);
+            c.perform();
+          }
+          {
+            auto c = id(l_rgbw).make_call();
+            c.set_transition_length(0);
+            c.set_state(true); c.set_brightness(RGBW[k][4]); c.set_rgb(RGBW[k][0], RGBW[k][1], RGBW[k][2]); c.set_white(RGBW[k][3]);
+            c.perform();
+          }
+          {
+            auto c = id(n_7).make_call();
+            c.set_value(ZAHL[k]);
+            c.perform();
+          }
+          auto w = [](float x) { return (unsigned) lroundf(x * 255.0f); };
+          ESP_LOGI("dmxtest", "SCHRITT %u: k7=%u k30=%u k50=%u %u %u k60=%u %u %u %u", (unsigned) n, (unsigned) ZAHL[k], w(DIM[k]),
+                   w(RGB[k][0] * RGB[k][3]), w(RGB[k][1] * RGB[k][3]), w(RGB[k][2] * RGB[k][3]),
+                   w(RGBW[k][0] * RGBW[k][4]), w(RGBW[k][1] * RGBW[k][4]), w(RGBW[k][2] * RGBW[k][4]), w(RGBW[k][3] * RGBW[k][4]));

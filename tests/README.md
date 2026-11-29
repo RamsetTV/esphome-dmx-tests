@@ -1,0 +1,84 @@
+# Test firmware and how the logs were produced
+
+All tests ran on two identical boards (classic ESP32 DevKit, isolated RS-485 transceiver ISO3082, DE and /RE connected together to GPIO4, RX on GPIO16, TX on GPIO17, UART 1). The boards were connected with one DMX cable (1 m, 120 Ω termination on both boards). The software was ESPHome 2026.11.1, with ESP-IDF 5.5.6.
+
+The comments in the files are in English. **The log strings and identifiers are in German.** They were left as recorded, so that the logs match the firmware that produced them. A glossary is at the end of this page.
+
+## Which firmware produced which log
+
+| Test | Sender board | Receiver board | Log file(s) in `../logs` |
+|---|---|---|---|
+| PR component receiving, stress sender, `rdm: false` | `ir-rf-dmx-test5` | `ir-rf-dmx-test6` | `pr22528_rx_stress-sender_rdm-off.txt` |
+| same, `rdm: true` | `ir-rf-dmx-test5` | `ir-rf-dmx-test9a` | `pr22528_rx_stress-sender_rdm-on.txt` |
+| same, with counters | `ir-rf-dmx-test5` | `ir-rf-dmx-test7` | `pr22528_rx_stress-sender_diag.txt` |
+| same, with counters, no Bluetooth | `ir-rf-dmx-test5` | `ir-rf-dmx-test9b` | `pr22528_rx_stress-sender_diag_no-bluetooth.txt` |
+| same, with counters, `dmx_receive` waits 30 ticks | `ir-rf-dmx-test5` | `ir-rf-dmx-test9c` | `pr22528_rx_stress-sender_diag_wait-30-ticks.txt` |
+| PR component receiving, steady sender, with counters | `ir-rf-dmx-test11tx` | `ir-rf-dmx-test7` | `pr22528_rx_steady-sender_diag.txt` |
+| same, `dmx_receive` waits 30 ticks | `ir-rf-dmx-test11tx` | `ir-rf-dmx-test9c` | `pr22528_rx_steady-sender_diag_wait-30-ticks.txt` |
+| PR component sending a pattern through `set_slots()` | `ir-rf-dmx-test10tx` | `ir-rf-dmx-test10rx` | `pr22528_tx_pattern_sender.txt`, `pr22528_tx_pattern_receiver.txt` |
+| PR component sending through its light and number platforms | `ir-rf-dmx-test12tx` | `ir-rf-dmx-test12rx` | `pr22528_tx_light-number_sender.txt`, `pr22528_tx_light-number_receiver.txt` |
+| `dmx512_rx` receiving, stress sender | `ir-rf-dmx-test5` | `ir-rf-dmx-test4` | `dmx512_rx_stress-sender.txt` |
+| same, plus forced flash writes every second | `ir-rf-dmx-test5` | `ir-rf-dmx-test8b` | `dmx512_rx_stress-sender_flash-stress.txt` |
+| `dmx512_rx` receiving, steady sender | `ir-rf-dmx-test11tx` | `ir-rf-dmx-test4` | `dmx512_rx_steady-sender.txt` |
+
+The first line of most logs contains the stage of the test runner (`Stufe`), the firmware image and the start time. Image names with a letter suffix (`test4c`, `test6b`, `test8c`) are later builds of the same YAML file.
+
+## The two senders
+
+- **Stress sender** (`ir-rf-dmx-test5`, `dmx_test_tx.h`): 250 kbaud 8N2, BREAK 100 us, MAB 12 us. The sender uses five modes in sequence. Each mode lasts 15 s: 512 slots without a pause between the frames, 512 slots with a 3 ms pause, 24 slots without a pause between the frames, 200 slots without a pause between the frames, 13 slots with a 30 ms pause. This is an intentionally extreme test case. A lighting console normally does not change the frame length during operation.
+- **Steady sender** (`ir-rf-dmx-test11tx`): This sender always sends 512 slots with a 3 ms pause, at about 29 frames per second.
+
+**Pattern.** Every frame contains a sequence number: slot 1 = number, slot 2 = 255 - number, slot i (from 3) = (number * 31 + i * 7) mod 256. Each slot value therefore shows which frame it came from. A frame that contains values of two different frames is detected.
+
+## The two ways of checking
+
+- **Every frame** (`dmx_test_pruefer.h`, used with `dmx512_rx`): A hook function in the interrupt handler checks each complete frame against the pattern and counts gaps in the frame number.
+- **Samples** (`dmx_test_commit.h`, `dmx_test_commit_diag.h`, used with the PR component): The PR component does not provide access to individual frames. The main loop therefore reads all 512 slots after each new packet and evaluates these values.
+
+## Building
+
+1. Copy `secrets.yaml.example` to `secrets.yaml` and enter the WiFi name and password.
+2. `dmx512_rx` is taken from `../components`.
+3. The files that use the PR component expect it in `components_commit/dmx`, `components_commit_diag/dmx` and `components_commit_diag2/dmx` next to the YAML files. These folders are not part of this repository. See `../pr22528_local_changes/README.md`.
+
+**Warning:** The senders write all slots, including slot 1. Do not run them while real DMX fixtures are connected to the line.
+
+## Glossary for the log lines
+
+| German in the logs | Meaning |
+|---|---|
+| `PRUEF n` | check line number n (every 3 s), per-frame check |
+| `Signal` / `kein Signal` | signal present / no signal |
+| `jetzt 512 Kanaele, 31.0 Rahmen/s` | currently 512 slots per frame, 31.0 frames per second |
+| `geprueft N (512: a, 200: b, 24: c, 13: d, andere: e)` | frames checked, by frame length; `andere` = other lengths |
+| `fehlerhaft` | frames whose content does not match the pattern |
+| `Luecken N (verlorene Rahmen M)` | N gaps in the frame number, M frames missing in total |
+| `doppelt` | frames with the same number as the previous frame (expected when the sender repeats a pattern) |
+| `Ueberlaeufe` | UART FIFO overflows |
+| `fremde Startcodes` | frames with a start code other than 0 |
+| `Grenze unbewiesen` | BREAKs where the frame boundary could not be proven; both frames are discarded |
+| `Laengenwechsel` | frames not delivered because their length differed from the length of the previous frame |
+| `erste Abweichung: Laenge .. Kanal .. soll .. ist .. Nr ..` | first mismatch: frame length, slot, expected value, actual value, frame number |
+| `ZUSTAND bei BREAK ... L0=.. H0=..` | receiver state when a BREAK was handled: L/H = line low/high, number = state of the UART receiver (0 = idle) |
+| `COMMIT n` / `PROBE n` | sample-check line number n for the PR component |
+| `Proben N (x je s)` | samples taken (per second) |
+| `ganz 512` | all 512 slots come from the same frame |
+| `genau 200` / `24` / `13` | the leading part from the new frame is exactly 200 / 24 / 13 slots long (matches a sender mode) |
+| `Mischung aus zwei Rahmen` / `Mischung` | the leading part from the new frame has a different length; the remaining slots contain older values |
+| `Rest = Vorgaenger` | ... and the remaining slots come exactly from the previous frame |
+| `Ausreisser-Proben`, `erster Ausreisser` | "outlier" counter; it was found not to be a valid error indicator and is **not** used in the results |
+| `Kopf falsch` | slot 2 does not match slot 1 |
+| `max Abschnitte` | largest number of contiguous sections in one sample |
+| `nicht gesehen N in M Spruengen` | frames that the main loop did not see (the frame number jumped M times, N frames in total); this is expected with sampling |
+| `erste Mischung: Anfang .. Nr .. Rest-Nr ..` | first mix: length of the leading part, its frame number, frame number of the rest |
+| `DIAG n` | counter line number n from the diagnostic copy of the PR component |
+| `Aufrufe N, mit Paket M` | calls of `dmx_receive`, calls that returned a packet |
+| `Paketgroesse 513: a, 201: b, 25: c, 14: d, anders: e (min .., max ..)` | reported packet sizes (start code included); `anders` = other sizes |
+| `Fehlercode ok N, zu kurz N, anders N` | packet error code: ok / too short / other |
+| `Rueckgabe ungleich Groesse` | return value of `dmx_receive` differed from the packet size |
+| `Schleife im Mittel x ms, laengste y ms` | interval between calls of the component's `loop()`: mean and longest |
+| `Anfang gegen gemeldete Groesse: gleich / kleiner / groesser` | length of the new leading part compared with the reported packet size: equal / smaller / larger |
+| `SENDER n: Muster gesetzt, Nummer k` | sender line: pattern number k was written with `set_slots()` |
+| `SENDER: N Rahmen gesendet (x je s)` | frames sent (per second) |
+| `SCHRITT n: k7=.. k30=.. k50=.. k60=..` | step n of the light/number test: expected values of slot 7, slot 30, slots 50-52, slots 60-63 |
+| `WERTE: ... Kanaele N \| k7=.. ...` | values that the receiver sees on those slots; `Rahmen` = frames received so far |

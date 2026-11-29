@@ -1,0 +1,73 @@
+# =====================================================================
+#  Test firmware 10tx - SENDER using the `dmx` component from ESPHome PR #22528 (mode: tx),
+#  local copy as in test firmware 6 (only cg.slot_list / SlotList replaced).
+#  Every 100 ms a new checkable pattern is written to all 512 slots via set_slots():
+#  slot 1 = running number, slot 2 = 255 - number, slot i (from 3) = (number * 31 + i * 7) & 255.
+#  The receiver (test firmware 10rx, our component) checks every frame: a frame that mixes values from two
+#  patterns shows up there as faulty. Every pattern is sent several times ("doppelt" = duplicate is expected).
+#  WARNING: writes ALL slots, including slot 1 - never run it with real DMX fixtures on the line.
+#  The light and number platforms of PR #22528 are NOT used here.
+# =====================================================================
+
+esphome:
+  name: ir-rf-dmx-test10tx
+  friendly_name: IR-RF DMX-Test 10 Sender (Commit)
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_commit
+    components: [dmx]
+
+logger:
+  level: DEBUG
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+esp32_ble_tracker:
+  scan_parameters:
+    active: true
+
+bluetooth_proxy:
+  active: true
+
+dmx:
+  id: dmx_bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4          # direction pin of the DMX transceiver (DE and /RE tied together)
+
+interval:
+  - interval: 100ms
+    then:
+      - lambda: |-
+          static uint8_t nr = 0;
+          static uint8_t buf[512];
+          static uint32_t zaehler = 0;
+          nr++;
+          buf[0] = nr;
+          buf[1] = (uint8_t) (255 - nr);
+          for (int i = 3; i <= 512; i++) buf[i - 1] = (uint8_t) (nr * 31 + i * 7);
+          id(dmx_bus).enable_tx();
+          id(dmx_bus).set_slots(1, buf, 512);
+          if (++zaehler % 30 == 0) ESP_LOGI("dmxtest", "SENDER %u: Muster gesetzt, Nummer %u", (unsigned) (zaehler / 30), (unsigned) nr);

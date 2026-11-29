@@ -1,0 +1,92 @@
+# =====================================================================
+#  Test firmware 9c - DIAGNOSTICS as test firmware 7, but dmx_receive() waits up to 30 ticks instead of 1
+#  (pr22528_local_changes/diag_wait-30-ticks.patch).
+#  Same board, test sender and background load: WiFi, Bluetooth, web server.
+#  Sample check in the main loop (dmx_test_commit_diag.h), lines "[dmxtest] DIAG n: ..." and "[dmxtest] PROBE n: ..." every 3 s.
+# =====================================================================
+
+esphome:
+  name: ir-rf-dmx-test9c
+  friendly_name: IR-RF DMX-Test 9c Diagnose Wartezeit 30
+  includes:
+    - dmx_test_commit_diag.h
+  on_loop:
+    then:
+      - lambda: dmx_commit_probe(id(dmx_bus));
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  # local copy of the component from PR #22528, only cg.slot_list / SlotList replaced (see pr22528_local_changes/README.md)
+  - source:
+      type: local
+      path: components_commit_diag2
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  logs:
+    sensor: INFO
+    esp32_ble_tracker: INFO
+    bluetooth_proxy: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+esp32_ble_tracker:
+  scan_parameters:
+    active: true
+
+bluetooth_proxy:
+  active: true
+
+dmx:
+  id: dmx_bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4          # direction pin of the DMX transceiver (DE and /RE tied together)
+  rdm: false
+
+sensor:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 13
+    name: "DMX Kanal 13 (Commit)"
+  - platform: wifi_signal
+    name: "WLAN Signal"
+    update_interval: 30s
+
+interval:
+  - interval: 3s
+    then:
+      - lambda: |-
+          static uint32_t runde = 0;
+          runde++;
+          const DmxCommitPruef &p = dmx_commit;
+          const DmxCommitDiag &g = dmx_commit_diag;
+          ESP_LOGI("dmxtest", "DIAG %u: Aufrufe %u, mit Paket %u | Paketgroesse 513: %u, 201: %u, 25: %u, 14: %u, anders: %u (min %u, max %u) | Fehlercode ok %u, zu kurz %u, anders %u | Rueckgabe ungleich Groesse %u | Schleife im Mittel %.1f ms, laengste %u ms",
+                   (unsigned) runde, (unsigned) g.aufrufe, (unsigned) g.empfangen,
+                   (unsigned) g.groesse[0], (unsigned) g.groesse[1], (unsigned) g.groesse[2], (unsigned) g.groesse[3], (unsigned) g.groesse[4],
+                   (unsigned) g.min_g, (unsigned) g.max_g, (unsigned) g.err_ok, (unsigned) g.err_kurz, (unsigned) g.err_andere,
+                   (unsigned) g.rueckgabe_ungleich, g.schleife_n ? (float) g.schleife_summe_ms / g.schleife_n : 0.0f, (unsigned) g.schleife_max_ms);
+          ESP_LOGI("dmxtest", "PROBE %u: Proben %u | ganz 512: %u | genau 200: %u, 24: %u, 13: %u | Mischung: %u (Rest = Vorgaenger: %u) | Anfang gegen gemeldete Groesse: gleich %u, kleiner %u, groesser %u | Kopf falsch %u",
+                   (unsigned) runde, (unsigned) p.proben, (unsigned) p.ganz512, (unsigned) p.genau[0], (unsigned) p.genau[1], (unsigned) p.genau[2],
+                   (unsigned) p.gemischt, (unsigned) p.gemischt_vorgaenger, (unsigned) p.anfang_gleich, (unsigned) p.anfang_kleiner, (unsigned) p.anfang_groesser,
+                   (unsigned) p.kopf_falsch);

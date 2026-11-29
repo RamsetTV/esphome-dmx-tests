@@ -1,0 +1,58 @@
+# =====================================================================
+#  Test firmware 5 - TEST SENDER for the DMX receive tests (on an IR-RF board).
+#  No WiFi. Continuously sends a checkable pattern (dmx_test_tx.h) in five modes in rotation, 15 s each:
+#  512 slots back to back | 512 with a pause | 24 slots back to back | 200 back to back | 13 slots with a 30 ms pause
+#
+#  WARNING: writes ALL DMX slots, including slot 1. NEVER run it with real DMX fixtures
+#  on the line - only with the receiver board.
+#  Test only.
+# =====================================================================
+
+esphome:
+  name: ir-rf-dmx-test5
+  friendly_name: IR-RF DMX-Test 5 Sender
+  includes:
+    - dmx_test_tx.h
+  on_loop:
+    then:
+      - lambda: dmx_tx_schritt(id(dmx_uart));
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+logger:
+  level: ERROR
+
+uart:
+  id: dmx_uart
+  baud_rate: 250000
+  stop_bits: 2
+  tx_pin: GPIO17
+
+switch:
+  - platform: gpio
+    pin: GPIO4
+    id: dmx_de                    # direction pin of the DMX transceiver: HIGH = transmit
+    restore_mode: ALWAYS_ON
+  - platform: gpio
+    pin: GPIO15
+    id: led_s2                    # lit = test sender is running
+    restore_mode: ALWAYS_ON
+  - platform: gpio
+    pin: GPIO5
+    id: cs_433                    # keep the radio modules deselected
+    restore_mode: ALWAYS_ON
+  - platform: gpio
+    pin: GPIO21
+    id: cs_868
+    restore_mode: ALWAYS_ON
+
+output:
+  - platform: gpio
+    pin: GPIO13
+    id: ir_tx_aus                 # IR transmitter off
+  - platform: gpio
+    pin: GPIO27
+    id: relais_aus                # relay off
