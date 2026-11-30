@@ -6,6 +6,8 @@ The comments in the files are in English. **The log strings and identifiers are 
 
 ## Which firmware produced which log
 
+The table lists the runs in the order in which they were made, from the report of 2026-11-28 to the evening tests of 2026-11-30. The main [`README.md`](../README.md) shows the test series the other way round, with the newest first.
+
 | Test | Sender board | Receiver board | Log file(s) in `../logs` |
 |---|---|---|---|
 | PR component receiving, stress sender, `rdm: false` | `ir-rf-dmx-test5` | `ir-rf-dmx-test6` | `pr22528_rx_stress-sender_rdm-off.txt` |

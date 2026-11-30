@@ -1,8 +1,204 @@
 # Test reports for the ESPHome DMX component (pull requests #22528 and #23521)
 
-Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed on 2026-11-29. Its author split it into [#23521](https://github.com/esphome/esphome/pull/23521) (send, receive, light, number, sensor) and [#23522](https://github.com/esphome/esphome/pull/23522) (RDM). I repeated my tests with #23521 the same evening. On 2026-11-30 the author pushed a new head, and I ran follow-up tests on it. The follow-up tests come first, the retest of 2026-11-29 next. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
+Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed on 2026-11-29. Its author split it into [#23521](https://github.com/esphome/esphome/pull/23521) (send, receive, light, number, sensor) and [#23522](https://github.com/esphome/esphome/pull/23522) (RDM). I repeated my tests with #23521 the same evening. On 2026-11-30 the author pushed a new head, and I ran follow-up tests on it. In the evening of 2026-11-30 he pushed further commits, and I tested those as well. The test series are listed with the newest first:
+
+| Date | Test series | Component under test |
+|---|---|---|
+| 2026-11-30, evening | [Evening follow-up tests](#evening-follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `f77a9662` and `c9f641b7` |
+| 2026-11-30 | [Follow-up tests](#follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `65ab3a4e` and `95ed3eb7` |
+| 2026-11-29 | [Retest](#retest-of-pull-request-23521-2026-11-29) | #23521, head `65ab3a4e` |
+| 2026-11-28 | [Report, sections 1 to 6](#1-summary) | #22528 |
+
+Within the evening tests the three subsections follow the order of time. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
 
 All numbers come from the logs in [`logs/`](logs/). The firmware that produced each log is listed in [`tests/README.md`](tests/README.md).
+
+## Evening follow-up tests of pull request #23521 (2026-11-30)
+
+In the evening the author had pushed further commits. I tested them on the same two boards as in the follow-up tests below. The three subsections follow the three test series of the evening. The first series repeats T2, T8 and T9 on a newer head. The second series contains the parts that no run had covered on hardware yet, including the new test T10.
+
+### Evening, head f77a9662
+
+The base is the head `f77a9662` plus one correction patch of mine, [`tests/followup_f77a9662_corrections.patch`](tests/followup_f77a9662_corrections.patch). The patch makes these changes. It declares `publish_timeout_()` in `dmx.h`. The timeout publishes `NAN` instead of `-1`, sets the status warning of the hub while no input arrives, and logs `DMX input restored` when frames come back. `timeout: 0s` switches the timeout off. `esp_dmx` is pinned to the commit `56a9ba4e` instead of the branch name. The check of the UART number moves in front of `uart_is_driver_installed()`. I compiled the patch and ran it on the boards. I did not run clang-tidy on it.
+
+| Item | Value |
+|---|---|
+| Component, unchanged | head `f77a9662` of branch `dmx-core` |
+| Component, patched | `f77a9662` plus [`tests/followup_f77a9662_corrections.patch`](tests/followup_f77a9662_corrections.patch) |
+| Software | ESPHome 2026.12.0-dev, ESP-IDF 6.1.1, esp_dmx at commit `56a9ba4e` (as in the follow-up tests below) |
+| Hardware and method | as in the follow-up tests below. My receiver for T2 and T9 is `ir-rf-dmx-test12rx`. The sender of T8 is the one of T8 in the follow-up tests below. |
+
+| Test | Question | Duration of the log capture |
+|---|---|---|
+| Build | Does the unchanged head compile? | not applicable |
+| T9 again | Does a hub in mode `tx` without light and number platform send now? | 60 s |
+| T2 again | Is `tx_interval: 1s` still kept during a transition? | 130 s |
+| T8 again | What do the sensors show when the signal disappears, with the new timeout? | 170 s per run, 2 runs |
+
+**The unchanged head does not compile.** `publish_timeout_()` is defined and called in `dmx.cpp`, but it is not declared in `dmx.h`. The compiler reports:
+
+```
+dmx.cpp:104:13: error: 'class esphome::dmx::DMXComponent' has no member named 'publish_timeout_'
+```
+
+The relevant lines of the build log are in [`logs/pr23521_followup_f77a9662_build-error.txt`](logs/pr23521_followup_f77a9662_build-error.txt). The firmware is [`tests/followup_t8_rx_f77a9662_unpatched.yaml`](tests/followup_t8_rx_f77a9662_unpatched.yaml). One line in the `protected:` section of `dmx.h` fixes it: `void publish_timeout_();`
+
+**T9 again: the hub in mode `tx` now sends.** The firmware is the one of T9 in the follow-up tests below with the patched component ([`tests/followup_t9_tx_patched.yaml`](tests/followup_t9_tx_patched.yaml)). The lambda called `set_slot(30, x)` 72 times in 72 s. My receiver counted 2,228 frames in this time, which is 30.93 frames/s, against 0 before. All 71 report lines of the receiver showed a signal.
+
+**T2 again: `tx_interval` is kept.** A light with `tx_interval: 1s` ([`tests/followup_t2_tx_patched.yaml`](tests/followup_t2_tx_patched.yaml)), same cycle as in T2 of the follow-up tests below:
+
+| Phase | Frames/s |
+|---|---|
+| fade up | 1.00 |
+| steady (high) | 0.97 |
+| fade down | 1.02 |
+| steady (low) | 1.00 |
+| all steady phases | 0.99 |
+| all fade phases | 1.01 |
+
+My receiver logged `DMX signal lost` 18 times in this run. This is again the message of my receiver component at one frame per second, not of the component under test.
+
+**T8 again: the built-in timeout.** The sender transmits for 30 s, pauses for 20 s and transmits again, as in T8 of the follow-up tests below. The receiver ([`tests/followup_t8_rx_patched.yaml`](tests/followup_t8_rx_patched.yaml)) uses the default `timeout` of 5 s on the hub. In the second run the hub has `timeout: 0s` ([`tests/followup_t8_rx_patched_timeout_off.yaml`](tests/followup_t8_rx_patched_timeout_off.yaml)).
+
+| | Default timeout (5 s) | `timeout: 0s` |
+|---|---|---|
+| Sensors after the signal stops | NaN after 5.2 s | keep the last value (77) |
+| Log message | `[W][dmx]: No DMX input for 5000 ms` | none |
+| After the signal comes back | `[I][dmx]: DMX input restored` after 0.2 s, slot 30 back at 77 | slot 30 back at 77 after 0.1 s |
+
+In the first run the log contains the warning 3 times and the restore message 2 times. The third pause was still running when the log capture ended.
+
+### Evening, untested parts
+
+In this series I tested the parts of the component that no run had covered on hardware yet: the number platform, the sensor with `channel_id`, the validation of the configuration, and builds for other chips. The base is the same as above (`f77a9662` plus the correction patch). Test T10 uses two boards. The sender has a number platform on slots 30 and 60 ([`tests/followup_t10_tx_number.yaml`](tests/followup_t10_tx_number.yaml)). The receiver has fixed sensors on slots 30 and 60 and one sensor whose channel is set at run time by a template number (`channel_id`, [`tests/followup_t10_rx_channel_id.yaml`](tests/followup_t10_rx_channel_id.yaml)). A script set the values through the web server of the boards. The steps with their time stamps are in [`logs/pr23521_followup_t10_number-sensor_steps.txt`](logs/pr23521_followup_t10_number-sensor_steps.txt).
+
+**Number platform (sending).**
+
+| Step | Result |
+|---|---|
+| N30 = 77, N60 = 120 | slots 30 and 60 carry 77 and 120 |
+| N30 = 255, then 0 | slot 30 carries 255, then 0 |
+| N30 = 256 | rejected by the number component (`'N30': 256.000000 > max 255.000000`), slot 30 keeps its value |
+| N30 = -1 | rejected (`'N30': -1.000000 < min 0.000000`), slot 30 keeps its value |
+| N30 = 12.5 through the API | accepted and shown as 12.5, but the frame carries 12 |
+
+The last case happens because `set_slot()` receives the float and it is cut to `uint8_t`. The web interface uses a step of 1, so this can only happen through the API.
+
+**Sensor with `channel_id` (receiving).** Switching the template number from 30 to 60, to 31 and back to 30 changes the sensor value within the next second. When the number is set to 0, 513 or 1.5, the sensor stops publishing, but it keeps showing the value of the previous channel (120 from slot 60) for as long as the setting stays invalid. The built-in timeout does not catch this, because frames keep arriving.
+
+I tested a fix that publishes NaN once when there is no valid channel ([`tests/followup_channel_invalid_nan.patch`](tests/followup_channel_invalid_nan.patch), firmware [`tests/followup_t10_rx_channel_id_fix.yaml`](tests/followup_t10_rx_channel_id_fix.yaml), logs `pr23521_followup_t10_channel-fix_*`). The condition `!std::isnan(ds.sensor->state)` makes sure that NaN is published once and not with every frame. The patch applies to `f77a9662` and on top of the correction patch.
+
+| Step | Before | With the fix |
+|---|---|---|
+| channel 60 | 120 | 120 |
+| channel 0, 513 or 1.5 | stays 120, no publish | NaN once, then no publish |
+| back to channel 60 | 120 | 120 right away |
+
+The author took this fix over in commit `f382b686`.
+
+**Validation of the configuration.** I ran `esphome config` on 16 configurations (12 planned cases and 4 additional cases of mine) and compiled 4 more. The messages point to the correct line and are easy to understand, for example:
+
+- number on an RX hub: `dmx number requires hub mode 'tx', not 'rx'.`
+- `uart_num: 0` with the logger on UART0: `uart_num: 0 conflicts with the logger hardware UART. Choose a different uart_num, or set logger baud_rate: 0 / hardware_uart to a USB option.`
+- `uart_num` taken by a `uart:` bus: `uart_num: 1 conflicts with an ESPHome uart: bus (ports assigned to uart: components: [1]).`
+- `uart_num: 2` on ESP32-C3: `uart_num: 2 is not available on ESP32C3. Available UART numbers are 0-1.`
+
+The component had no `MULTI_CONF` at that time. A second `dmx:` hub therefore failed with `expected a dictionary.`, and the check "already used by another dmx instance" could never trigger. The author added `MULTI_CONF` later. The `timeout` option under a sensor is rejected (`[timeout] is an invalid option for [sensor.dmx]`), because the option exists only on the hub. This matters for the example in the documentation. All cases, with the expected and the actual result, are in [`tests/followup_validation_report.md`](tests/followup_validation_report.md). The configurations are in [`tests/followup_validation/`](tests/followup_validation/), the logs are `logs/pr23521_followup_validation_*`.
+
+**Other chips.** These builds compiled and were not run on hardware: ESP32-S3 (ESP-IDF), ESP32-C3 (ESP-IDF, `uart_num: 1`), ESP32 with the Arduino framework as receiver, and ESP32 with the Arduino framework as sender with a light. The compiler printed no warnings, and `esp_dmx` was built from `56a9ba4e` in every case. The memory figures are in the report file.
+
+**`Ignoring invalid DMX packet size`.** The check of the component logged this warning 12 times across all my receive runs of the day, with sizes from 531 to 648 bytes. So `esp_dmx` reports sizes above 513 from time to time, and the check is needed. It did not cause wrong values. I did not look into the cause.
+
+### Regression test of head c9f641b7
+
+The author took over several of my suggestions and pushed the head `c9f641b7`. I installed ESPHome directly from this commit of the pull request (ESPHome 2026.12.0-dev). The firmware therefore uses the components `dmx` and `uart` from the core of that installation, without a local copy of the component. I built under Windows with ESP-IDF 6.1.1 (GCC 15.2.0). `esp_dmx` was built from `56a9ba4e`, the commit to which the branch reference of the component resolves. The tests are repeats of T9, T2, T1 and T8, then the tests of the number platform and of the sensor with `channel_id`, then a new test of short frames.
+
+| Item | Value |
+|---|---|
+| Component | head `c9f641b7` of branch `dmx-core`. The firmware of T1 and T2 contains two additional lines, see the build result below. |
+| Software | ESPHome 2026.12.0-dev installed from the pull request at `c9f641b7`, ESP-IDF 6.1.1, GCC 15.2.0, esp_dmx at commit `56a9ba4e` |
+| Hardware and method | as in the follow-up tests below. My receiver for T1, T2 and T9 is `ir-rf-dmx-test12rx`. The sender of T8 is the one of T8 in the follow-up tests below. |
+| Combined patch | [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch), see the end of this subsection |
+
+| Test | Question | Duration of the log capture |
+|---|---|---|
+| Build | Does every configuration build on this head? | not applicable |
+| T9 | Does a hub in mode `tx` without light and number platform send? | 60 s |
+| T2 | Is `tx_interval: 1s` kept during a transition? | 130 s |
+| T1 | Is the main loop held up while lights fade? | 160 s |
+| T8 | What do the sensors show when the signal disappears (built-in timeout of this head)? | 170 s |
+| T11 A | Number platform and sensor with `channel_id`, as in the evening test above | about 150 s |
+| T11 B | Sensors behind the end of a short frame (sender with 25 slots) | about 70 s |
+| T12 | The same short frames with a fix for the fixed sensors | about 40 s (full frames) and 45 s (short frames) |
+
+**Build: every configuration with `light: platform: dmx` fails to link under Windows.** The linker reports:
+
+```
+undefined reference to `vtable for esphome::dmx::DMXLightOutput'
+```
+
+The relevant lines are in [`logs/pr23521_followup_c9f641b7_build-error_light-tx.txt`](logs/pr23521_followup_c9f641b7_build-error_light-tx.txt) and [`logs/pr23521_followup_c9f641b7_build-error_light-fade.txt`](logs/pr23521_followup_c9f641b7_build-error_light-fade.txt). The firmware is [`tests/followup_c9f641b7_t2_tx_unchanged.yaml`](tests/followup_c9f641b7_t2_tx_unchanged.yaml). Configurations without a light build without problems. The cause is this. `dmx_light.cpp` and `dmx_light.h` start with `#ifdef USE_LIGHT` without including `esphome/core/defines.h` first. The object file `dmx_light.cpp.obj` is empty (1,296 bytes), although `defines.h` of the build folder defines `USE_LIGHT`. I think that the Linux CI does not show this, because ESPHome uses a precompiled header there that puts `defines.h` in front of every file. ESPHome switches the precompiled header off on Windows for GCC 15.0 to 15.2 (`esphome/build_helpers/pch.py`, `PCH_WINDOWS_CMAKE_OLD_GCC`), and the build log says so (`GCC 15.2.0 cannot load a precompiled header on Windows; compiling without it`). That the precompiled header explains the CI result is my reading of the source and was not tested on Linux. One line `#include "esphome/core/defines.h"` in front of `#ifdef USE_LIGHT` in each of the two files fixes the build. The firmware of T1 and T2 below therefore uses head `c9f641b7` plus these two lines ([`tests/followup_c9f641b7_t1_tx_fade_defines.yaml`](tests/followup_c9f641b7_t1_tx_fade_defines.yaml), [`tests/followup_c9f641b7_t2_tx_defines.yaml`](tests/followup_c9f641b7_t2_tx_defines.yaml)). All other firmware of this subsection uses the head unchanged.
+
+The validation run on this head (see the end of this subsection) shows the same link error for the Arduino framework, for two hubs and for three lights. Each light also adds the warning `extra tokens at end of '#include' directive` (once per light), because `light.py` adds the line `#include "esphome/components/dmx/dmx_light.h";` with a semicolon to `main.cpp`.
+
+**T9: the hub in mode `tx` sends.** The firmware is [`tests/followup_c9f641b7_t9_tx.yaml`](tests/followup_c9f641b7_t9_tx.yaml). My receiver counted 2,219 frames in 72 s, which is 30.82 frames/s. All 71 report lines of the receiver showed a signal.
+
+**T2: `tx_interval` is kept.**
+
+| Phase | Frames/s |
+|---|---|
+| fade up | 1.01 |
+| steady (high) | 1.00 |
+| fade down | 0.94 |
+| steady (low) | 0.98 |
+| all steady phases | 0.99 |
+| all fade phases | 0.97 |
+
+My receiver logged `DMX signal lost` 16 times in this run, which is the message of my receiver component at one frame per second.
+
+**T1: the main loop is not held up.** Three lights (dimmer, RGB, RGBW) fade with a transition of 8 s in a cycle of 40 s, as in T1 of the follow-up tests below.
+
+| Run | Mean interval fade | Mean interval steady | Difference | Longest interval |
+|---|---|---|---|---|
+| head `c9f641b7` plus two lines | 16.28 ms | 16.20 ms | +0.08 ms | 40.6 ms |
+
+During a transition the `dmx` component needed 0.045 ms per call on average (longest call 1.43 ms), against 0.031 ms (0.51 ms) in the steady phases. The receiver counted 30.8 frames/s during transitions and 30.9 frames/s otherwise. The log contains no `Light write` line.
+
+**T8: the built-in timeout of this head publishes `-1`.** The sender transmits for 30 s, pauses for 20 s and transmits again. The receiver is [`tests/followup_c9f641b7_t8_rx.yaml`](tests/followup_c9f641b7_t8_rx.yaml) with the default `timeout` of 5 s. The warning `[W][dmx]: DMX input timeout` appeared 5.0 s after the start of the pause. The sensors changed to `-1` (5.8 s after the start of the pause in the one-second count of my script). After the signal came back, slot 30 showed 77 again after 0.7 s. The log contains the warning 3 times and no message that the input is restored. The first attempt of this run stopped because the upload to the sending board was not confirmed, so the board kept its old firmware. The log in this repository is the second attempt.
+
+**T11 A: number platform and `channel_id` sensor, as in the evening test above.** The firmware is [`tests/followup_c9f641b7_t11_tx_number.yaml`](tests/followup_c9f641b7_t11_tx_number.yaml) and [`tests/followup_c9f641b7_t11_rx_channel_id.yaml`](tests/followup_c9f641b7_t11_rx_channel_id.yaml). The results are the same as before. The values 77, 120, 255 and 0 arrive, 256 and -1 are rejected by the number component, and 12.5 through the API is shown as 12.5 and sent as 12. The fix that the author took over works: when the channel is set to 0, 513 or 1.5, the sensor publishes NaN once and then nothing, and after the setting returns to 60 it shows 120 right away. The receiver logged `Ignoring invalid DMX packet size` 2 times in this run (571 and 530 bytes).
+
+**T11 B: sensors behind the end of a short frame.** My sender transmits frames of 25 slots (the firmware of T7 in the follow-up tests below) with slot 20 = 111 and slot 24 = 222. The receiver has two fixed sensors on slots 30 and 60 and the dynamic sensor. Before this part the two fixed sensors held 77 and 120 from the previous sender.
+
+| Sensor | Slot | Result with 25-slot frames |
+|---|---|---|
+| dynamic | 24 | 222 |
+| dynamic | 20 | 111 |
+| dynamic | 60 or 30 (behind the end of the frame) | NaN once, then no publication |
+| fixed | 30 | stays 77 |
+| fixed | 60 | stays 120 |
+
+The extension of the author in commit `f382b686` works for the dynamic sensor. The fixed sensors behave differently. They keep the old values 77 and 120 for as long as the short frames arrive. The same slot therefore shows "unknown" in the dynamic sensor and an outdated value in the fixed sensor.
+
+**T12: fix for the fixed sensors.** I applied the same rule to the fixed sensors: if the slot lies behind the end of the frame, the sensor publishes NaN once (a change of `dmx.cpp` only, [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch), firmware [`tests/followup_c9f641b7_t11_rx_channel_id_static_fix.yaml`](tests/followup_c9f641b7_t11_rx_channel_id_static_fix.yaml)). With full frames both fixed sensors show 77 and 120 as before. With the 25-slot frames both change to NaN, and the dynamic sensor still shows 222 and 111.
+
+**Validation on this head.** I repeated the validation of the evening test above on `c9f641b7`: 21 configurations (the earlier 16 and 5 new cases for two hubs) and 6 builds. The report is [`tests/followup_validation_c9f641b7_report.md`](tests/followup_validation_c9f641b7_report.md), the configurations are in [`tests/followup_validation_c9f641b7/`](tests/followup_validation_c9f641b7/), and the logs are `logs/pr23521_followup_validation_c9_*`. In short:
+
+- `MULTI_CONF` is active. A list of two hubs is accepted, and two hubs with the same `uart_num` are rejected with `uart_num: 1 is already used by another dmx instance.` The check that was unreachable before now works.
+- With two hubs, the source line of that message points to the first hub, although the message belongs to the second one. The message does not say which hub already uses the number.
+- A sensor without `dmx_id` on a configuration with two hubs fails with the standard ESPHome message `Too many candidates found for 'dmx_id'`.
+- The builds for ESP32-S3, ESP32-C3 and ESP32 with Arduino as receiver succeed without compiler warnings. The three builds with a light (Arduino with light and number, two hubs, three lights) fail to link as described above.
+
+**Combined patch.** [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch) is the patch against `c9f641b7` with three changes: the two `defines.h` includes in the light files, NaN for fixed sensors behind the end of the frame, and the removal of the `add_global` line from `light.py` that causes the warning above. The older file [`tests/followup_c9f641b7_light_include.patch`](tests/followup_c9f641b7_light_include.patch) contains only the last change and is part of the combined patch. The combined patch builds without errors and without compiler warnings with a light ([`tests/followup_c9f641b7_t2_tx_defines.yaml`](tests/followup_c9f641b7_t2_tx_defines.yaml) with the combined patch instead of the two lines) and with the sensors of T12.
+
+### Not covered by the evening tests
+
+- Number platform, `channel_id` and short frames were tested only with values from the web interface and the API and with my own sender on my own boards. No console and no fixture was connected.
+- The builds for ESP32-S3, ESP32-C3 and the Arduino framework were not run on hardware.
+- clang-tidy was not run on any of my patches.
+- Two hubs on one board (`MULTI_CONF`) were only validated and compiled for a receiver and a sender, not run on hardware.
+- The link error was seen only under Windows with GCC 15.2. I did not build on Linux.
+- T12 was tested only with the 25-slot sender and with full frames.
 
 ## Follow-up tests of pull request #23521 (2026-11-30)
 
@@ -181,193 +377,6 @@ The hub is in mode `tx` and has no light and no number platform. A lambda calls 
 - The other points of the code review, for example the default gamma, the rounding in the number platform and the rate of the error log lines.
 - A released ESPHome version. All firmware that contains the component was built on the branch of the pull request.
 - Long-term runs. The runs lasted 60 s to 10 min.
-
-## Evening follow-up tests of pull request #23521 (2026-11-30)
-
-In the evening the author had pushed further commits. I tested them on the same two boards as in the follow-up tests above. The three subsections follow the three test series of the evening. The first series repeats T2, T8 and T9 on a newer head. The second series contains the parts that no run had covered on hardware yet, including the new test T10.
-
-### Evening, head f77a9662
-
-The base is the head `f77a9662` plus one correction patch of mine, [`tests/followup_f77a9662_corrections.patch`](tests/followup_f77a9662_corrections.patch). The patch makes these changes. It declares `publish_timeout_()` in `dmx.h`. The timeout publishes `NAN` instead of `-1`, sets the status warning of the hub while no input arrives, and logs `DMX input restored` when frames come back. `timeout: 0s` switches the timeout off. `esp_dmx` is pinned to the commit `56a9ba4e` instead of the branch name. The check of the UART number moves in front of `uart_is_driver_installed()`. I compiled the patch and ran it on the boards. I did not run clang-tidy on it.
-
-| Item | Value |
-|---|---|
-| Component, unchanged | head `f77a9662` of branch `dmx-core` |
-| Component, patched | `f77a9662` plus [`tests/followup_f77a9662_corrections.patch`](tests/followup_f77a9662_corrections.patch) |
-| Software | ESPHome 2026.12.0-dev, ESP-IDF 6.1.1, esp_dmx at commit `56a9ba4e` (as in the runs above) |
-| Hardware and method | as in the follow-up tests above. My receiver for T2 and T9 is `ir-rf-dmx-test12rx`. The sender of T8 is the one of T8 above. |
-
-| Test | Question | Duration of the log capture |
-|---|---|---|
-| Build | Does the unchanged head compile? | not applicable |
-| T9 again | Does a hub in mode `tx` without light and number platform send now? | 60 s |
-| T2 again | Is `tx_interval: 1s` still kept during a transition? | 130 s |
-| T8 again | What do the sensors show when the signal disappears, with the new timeout? | 170 s per run, 2 runs |
-
-**The unchanged head does not compile.** `publish_timeout_()` is defined and called in `dmx.cpp`, but it is not declared in `dmx.h`. The compiler reports:
-
-```
-dmx.cpp:104:13: error: 'class esphome::dmx::DMXComponent' has no member named 'publish_timeout_'
-```
-
-The relevant lines of the build log are in [`logs/pr23521_followup_f77a9662_build-error.txt`](logs/pr23521_followup_f77a9662_build-error.txt). The firmware is [`tests/followup_t8_rx_f77a9662_unpatched.yaml`](tests/followup_t8_rx_f77a9662_unpatched.yaml). One line in the `protected:` section of `dmx.h` fixes it: `void publish_timeout_();`
-
-**T9 again: the hub in mode `tx` now sends.** The firmware is the one of T9 above with the patched component ([`tests/followup_t9_tx_patched.yaml`](tests/followup_t9_tx_patched.yaml)). The lambda called `set_slot(30, x)` 72 times in 72 s. My receiver counted 2,228 frames in this time, which is 30.93 frames/s, against 0 before. All 71 report lines of the receiver showed a signal.
-
-**T2 again: `tx_interval` is kept.** A light with `tx_interval: 1s` ([`tests/followup_t2_tx_patched.yaml`](tests/followup_t2_tx_patched.yaml)), same cycle as in T2 above:
-
-| Phase | Frames/s |
-|---|---|
-| fade up | 1.00 |
-| steady (high) | 0.97 |
-| fade down | 1.02 |
-| steady (low) | 1.00 |
-| all steady phases | 0.99 |
-| all fade phases | 1.01 |
-
-My receiver logged `DMX signal lost` 18 times in this run. This is again the message of my receiver component at one frame per second, not of the component under test.
-
-**T8 again: the built-in timeout.** The sender transmits for 30 s, pauses for 20 s and transmits again, as in T8 above. The receiver ([`tests/followup_t8_rx_patched.yaml`](tests/followup_t8_rx_patched.yaml)) uses the default `timeout` of 5 s on the hub. In the second run the hub has `timeout: 0s` ([`tests/followup_t8_rx_patched_timeout_off.yaml`](tests/followup_t8_rx_patched_timeout_off.yaml)).
-
-| | Default timeout (5 s) | `timeout: 0s` |
-|---|---|---|
-| Sensors after the signal stops | NaN after 5.2 s | keep the last value (77) |
-| Log message | `[W][dmx]: No DMX input for 5000 ms` | none |
-| After the signal comes back | `[I][dmx]: DMX input restored` after 0.2 s, slot 30 back at 77 | slot 30 back at 77 after 0.1 s |
-
-In the first run the log contains the warning 3 times and the restore message 2 times. The third pause was still running when the log capture ended.
-
-### Evening, untested parts
-
-In this series I tested the parts of the component that no run had covered on hardware yet: the number platform, the sensor with `channel_id`, the validation of the configuration, and builds for other chips. The base is the same as above (`f77a9662` plus the correction patch). Test T10 uses two boards. The sender has a number platform on slots 30 and 60 ([`tests/followup_t10_tx_number.yaml`](tests/followup_t10_tx_number.yaml)). The receiver has fixed sensors on slots 30 and 60 and one sensor whose channel is set at run time by a template number (`channel_id`, [`tests/followup_t10_rx_channel_id.yaml`](tests/followup_t10_rx_channel_id.yaml)). A script set the values through the web server of the boards. The steps with their time stamps are in [`logs/pr23521_followup_t10_number-sensor_steps.txt`](logs/pr23521_followup_t10_number-sensor_steps.txt).
-
-**Number platform (sending).**
-
-| Step | Result |
-|---|---|
-| N30 = 77, N60 = 120 | slots 30 and 60 carry 77 and 120 |
-| N30 = 255, then 0 | slot 30 carries 255, then 0 |
-| N30 = 256 | rejected by the number component (`'N30': 256.000000 > max 255.000000`), slot 30 keeps its value |
-| N30 = -1 | rejected (`'N30': -1.000000 < min 0.000000`), slot 30 keeps its value |
-| N30 = 12.5 through the API | accepted and shown as 12.5, but the frame carries 12 |
-
-The last case happens because `set_slot()` receives the float and it is cut to `uint8_t`. The web interface uses a step of 1, so this can only happen through the API.
-
-**Sensor with `channel_id` (receiving).** Switching the template number from 30 to 60, to 31 and back to 30 changes the sensor value within the next second. When the number is set to 0, 513 or 1.5, the sensor stops publishing, but it keeps showing the value of the previous channel (120 from slot 60) for as long as the setting stays invalid. The built-in timeout does not catch this, because frames keep arriving.
-
-I tested a fix that publishes NaN once when there is no valid channel ([`tests/followup_channel_invalid_nan.patch`](tests/followup_channel_invalid_nan.patch), firmware [`tests/followup_t10_rx_channel_id_fix.yaml`](tests/followup_t10_rx_channel_id_fix.yaml), logs `pr23521_followup_t10_channel-fix_*`). The condition `!std::isnan(ds.sensor->state)` makes sure that NaN is published once and not with every frame. The patch applies to `f77a9662` and on top of the correction patch.
-
-| Step | Before | With the fix |
-|---|---|---|
-| channel 60 | 120 | 120 |
-| channel 0, 513 or 1.5 | stays 120, no publish | NaN once, then no publish |
-| back to channel 60 | 120 | 120 right away |
-
-The author took this fix over in commit `f382b686`.
-
-**Validation of the configuration.** I ran `esphome config` on 16 configurations (12 planned cases and 4 additional cases of mine) and compiled 4 more. The messages point to the correct line and are easy to understand, for example:
-
-- number on an RX hub: `dmx number requires hub mode 'tx', not 'rx'.`
-- `uart_num: 0` with the logger on UART0: `uart_num: 0 conflicts with the logger hardware UART. Choose a different uart_num, or set logger baud_rate: 0 / hardware_uart to a USB option.`
-- `uart_num` taken by a `uart:` bus: `uart_num: 1 conflicts with an ESPHome uart: bus (ports assigned to uart: components: [1]).`
-- `uart_num: 2` on ESP32-C3: `uart_num: 2 is not available on ESP32C3. Available UART numbers are 0-1.`
-
-The component had no `MULTI_CONF` at that time. A second `dmx:` hub therefore failed with `expected a dictionary.`, and the check "already used by another dmx instance" could never trigger. The author added `MULTI_CONF` later. The `timeout` option under a sensor is rejected (`[timeout] is an invalid option for [sensor.dmx]`), because the option exists only on the hub. This matters for the example in the documentation. All cases, with the expected and the actual result, are in [`tests/followup_validation_report.md`](tests/followup_validation_report.md). The configurations are in [`tests/followup_validation/`](tests/followup_validation/), the logs are `logs/pr23521_followup_validation_*`.
-
-**Other chips.** These builds compiled and were not run on hardware: ESP32-S3 (ESP-IDF), ESP32-C3 (ESP-IDF, `uart_num: 1`), ESP32 with the Arduino framework as receiver, and ESP32 with the Arduino framework as sender with a light. The compiler printed no warnings, and `esp_dmx` was built from `56a9ba4e` in every case. The memory figures are in the report file.
-
-**`Ignoring invalid DMX packet size`.** The check of the component logged this warning 12 times across all my receive runs of the day, with sizes from 531 to 648 bytes. So `esp_dmx` reports sizes above 513 from time to time, and the check is needed. It did not cause wrong values. I did not look into the cause.
-
-### Regression test of head c9f641b7
-
-The author took over several of my suggestions and pushed the head `c9f641b7`. I installed ESPHome directly from this commit of the pull request (ESPHome 2026.12.0-dev). The firmware therefore uses the components `dmx` and `uart` from the core of that installation, without a local copy of the component. I built under Windows with ESP-IDF 6.1.1 (GCC 15.2.0). `esp_dmx` was built from `56a9ba4e`, the commit to which the branch reference of the component resolves. The tests are repeats of T9, T2, T1 and T8, then the tests of the number platform and of the sensor with `channel_id`, then a new test of short frames.
-
-| Item | Value |
-|---|---|
-| Component | head `c9f641b7` of branch `dmx-core`. The firmware of T1 and T2 contains two additional lines, see the build result below. |
-| Software | ESPHome 2026.12.0-dev installed from the pull request at `c9f641b7`, ESP-IDF 6.1.1, GCC 15.2.0, esp_dmx at commit `56a9ba4e` |
-| Hardware and method | as in the follow-up tests above. My receiver for T1, T2 and T9 is `ir-rf-dmx-test12rx`. The sender of T8 is the one of T8 above. |
-| Combined patch | [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch), see the end of this subsection |
-
-| Test | Question | Duration of the log capture |
-|---|---|---|
-| Build | Does every configuration build on this head? | not applicable |
-| T9 | Does a hub in mode `tx` without light and number platform send? | 60 s |
-| T2 | Is `tx_interval: 1s` kept during a transition? | 130 s |
-| T1 | Is the main loop held up while lights fade? | 160 s |
-| T8 | What do the sensors show when the signal disappears (built-in timeout of this head)? | 170 s |
-| T11 A | Number platform and sensor with `channel_id`, as in the evening test above | about 150 s |
-| T11 B | Sensors behind the end of a short frame (sender with 25 slots) | about 70 s |
-| T12 | The same short frames with a fix for the fixed sensors | about 40 s (full frames) and 45 s (short frames) |
-
-**Build: every configuration with `light: platform: dmx` fails to link under Windows.** The linker reports:
-
-```
-undefined reference to `vtable for esphome::dmx::DMXLightOutput'
-```
-
-The relevant lines are in [`logs/pr23521_followup_c9f641b7_build-error_light-tx.txt`](logs/pr23521_followup_c9f641b7_build-error_light-tx.txt) and [`logs/pr23521_followup_c9f641b7_build-error_light-fade.txt`](logs/pr23521_followup_c9f641b7_build-error_light-fade.txt). The firmware is [`tests/followup_c9f641b7_t2_tx_unchanged.yaml`](tests/followup_c9f641b7_t2_tx_unchanged.yaml). Configurations without a light build without problems. The cause is this. `dmx_light.cpp` and `dmx_light.h` start with `#ifdef USE_LIGHT` without including `esphome/core/defines.h` first. The object file `dmx_light.cpp.obj` is empty (1,296 bytes), although `defines.h` of the build folder defines `USE_LIGHT`. I think that the Linux CI does not show this, because ESPHome uses a precompiled header there that puts `defines.h` in front of every file. ESPHome switches the precompiled header off on Windows for GCC 15.0 to 15.2 (`esphome/build_helpers/pch.py`, `PCH_WINDOWS_CMAKE_OLD_GCC`), and the build log says so (`GCC 15.2.0 cannot load a precompiled header on Windows; compiling without it`). That the precompiled header explains the CI result is my reading of the source and was not tested on Linux. One line `#include "esphome/core/defines.h"` in front of `#ifdef USE_LIGHT` in each of the two files fixes the build. The firmware of T1 and T2 below therefore uses head `c9f641b7` plus these two lines ([`tests/followup_c9f641b7_t1_tx_fade_defines.yaml`](tests/followup_c9f641b7_t1_tx_fade_defines.yaml), [`tests/followup_c9f641b7_t2_tx_defines.yaml`](tests/followup_c9f641b7_t2_tx_defines.yaml)). All other firmware of this subsection uses the head unchanged.
-
-The validation run on this head (see the end of this subsection) shows the same link error for the Arduino framework, for two hubs and for three lights. Each light also adds the warning `extra tokens at end of '#include' directive` (once per light), because `light.py` adds the line `#include "esphome/components/dmx/dmx_light.h";` with a semicolon to `main.cpp`.
-
-**T9: the hub in mode `tx` sends.** The firmware is [`tests/followup_c9f641b7_t9_tx.yaml`](tests/followup_c9f641b7_t9_tx.yaml). My receiver counted 2,219 frames in 72 s, which is 30.82 frames/s. All 71 report lines of the receiver showed a signal.
-
-**T2: `tx_interval` is kept.**
-
-| Phase | Frames/s |
-|---|---|
-| fade up | 1.01 |
-| steady (high) | 1.00 |
-| fade down | 0.94 |
-| steady (low) | 0.98 |
-| all steady phases | 0.99 |
-| all fade phases | 0.97 |
-
-My receiver logged `DMX signal lost` 16 times in this run, which is the message of my receiver component at one frame per second.
-
-**T1: the main loop is not held up.** Three lights (dimmer, RGB, RGBW) fade with a transition of 8 s in a cycle of 40 s, as in T1 above.
-
-| Run | Mean interval fade | Mean interval steady | Difference | Longest interval |
-|---|---|---|---|---|
-| head `c9f641b7` plus two lines | 16.28 ms | 16.20 ms | +0.08 ms | 40.6 ms |
-
-During a transition the `dmx` component needed 0.045 ms per call on average (longest call 1.43 ms), against 0.031 ms (0.51 ms) in the steady phases. The receiver counted 30.8 frames/s during transitions and 30.9 frames/s otherwise. The log contains no `Light write` line.
-
-**T8: the built-in timeout of this head publishes `-1`.** The sender transmits for 30 s, pauses for 20 s and transmits again. The receiver is [`tests/followup_c9f641b7_t8_rx.yaml`](tests/followup_c9f641b7_t8_rx.yaml) with the default `timeout` of 5 s. The warning `[W][dmx]: DMX input timeout` appeared 5.0 s after the start of the pause. The sensors changed to `-1` (5.8 s after the start of the pause in the one-second count of my script). After the signal came back, slot 30 showed 77 again after 0.7 s. The log contains the warning 3 times and no message that the input is restored. The first attempt of this run stopped because the upload to the sending board was not confirmed, so the board kept its old firmware. The log in this repository is the second attempt.
-
-**T11 A: number platform and `channel_id` sensor, as in the evening test above.** The firmware is [`tests/followup_c9f641b7_t11_tx_number.yaml`](tests/followup_c9f641b7_t11_tx_number.yaml) and [`tests/followup_c9f641b7_t11_rx_channel_id.yaml`](tests/followup_c9f641b7_t11_rx_channel_id.yaml). The results are the same as before. The values 77, 120, 255 and 0 arrive, 256 and -1 are rejected by the number component, and 12.5 through the API is shown as 12.5 and sent as 12. The fix that the author took over works: when the channel is set to 0, 513 or 1.5, the sensor publishes NaN once and then nothing, and after the setting returns to 60 it shows 120 right away. The receiver logged `Ignoring invalid DMX packet size` 2 times in this run (571 and 530 bytes).
-
-**T11 B: sensors behind the end of a short frame.** My sender transmits frames of 25 slots (the firmware of T7 above) with slot 20 = 111 and slot 24 = 222. The receiver has two fixed sensors on slots 30 and 60 and the dynamic sensor. Before this part the two fixed sensors held 77 and 120 from the previous sender.
-
-| Sensor | Slot | Result with 25-slot frames |
-|---|---|---|
-| dynamic | 24 | 222 |
-| dynamic | 20 | 111 |
-| dynamic | 60 or 30 (behind the end of the frame) | NaN once, then no publication |
-| fixed | 30 | stays 77 |
-| fixed | 60 | stays 120 |
-
-The extension of the author in commit `f382b686` works for the dynamic sensor. The fixed sensors behave differently. They keep the old values 77 and 120 for as long as the short frames arrive. The same slot therefore shows "unknown" in the dynamic sensor and an outdated value in the fixed sensor.
-
-**T12: fix for the fixed sensors.** I applied the same rule to the fixed sensors: if the slot lies behind the end of the frame, the sensor publishes NaN once (a change of `dmx.cpp` only, [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch), firmware [`tests/followup_c9f641b7_t11_rx_channel_id_static_fix.yaml`](tests/followup_c9f641b7_t11_rx_channel_id_static_fix.yaml)). With full frames both fixed sensors show 77 and 120 as before. With the 25-slot frames both change to NaN, and the dynamic sensor still shows 222 and 111.
-
-**Validation on this head.** I repeated the validation of the evening test above on `c9f641b7`: 21 configurations (the earlier 16 and 5 new cases for two hubs) and 6 builds. The report is [`tests/followup_validation_c9f641b7_report.md`](tests/followup_validation_c9f641b7_report.md), the configurations are in [`tests/followup_validation_c9f641b7/`](tests/followup_validation_c9f641b7/), and the logs are `logs/pr23521_followup_validation_c9_*`. In short:
-
-- `MULTI_CONF` is active. A list of two hubs is accepted, and two hubs with the same `uart_num` are rejected with `uart_num: 1 is already used by another dmx instance.` The check that was unreachable before now works.
-- With two hubs, the source line of that message points to the first hub, although the message belongs to the second one. The message does not say which hub already uses the number.
-- A sensor without `dmx_id` on a configuration with two hubs fails with the standard ESPHome message `Too many candidates found for 'dmx_id'`.
-- The builds for ESP32-S3, ESP32-C3 and ESP32 with Arduino as receiver succeed without compiler warnings. The three builds with a light (Arduino with light and number, two hubs, three lights) fail to link as described above.
-
-**Combined patch.** [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch) is the patch against `c9f641b7` with three changes: the two `defines.h` includes in the light files, NaN for fixed sensors behind the end of the frame, and the removal of the `add_global` line from `light.py` that causes the warning above. The older file [`tests/followup_c9f641b7_light_include.patch`](tests/followup_c9f641b7_light_include.patch) contains only the last change and is part of the combined patch. The combined patch builds without errors and without compiler warnings with a light ([`tests/followup_c9f641b7_t2_tx_defines.yaml`](tests/followup_c9f641b7_t2_tx_defines.yaml) with the combined patch instead of the two lines) and with the sensors of T12.
-
-### Not covered by the evening tests
-
-- Number platform, `channel_id` and short frames were tested only with values from the web interface and the API and with my own sender on my own boards. No console and no fixture was connected.
-- The builds for ESP32-S3, ESP32-C3 and the Arduino framework were not run on hardware.
-- clang-tidy was not run on any of my patches.
-- Two hubs on one board (`MULTI_CONF`) were only validated and compiled for a receiver and a sender, not run on hardware.
-- The link error was seen only under Windows with GCC 15.2. I did not build on Linux.
-- T12 was tested only with the 25-slot sender and with full frames.
 
 ## Retest of pull request #23521 (2026-11-29)
 
