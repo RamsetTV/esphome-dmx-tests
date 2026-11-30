@@ -1,0 +1,317 @@
+# Stufe t3_nach | Start 2026-11-30 14:20:10 | Sender: ir-rf-nt3tx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:15:01 +0100 | Empfaenger: ir-rf-nt3rx-v95, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:30:37 +0100 | Dauer 75 s
+2026-11-30 14:20:11.240 [I][dmxtest:048]: LOOP: n=62 mittel=16.26 ms max=22.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=28.05 ms
+2026-11-30 14:20:11.614 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:11.614 [I][dmxtest:115]: PUB: A30=174 B30=174 D31=174 PKT=174
+2026-11-30 14:20:12.275 [I][dmxtest:048]: LOOP: n=57 mittel=17.72 ms max=20.55 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=28.05 ms
+2026-11-30 14:20:12.493 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:12.575 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:12.575 [I][dmxtest:115]: PUB: A30=188 B30=188 D31=188 PKT=188
+2026-11-30 14:20:12.635 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-30 14:20:12.636 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-30 14:20:12.636 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-30 14:20:12.739 [C][dmx:217]: DMX Hub:
+2026-11-30 14:20:12.739 [C][dmx:218]:   UART: 1
+2026-11-30 14:20:12.739 [C][dmx:219]:   Mode: RX
+2026-11-30 14:20:12.739 [C][dmx:220]:   TX Pin: GPIO17
+2026-11-30 14:20:12.739 [C][dmx:221]:   RX Pin: GPIO16
+2026-11-30 14:20:12.739 [C][dmx:224]:   RTS Pin: GPIO4
+2026-11-30 14:20:12.739 [C][dmx:227]:   TX interval: 25 ms
+2026-11-30 14:20:13.298 [I][dmxtest:048]: LOOP: n=56 mittel=18.04 ms max=30.04 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:13.586 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:13.586 [I][dmxtest:115]: PUB: A30=209 B30=209 D31=209 PKT=208
+2026-11-30 14:20:14.279 [I][dmxtest:048]: LOOP: n=57 mittel=17.81 ms max=21.97 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:14.378 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:14.541 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:14.541 [I][dmxtest:115]: PUB: A30=223 B30=223 D31=223 PKT=223
+2026-11-30 14:20:15.290 [I][dmxtest:048]: LOOP: n=57 mittel=17.65 ms max=22.13 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:15.546 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:15.546 [I][dmxtest:115]: PUB: A30=238 B30=238 D31=238 PKT=237
+2026-11-30 14:20:16.330 [I][dmxtest:048]: LOOP: n=57 mittel=17.76 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:16.378 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:16.530 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:16.745 [I][dmxtest:115]: PUB: A30=250 B30=250 D31=250 PKT=250
+2026-11-30 14:20:17.339 [I][dmxtest:048]: LOOP: n=58 mittel=17.43 ms max=22.13 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:17.526 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:17.652 [I][dmxtest:115]: PUB: A30=266 B30=266 D31=266 PKT=266
+2026-11-30 14:20:18.322 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=22.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:18.372 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:18.513 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:18.677 [I][dmxtest:115]: PUB: A30=282 B30=282 D31=282 PKT=282
+2026-11-30 14:20:19.340 [I][dmxtest:048]: LOOP: n=58 mittel=17.47 ms max=21.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:19.550 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:19.550 [I][dmxtest:115]: PUB: A30=294 B30=294 D31=294 PKT=293
+2026-11-30 14:20:20.530 [I][dmxtest:048]: LOOP: n=58 mittel=17.45 ms max=20.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:20.530 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:20.530 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:20.530 [I][dmxtest:115]: PUB: A30=307 B30=307 D31=307 PKT=307
+2026-11-30 14:20:21.417 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=20.98 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:21.649 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:21.649 [I][dmxtest:115]: PUB: A30=325 B30=325 D31=325 PKT=325
+2026-11-30 14:20:22.465 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=20.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:22.465 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:23.386 [I][dmxtest:048]: LOOP: n=59 mittel=16.98 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:23.596 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+# Messfenster beginnt 2026-11-30 14:20:23.597
+2026-11-30 14:20:24.371 [I][dmxtest:048]: LOOP: n=58 mittel=17.28 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:24.372 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:24.516 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:24.516 [I][dmxtest:115]: PUB: A30=373 B30=373 D31=373 PKT=372
+2026-11-30 14:20:25.391 [I][dmxtest:048]: LOOP: n=58 mittel=17.57 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:25.640 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:25.640 [I][dmxtest:115]: PUB: A30=387 B30=387 D31=387 PKT=386
+2026-11-30 14:20:26.355 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:26.401 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=21.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:26.512 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:26.575 [I][dmxtest:115]: PUB: A30=399 B30=399 D31=399 PKT=399
+2026-11-30 14:20:27.385 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=21.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:27.689 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:27.689 [I][dmxtest:115]: PUB: A30=415 B30=415 D31=415 PKT=414
+2026-11-30 14:20:28.508 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:28.508 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:28.556 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:28.556 [I][dmxtest:115]: PUB: A30=430 B30=430 D31=430 PKT=430
+2026-11-30 14:20:29.440 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:29.535 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:29.535 [I][dmxtest:115]: PUB: A30=444 B30=444 D31=444 PKT=444
+2026-11-30 14:20:30.351 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:30.557 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:30.557 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:30.557 [I][dmxtest:115]: PUB: A30=460 B30=460 D31=460 PKT=459
+2026-11-30 14:20:31.433 [I][dmxtest:048]: LOOP: n=58 mittel=17.45 ms max=20.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:31.687 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:31.687 [I][dmxtest:115]: PUB: A30=474 B30=474 D31=474 PKT=474
+2026-11-30 14:20:32.453 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:32.453 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:32.603 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:32.603 [I][dmxtest:115]: PUB: A30=490 B30=490 D31=490 PKT=490
+2026-11-30 14:20:33.475 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:33.633 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:33.633 [I][dmxtest:115]: PUB: A30=507 B30=507 D31=507 PKT=507
+2026-11-30 14:20:34.397 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:34.454 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=21.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:34.651 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:34.651 [I][dmxtest:115]: PUB: A30=523 B30=523 D31=523 PKT=523
+2026-11-30 14:20:35.470 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:35.527 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:35.527 [I][dmxtest:115]: PUB: A30=540 B30=540 D31=540 PKT=540
+2026-11-30 14:20:36.469 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=20.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:36.469 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:36.605 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:36.606 [I][dmxtest:115]: PUB: A30=554 B30=554 D31=554 PKT=554
+2026-11-30 14:20:37.510 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:37.562 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:37.562 [I][dmxtest:115]: PUB: A30=570 B30=570 D31=570 PKT=570
+2026-11-30 14:20:38.503 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:38.503 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=23.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:38.635 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:38.635 [I][dmxtest:115]: PUB: A30=585 B30=585 D31=585 PKT=585
+2026-11-30 14:20:39.585 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:39.586 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:39.586 [I][dmxtest:115]: PUB: A30=601 B30=601 D31=601 PKT=601
+2026-11-30 14:20:40.440 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:40.490 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:40.542 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:40.542 [I][dmxtest:115]: PUB: A30=615 B30=615 D31=615 PKT=615
+2026-11-30 14:20:41.465 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:41.514 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:41.514 [I][dmxtest:115]: PUB: A30=631 B30=631 D31=631 PKT=630
+2026-11-30 14:20:42.632 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:42.632 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:42.632 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:42.632 [I][dmxtest:115]: PUB: A30=645 B30=645 D31=645 PKT=645
+2026-11-30 14:20:43.505 [I][dmxtest:048]: LOOP: n=58 mittel=17.55 ms max=20.98 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:43.556 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:43.556 [I][dmxtest:115]: PUB: A30=661 B30=661 D31=661 PKT=661
+2026-11-30 14:20:44.438 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:44.488 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:44.534 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:44.534 [I][dmxtest:115]: PUB: A30=676 B30=676 D31=676 PKT=676
+2026-11-30 14:20:45.539 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:45.539 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:45.539 [I][dmxtest:115]: PUB: A30=691 B30=691 D31=691 PKT=691
+2026-11-30 14:20:46.475 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:46.530 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=23.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:46.530 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:46.530 [I][dmxtest:115]: PUB: A30=704 B30=704 D31=704 PKT=704
+2026-11-30 14:20:47.649 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:47.649 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:47.650 [I][dmxtest:115]: PUB: A30=718 B30=718 D31=718 PKT=718
+2026-11-30 14:20:48.420 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:48.590 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=20.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:48.590 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:48.590 [I][dmxtest:115]: PUB: A30=733 B30=733 D31=733 PKT=733
+2026-11-30 14:20:49.576 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:49.576 [I][dmxtest:115]: PUB: A30=747 B30=747 D31=747 PKT=747
+2026-11-30 14:20:49.576 [I][dmxtest:048]: LOOP: n=58 mittel=17.48 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:50.439 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:50.622 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:50.622 [I][dmxtest:115]: PUB: A30=761 B30=761 D31=761 PKT=761
+2026-11-30 14:20:50.622 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:51.540 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:51.540 [I][dmxtest:115]: PUB: A30=776 B30=776 D31=776 PKT=776
+2026-11-30 14:20:51.595 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:52.565 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:52.565 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:52.565 [I][dmxtest:115]: PUB: A30=789 B30=789 D31=789 PKT=789
+2026-11-30 14:20:52.565 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:53.544 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:53.544 [I][dmxtest:115]: PUB: A30=803 B30=803 D31=803 PKT=802
+2026-11-30 14:20:53.544 [I][dmxtest:048]: LOOP: n=58 mittel=17.47 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:54.412 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:54.526 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:54.526 [I][dmxtest:115]: PUB: A30=820 B30=820 D31=820 PKT=820
+2026-11-30 14:20:54.726 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=21.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:55.549 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:55.549 [I][dmxtest:115]: PUB: A30=835 B30=835 D31=835 PKT=835
+2026-11-30 14:20:55.744 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:56.569 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:20:56.569 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:56.569 [I][dmxtest:115]: PUB: A30=849 B30=849 D31=849 PKT=849
+2026-11-30 14:20:56.624 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=22.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:57.587 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:20:57.587 [I][dmxtest:115]: PUB: A30=862 B30=862 D31=862 PKT=862
+2026-11-30 14:20:57.587 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=21.98 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:58.363 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:20:58.614 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:58.614 [I][dmxtest:115]: PUB: A30=881 B30=881 D31=881 PKT=880
+2026-11-30 14:20:58.614 [I][dmxtest:048]: LOOP: n=57 mittel=17.68 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:20:59.532 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:20:59.532 [I][dmxtest:115]: PUB: A30=898 B30=898 D31=898 PKT=897
+2026-11-30 14:20:59.582 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.14 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:21:00.452 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:00.565 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:00.565 [I][dmxtest:115]: PUB: A30=915 B30=915 D31=915 PKT=915
+2026-11-30 14:21:00.611 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=20.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:21:01.515 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:01.578 [I][dmxtest:115]: PUB: A30=931 B30=931 D31=931 PKT=931
+2026-11-30 14:21:01.640 [I][dmxtest:048]: LOOP: n=57 mittel=17.65 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:21:02.633 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:02.633 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:02.633 [I][dmxtest:115]: PUB: A30=947 B30=947 D31=947 PKT=947
+2026-11-30 14:21:02.633 [I][dmxtest:048]: LOOP: n=57 mittel=17.74 ms max=24.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.04 ms
+2026-11-30 14:21:03.547 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:03.547 [I][dmxtest:115]: PUB: A30=962 B30=962 D31=962 PKT=962
+2026-11-30 14:21:03.734 [I][dmxtest:048]: LOOP: n=56 mittel=17.96 ms max=33.06 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:04.388 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:04.549 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:04.550 [I][dmxtest:115]: PUB: A30=979 B30=979 D31=979 PKT=978
+2026-11-30 14:21:04.652 [I][dmxtest:048]: LOOP: n=57 mittel=17.68 ms max=22.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:05.533 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:05.533 [I][dmxtest:115]: PUB: A30=994 B30=994 D31=994 PKT=994
+2026-11-30 14:21:05.635 [I][dmxtest:048]: LOOP: n=57 mittel=17.77 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:06.395 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:06.609 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:06.610 [I][dmxtest:115]: PUB: A30=1014 B30=1014 D31=1014 PKT=1013
+2026-11-30 14:21:06.656 [I][dmxtest:048]: LOOP: n=56 mittel=17.86 ms max=22.84 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:07.619 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:07.619 [I][dmxtest:115]: PUB: A30=1030 B30=1030 D31=1030 PKT=1030
+2026-11-30 14:21:07.669 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:08.456 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:08.555 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:08.555 [I][dmxtest:115]: PUB: A30=1045 B30=1045 D31=1045 PKT=1045
+2026-11-30 14:21:08.725 [I][dmxtest:048]: LOOP: n=57 mittel=17.70 ms max=21.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:09.525 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:09.586 [I][dmxtest:115]: PUB: A30=1064 B30=1064 D31=1064 PKT=1064
+2026-11-30 14:21:09.775 [I][dmxtest:048]: LOOP: n=57 mittel=17.81 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:10.422 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:10.592 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:10.592 [I][dmxtest:115]: PUB: A30=1079 B30=1079 D31=1079 PKT=1079
+2026-11-30 14:21:10.818 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:11.615 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:11.615 [I][dmxtest:115]: PUB: A30=1096 B30=1096 D31=1096 PKT=1096
+2026-11-30 14:21:11.722 [I][dmxtest:048]: LOOP: n=58 mittel=17.53 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:12.440 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:12.652 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:12.652 [I][dmxtest:115]: PUB: A30=1112 B30=1112 D31=1112 PKT=1112
+2026-11-30 14:21:12.841 [I][dmxtest:048]: LOOP: n=57 mittel=17.74 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:13.560 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:13.560 [I][dmxtest:115]: PUB: A30=1131 B30=1131 D31=1131 PKT=1131
+2026-11-30 14:21:13.868 [I][dmxtest:048]: LOOP: n=57 mittel=17.70 ms max=21.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:14.382 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:14.529 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:14.529 [I][dmxtest:115]: PUB: A30=1148 B30=1148 D31=1148 PKT=1148
+2026-11-30 14:21:14.751 [I][dmxtest:048]: LOOP: n=57 mittel=17.77 ms max=21.39 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:15.609 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:15.609 [I][dmxtest:115]: PUB: A30=1163 B30=1163 D31=1163 PKT=1163
+2026-11-30 14:21:15.812 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=20.97 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:16.527 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:16.527 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:16.527 [I][dmxtest:115]: PUB: A30=1180 B30=1180 D31=1180 PKT=1180
+2026-11-30 14:21:16.735 [I][dmxtest:048]: LOOP: n=57 mittel=17.74 ms max=22.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:17.556 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:17.556 [I][dmxtest:115]: PUB: A30=1195 B30=1195 D31=1195 PKT=1195
+2026-11-30 14:21:17.736 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.16 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:18.477 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:18.529 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:18.529 [I][dmxtest:115]: PUB: A30=1209 B30=1209 D31=1209 PKT=1209
+2026-11-30 14:21:18.742 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=22.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:19.535 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:19.607 [I][dmxtest:115]: PUB: A30=1226 B30=1226 D31=1226 PKT=1226
+2026-11-30 14:21:19.724 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:20.524 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:20.584 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:20.584 [I][dmxtest:115]: PUB: A30=1242 B30=1242 D31=1242 PKT=1242
+2026-11-30 14:21:20.751 [I][dmxtest:048]: LOOP: n=57 mittel=17.74 ms max=22.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:21.558 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:21.558 [I][dmxtest:115]: PUB: A30=1261 B30=1261 D31=1261 PKT=1260
+2026-11-30 14:21:21.855 [I][dmxtest:048]: LOOP: n=57 mittel=17.77 ms max=22.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:22.421 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:22.572 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:22.572 [I][dmxtest:115]: PUB: A30=1277 B30=1277 D31=1277 PKT=1277
+2026-11-30 14:21:22.774 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=21.15 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:23.652 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:23.652 [I][dmxtest:115]: PUB: A30=1292 B30=1292 D31=1292 PKT=1292
+2026-11-30 14:21:23.803 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:24.366 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:24.526 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:24.581 [I][dmxtest:115]: PUB: A30=1305 B30=1305 D31=1305 PKT=1305
+2026-11-30 14:21:24.825 [I][dmxtest:048]: LOOP: n=57 mittel=17.77 ms max=22.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:25.542 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:25.542 [I][dmxtest:115]: PUB: A30=1322 B30=1322 D31=1322 PKT=1321
+2026-11-30 14:21:25.807 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=22.10 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:26.460 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:26.565 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:26.565 [I][dmxtest:115]: PUB: A30=1336 B30=1336 D31=1336 PKT=1335
+2026-11-30 14:21:26.874 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:27.381 [W][dmx:075]: Ignoring invalid DMX packet size (604 bytes)
+2026-11-30 14:21:27.597 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:27.597 [I][dmxtest:115]: PUB: A30=1350 B30=1350 D31=1350 PKT=1350
+2026-11-30 14:21:27.795 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:28.617 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:28.617 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:28.617 [I][dmxtest:115]: PUB: A30=1363 B30=1363 D31=1363 PKT=1363
+2026-11-30 14:21:28.814 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=23.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:29.641 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:29.641 [I][dmxtest:115]: PUB: A30=1377 B30=1377 D31=1377 PKT=1377
+2026-11-30 14:21:29.838 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:30.358 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:30.557 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:30.662 [I][dmxtest:115]: PUB: A30=1392 B30=1392 D31=1392 PKT=1392
+2026-11-30 14:21:30.843 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=20.46 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:31.539 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:31.539 [I][dmxtest:115]: PUB: A30=1407 B30=1407 D31=1407 PKT=1407
+2026-11-30 14:21:31.887 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=21.48 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:32.515 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:32.568 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:32.568 [I][dmxtest:115]: PUB: A30=1423 B30=1423 D31=1423 PKT=1423
+2026-11-30 14:21:32.829 [I][dmxtest:048]: LOOP: n=57 mittel=17.72 ms max=23.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:33.541 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:33.542 [I][dmxtest:115]: PUB: A30=1437 B30=1437 D31=1437 PKT=1437
+2026-11-30 14:21:33.846 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=20.97 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:34.451 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:34.530 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:34.587 [I][dmxtest:115]: PUB: A30=1451 B30=1451 D31=1451 PKT=1451
+2026-11-30 14:21:34.888 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:35.581 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:35.581 [I][dmxtest:115]: PUB: A30=1467 B30=1467 D31=1467 PKT=1467
+2026-11-30 14:21:35.884 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=20.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:36.402 [I][dmxtest:108]: SENSOR D31: 20.0
+2026-11-30 14:21:36.605 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:36.605 [I][dmxtest:115]: PUB: A30=1483 B30=1483 D31=1483 PKT=1482
+2026-11-30 14:21:36.855 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=21.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:37.627 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 20, Kanal 1-13 Summe 0
+2026-11-30 14:21:37.627 [I][dmxtest:115]: PUB: A30=1501 B30=1501 D31=1501 PKT=1500
+2026-11-30 14:21:37.933 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=33.06 ms
+2026-11-30 14:21:38.449 [I][dmxtest:108]: SENSOR D31: 10.0
+2026-11-30 14:21:38.593 [I][dmxtest:117]: RX: Kanal 30 = 77, Kanal 31 = 10, Kanal 1-13 Summe 0
+2026-11-30 14:21:38.593 [I][dmxtest:115]: PUB: A30=1514 B30=1514 D31=1514 PKT=1514

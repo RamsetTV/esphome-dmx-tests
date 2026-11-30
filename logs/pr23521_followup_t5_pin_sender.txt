@@ -1,0 +1,159 @@
+# Stufe t5_pin | Start 2026-11-30 14:21:55 | Sender: ir-rf-nt3tx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:15:01 +0100 | Empfaenger: ir-rf-nt5rx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:32:36 +0100 | Dauer 75 s
+2026-11-30 14:21:55.461 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.90 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:21:56.311 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:21:56.469 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (181 Pruefungen, Verletzungen 0)
+2026-11-30 14:21:56.469 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:21:57.467 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=17.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:21:58.311 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:21:58.462 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:21:59.474 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:00.311 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:00.466 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:01.414 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-30 14:22:01.414 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-30 14:22:01.414 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-30 14:22:01.415 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (186 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:01.415 [C][dmx:217]: DMX Hub:
+2026-11-30 14:22:01.415 [C][dmx:218]:   UART: 1
+2026-11-30 14:22:01.490 [C][dmx:219]:   Mode: TX
+2026-11-30 14:22:01.490 [C][dmx:220]:   TX Pin: GPIO17
+2026-11-30 14:22:01.490 [C][dmx:221]:   RX Pin: GPIO16
+2026-11-30 14:22:01.490 [C][dmx:224]:   RTS Pin: GPIO4
+2026-11-30 14:22:01.491 [C][dmx:227]:   TX interval: 25 ms
+2026-11-30 14:22:01.491 [I][dmxtest:048]: LOOP: n=62 mittel=16.38 ms max=26.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:02.312 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:02.504 [I][dmxtest:048]: LOOP: n=61 mittel=16.60 ms max=22.71 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:03.509 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=20.29 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:04.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:04.567 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.30 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:05.499 [I][dmxtest:048]: LOOP: n=64 mittel=15.67 ms max=18.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:06.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:06.395 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (191 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:06.501 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=19.23 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+# Messfenster beginnt 2026-11-30 14:22:08.501
+2026-11-30 14:22:09.530 [I][dmxtest:048]: LOOP: n=63 mittel=16.00 ms max=20.16 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:10.310 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:10.531 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:11.394 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (196 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:11.534 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.82 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:12.315 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:12.547 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:13.546 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.91 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:14.312 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:14.540 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:15.541 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:16.329 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:16.411 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (201 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:16.642 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.91 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:17.554 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.18 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:18.314 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:18.582 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:19.550 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:20.322 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:20.553 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:21.400 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (206 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:21.561 [I][dmxtest:048]: LOOP: n=62 mittel=16.14 ms max=18.93 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:22.311 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:22.574 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:23.556 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:24.321 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:24.557 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:26.278 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.44 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:26.474 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:26.474 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (211 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:26.568 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:27.593 [I][dmxtest:048]: LOOP: n=62 mittel=16.14 ms max=18.83 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:28.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:28.569 [I][dmxtest:048]: LOOP: n=62 mittel=16.23 ms max=19.19 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:29.585 [I][dmxtest:048]: LOOP: n=63 mittel=16.13 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:30.315 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:30.589 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:31.397 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (216 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:31.594 [I][dmxtest:048]: LOOP: n=62 mittel=16.26 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:32.314 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:32.610 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:33.614 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:34.311 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:34.608 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:35.613 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:36.312 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:36.414 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (221 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:36.610 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.92 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:37.629 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:38.326 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:38.632 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:39.627 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:40.311 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:40.629 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:41.398 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (226 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:41.632 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:42.339 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:42.645 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:43.633 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:44.315 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:44.635 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.34 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:45.636 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:46.335 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:46.396 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (231 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:46.642 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:47.667 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:48.315 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:48.667 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:49.669 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:50.325 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:50.672 [I][dmxtest:048]: LOOP: n=62 mittel=16.21 ms max=19.35 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:51.399 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (236 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:51.675 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:52.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:52.682 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:53.707 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:54.320 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:54.691 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:55.705 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.90 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:56.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:22:56.477 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (241 Pruefungen, Verletzungen 0)
+2026-11-30 14:22:56.714 [I][dmxtest:048]: LOOP: n=62 mittel=16.23 ms max=19.18 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:57.725 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.18 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:58.315 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:22:58.734 [I][dmxtest:048]: LOOP: n=62 mittel=16.14 ms max=18.88 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:22:59.747 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.89 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:00.317 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:23:00.772 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.20 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:01.399 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (246 Pruefungen, Verletzungen 0)
+2026-11-30 14:23:01.746 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.18 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:02.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:23:02.754 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.18 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:03.752 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.20 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:04.318 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:23:04.764 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:05.768 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:06.314 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:23:06.512 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (251 Pruefungen, Verletzungen 0)
+2026-11-30 14:23:06.758 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.24 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:07.758 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.37 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:08.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:23:08.760 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.18 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:09.787 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.20 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:10.428 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:23:10.785 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.88 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:11.400 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (256 Pruefungen, Verletzungen 0)
+2026-11-30 14:23:11.779 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.89 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:12.348 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:23:12.784 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=18.88 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:13.796 [I][dmxtest:048]: LOOP: n=63 mittel=16.09 ms max=18.89 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:14.316 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:23:14.800 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.20 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:15.823 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.21 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:16.315 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:23:16.442 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (261 Pruefungen, Verletzungen 0)
+2026-11-30 14:23:16.827 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=18.90 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:17.836 [I][dmxtest:048]: LOOP: n=63 mittel=16.13 ms max=18.90 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:18.319 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:23:18.833 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.19 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:19.840 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:20.334 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 20
+2026-11-30 14:23:20.841 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.29 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:21.402 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (266 Pruefungen, Verletzungen 0)
+2026-11-30 14:23:21.844 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=20.31 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms
+2026-11-30 14:23:22.313 [I][dmxtest:078]: SENDER: Kanal 30 = 77, Kanal 31 = 10
+2026-11-30 14:23:22.835 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.25 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.30 ms

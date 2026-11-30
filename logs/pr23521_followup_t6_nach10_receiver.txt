@@ -1,0 +1,276 @@
+# Stufe t6_nach10 | Start 2026-11-30 14:26:10 | Sender: ir-rf-nt3tx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:15:01 +0100 | Empfaenger: ir-rf-nt6rx-v95-10, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:36:37 +0100 | Dauer 120 s
+2026-11-30 14:26:10.667 [I][dmxtest:048]: LOOP: n=61 mittel=16.64 ms max=23.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.67 ms
+2026-11-30 14:26:10.983 [I][dmxtest:129]: T6: sek=9 pub=160 pkt=16 heap=185972 minheap=182608 rssi=-68
+2026-11-30 14:26:11.752 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.67 ms
+2026-11-30 14:26:12.004 [I][dmxtest:129]: T6: sek=10 pub=140 pkt=14 heap=185960 minheap=182200 rssi=-69
+2026-11-30 14:26:12.158 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-30 14:26:12.158 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-30 14:26:12.158 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-30 14:26:12.237 [C][dmx:217]: DMX Hub:
+2026-11-30 14:26:12.237 [C][dmx:218]:   UART: 1
+2026-11-30 14:26:12.238 [C][dmx:219]:   Mode: RX
+2026-11-30 14:26:12.238 [C][dmx:220]:   TX Pin: GPIO17
+2026-11-30 14:26:12.238 [C][dmx:221]:   RX Pin: GPIO16
+2026-11-30 14:26:12.238 [C][dmx:224]:   RTS Pin: GPIO4
+2026-11-30 14:26:12.238 [C][dmx:227]:   TX interval: 25 ms
+2026-11-30 14:26:12.680 [I][dmxtest:048]: LOOP: n=53 mittel=18.89 ms max=27.87 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:12.985 [I][dmxtest:129]: T6: sek=11 pub=170 pkt=17 heap=186836 minheap=172868 rssi=-68
+2026-11-30 14:26:13.702 [I][dmxtest:048]: LOOP: n=55 mittel=18.47 ms max=23.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:14.001 [I][dmxtest:129]: T6: sek=12 pub=160 pkt=16 heap=185276 minheap=172868 rssi=-67
+2026-11-30 14:26:14.729 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:14.967 [I][dmxtest:129]: T6: sek=13 pub=160 pkt=16 heap=186836 minheap=172868 rssi=-67
+2026-11-30 14:26:15.752 [I][dmxtest:048]: LOOP: n=54 mittel=18.78 ms max=24.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:15.962 [I][dmxtest:129]: T6: sek=14 pub=190 pkt=18 heap=185276 minheap=172868 rssi=-68
+2026-11-30 14:26:16.715 [I][dmxtest:048]: LOOP: n=56 mittel=17.89 ms max=24.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:17.024 [I][dmxtest:129]: T6: sek=15 pub=150 pkt=15 heap=182584 minheap=172868 rssi=-68
+2026-11-30 14:26:17.767 [I][dmxtest:048]: LOOP: n=55 mittel=18.35 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:18.006 [I][dmxtest:129]: T6: sek=16 pub=160 pkt=16 heap=187384 minheap=172868 rssi=-68
+2026-11-30 14:26:18.758 [I][dmxtest:048]: LOOP: n=54 mittel=18.63 ms max=24.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:18.966 [I][dmxtest:129]: T6: sek=17 pub=170 pkt=18 heap=187372 minheap=172868 rssi=-67
+2026-11-30 14:26:19.776 [I][dmxtest:048]: LOOP: n=55 mittel=18.35 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:20.001 [I][dmxtest:129]: T6: sek=18 pub=140 pkt=14 heap=187384 minheap=172868 rssi=-68
+2026-11-30 14:26:20.766 [I][dmxtest:048]: LOOP: n=56 mittel=18.14 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:20.997 [I][dmxtest:129]: T6: sek=19 pub=150 pkt=14 heap=185824 minheap=172868 rssi=-68
+2026-11-30 14:26:21.760 [I][dmxtest:048]: LOOP: n=54 mittel=18.52 ms max=26.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:21.993 [I][dmxtest:129]: T6: sek=20 pub=140 pkt=15 heap=185812 minheap=172868 rssi=-68
+2026-11-30 14:26:22.759 [I][dmxtest:048]: LOOP: n=57 mittel=17.67 ms max=22.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:22.972 [I][dmxtest:129]: T6: sek=21 pub=170 pkt=17 heap=185828 minheap=172868 rssi=-68
+# Messfenster beginnt 2026-11-30 14:26:22.972
+2026-11-30 14:26:23.774 [I][dmxtest:048]: LOOP: n=55 mittel=18.35 ms max=23.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:24.013 [I][dmxtest:129]: T6: sek=22 pub=190 pkt=18 heap=185948 minheap=172868 rssi=-68
+2026-11-30 14:26:24.814 [I][dmxtest:048]: LOOP: n=54 mittel=18.57 ms max=25.90 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:25.061 [I][dmxtest:129]: T6: sek=23 pub=160 pkt=16 heap=182492 minheap=172868 rssi=-68
+2026-11-30 14:26:25.815 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:25.993 [I][dmxtest:129]: T6: sek=24 pub=150 pkt=15 heap=184284 minheap=172868 rssi=-68
+2026-11-30 14:26:26.818 [I][dmxtest:048]: LOOP: n=55 mittel=18.47 ms max=24.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:26.983 [I][dmxtest:129]: T6: sek=25 pub=150 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:27.825 [I][dmxtest:048]: LOOP: n=55 mittel=18.45 ms max=23.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:27.982 [I][dmxtest:129]: T6: sek=26 pub=160 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:28.849 [I][dmxtest:048]: LOOP: n=54 mittel=18.59 ms max=25.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:28.962 [I][dmxtest:129]: T6: sek=27 pub=150 pkt=15 heap=188964 minheap=172868 rssi=-68
+2026-11-30 14:26:29.826 [I][dmxtest:048]: LOOP: n=55 mittel=18.47 ms max=24.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:29.975 [I][dmxtest:129]: T6: sek=28 pub=150 pkt=15 heap=188964 minheap=172868 rssi=-68
+2026-11-30 14:26:30.847 [I][dmxtest:048]: LOOP: n=54 mittel=18.52 ms max=23.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:31.014 [I][dmxtest:129]: T6: sek=29 pub=180 pkt=18 heap=185704 minheap=172868 rssi=-67
+2026-11-30 14:26:32.025 [I][dmxtest:048]: LOOP: n=55 mittel=18.35 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:32.025 [I][dmxtest:129]: T6: sek=30 pub=120 pkt=12 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:26:32.848 [I][dmxtest:048]: LOOP: n=55 mittel=18.38 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:33.056 [I][dmxtest:129]: T6: sek=31 pub=150 pkt=15 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:26:33.872 [I][dmxtest:048]: LOOP: n=55 mittel=18.42 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:33.975 [I][dmxtest:129]: T6: sek=32 pub=160 pkt=16 heap=185832 minheap=172868 rssi=-67
+2026-11-30 14:26:34.900 [I][dmxtest:048]: LOOP: n=55 mittel=18.22 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:35.009 [I][dmxtest:129]: T6: sek=33 pub=130 pkt=13 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:35.931 [I][dmxtest:048]: LOOP: n=55 mittel=18.20 ms max=23.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:35.995 [I][dmxtest:129]: T6: sek=34 pub=120 pkt=12 heap=187392 minheap=172868 rssi=-67
+2026-11-30 14:26:36.888 [I][dmxtest:048]: LOOP: n=55 mittel=18.20 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:36.977 [I][dmxtest:129]: T6: sek=35 pub=140 pkt=14 heap=185832 minheap=172868 rssi=-67
+2026-11-30 14:26:37.919 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:37.979 [I][dmxtest:129]: T6: sek=36 pub=160 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:38.888 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=24.42 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:38.996 [I][dmxtest:129]: T6: sek=37 pub=170 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:39.922 [I][dmxtest:048]: LOOP: n=54 mittel=18.57 ms max=24.73 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:39.989 [I][dmxtest:129]: T6: sek=38 pub=170 pkt=18 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:40.889 [I][dmxtest:048]: LOOP: n=54 mittel=18.65 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:40.964 [I][dmxtest:129]: T6: sek=39 pub=160 pkt=16 heap=188964 minheap=172868 rssi=-68
+2026-11-30 14:26:41.919 [I][dmxtest:048]: LOOP: n=55 mittel=18.31 ms max=22.68 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:41.970 [I][dmxtest:129]: T6: sek=40 pub=170 pkt=16 heap=184284 minheap=172868 rssi=-68
+2026-11-30 14:26:42.916 [I][dmxtest:048]: LOOP: n=55 mittel=18.51 ms max=24.41 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:43.013 [I][dmxtest:129]: T6: sek=41 pub=170 pkt=17 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:26:44.004 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=23.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:44.005 [I][dmxtest:129]: T6: sek=42 pub=150 pkt=15 heap=185832 minheap=172868 rssi=-67
+2026-11-30 14:26:45.028 [I][dmxtest:048]: LOOP: n=55 mittel=18.40 ms max=22.97 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:45.028 [I][dmxtest:129]: T6: sek=43 pub=140 pkt=15 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:26:45.949 [I][dmxtest:048]: LOOP: n=54 mittel=18.52 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:45.985 [I][dmxtest:129]: T6: sek=44 pub=170 pkt=17 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:26:46.951 [I][dmxtest:048]: LOOP: n=54 mittel=18.59 ms max=25.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:46.998 [I][dmxtest:129]: T6: sek=45 pub=160 pkt=15 heap=185832 minheap=172868 rssi=-67
+2026-11-30 14:26:47.948 [I][dmxtest:048]: LOOP: n=55 mittel=18.18 ms max=24.54 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:48.011 [I][dmxtest:129]: T6: sek=46 pub=120 pkt=13 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:26:48.944 [I][dmxtest:048]: LOOP: n=54 mittel=18.57 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:49.024 [I][dmxtest:129]: T6: sek=47 pub=170 pkt=17 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:26:49.961 [I][dmxtest:048]: LOOP: n=55 mittel=18.47 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:50.024 [I][dmxtest:129]: T6: sek=48 pub=160 pkt=16 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:26:51.022 [I][dmxtest:048]: LOOP: n=54 mittel=18.61 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:51.023 [I][dmxtest:129]: T6: sek=49 pub=170 pkt=17 heap=184116 minheap=172868 rssi=-68
+2026-11-30 14:26:52.071 [I][dmxtest:129]: T6: sek=50 pub=120 pkt=12 heap=185708 minheap=172868 rssi=-68
+2026-11-30 14:26:52.071 [I][dmxtest:048]: LOOP: n=56 mittel=18.14 ms max=24.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:53.016 [I][dmxtest:129]: T6: sek=51 pub=130 pkt=13 heap=187392 minheap=172868 rssi=-67
+2026-11-30 14:26:53.016 [I][dmxtest:048]: LOOP: n=55 mittel=18.24 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:53.999 [I][dmxtest:129]: T6: sek=52 pub=150 pkt=14 heap=185832 minheap=172868 rssi=-67
+2026-11-30 14:26:53.999 [I][dmxtest:048]: LOOP: n=55 mittel=18.31 ms max=22.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:55.005 [I][dmxtest:129]: T6: sek=53 pub=160 pkt=17 heap=187392 minheap=172868 rssi=-69
+2026-11-30 14:26:55.005 [I][dmxtest:048]: LOOP: n=55 mittel=18.36 ms max=23.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:56.005 [I][dmxtest:129]: T6: sek=54 pub=110 pkt=10 heap=185540 minheap=172868 rssi=-68
+2026-11-30 14:26:56.065 [I][dmxtest:048]: LOOP: n=56 mittel=18.14 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:56.990 [I][dmxtest:129]: T6: sek=55 pub=180 pkt=19 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:26:57.066 [I][dmxtest:048]: LOOP: n=54 mittel=18.59 ms max=23.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:58.033 [I][dmxtest:129]: T6: sek=56 pub=140 pkt=14 heap=186056 minheap=172868 rssi=-68
+2026-11-30 14:26:58.091 [I][dmxtest:048]: LOOP: n=55 mittel=18.31 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:26:59.059 [I][dmxtest:129]: T6: sek=57 pub=130 pkt=13 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:26:59.110 [I][dmxtest:048]: LOOP: n=56 mittel=18.14 ms max=23.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:27:00.082 [I][dmxtest:129]: T6: sek=58 pub=140 pkt=14 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:27:00.082 [I][dmxtest:048]: LOOP: n=55 mittel=18.18 ms max=23.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:27:01.004 [I][dmxtest:129]: T6: sek=59 pub=190 pkt=19 heap=185832 minheap=172868 rssi=-67
+2026-11-30 14:27:01.163 [I][dmxtest:048]: LOOP: n=53 mittel=19.00 ms max=25.97 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:27:02.027 [I][dmxtest:129]: T6: sek=60 pub=150 pkt=14 heap=185404 minheap=172868 rssi=-68
+2026-11-30 14:27:02.073 [I][dmxtest:048]: LOOP: n=55 mittel=18.38 ms max=24.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.87 ms
+2026-11-30 14:27:03.028 [I][dmxtest:129]: T6: sek=61 pub=180 pkt=19 heap=185844 minheap=172868 rssi=-69
+2026-11-30 14:27:03.095 [I][dmxtest:048]: LOOP: n=53 mittel=19.13 ms max=38.11 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:03.976 [I][dmxtest:129]: T6: sek=62 pub=140 pkt=14 heap=188964 minheap=172868 rssi=-68
+2026-11-30 14:27:04.105 [I][dmxtest:048]: LOOP: n=55 mittel=18.22 ms max=22.91 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:05.002 [I][dmxtest:129]: T6: sek=63 pub=170 pkt=17 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:27:05.111 [I][dmxtest:048]: LOOP: n=54 mittel=18.68 ms max=24.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:06.074 [I][dmxtest:129]: T6: sek=64 pub=180 pkt=18 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:27:06.134 [I][dmxtest:048]: LOOP: n=54 mittel=18.61 ms max=23.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:07.049 [I][dmxtest:129]: T6: sek=65 pub=170 pkt=17 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:27:07.103 [I][dmxtest:048]: LOOP: n=54 mittel=18.57 ms max=23.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:08.081 [I][dmxtest:129]: T6: sek=66 pub=160 pkt=16 heap=186936 minheap=172868 rssi=-68
+2026-11-30 14:27:08.190 [I][dmxtest:048]: LOOP: n=54 mittel=18.58 ms max=26.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:08.990 [I][dmxtest:129]: T6: sek=67 pub=160 pkt=16 heap=188952 minheap=172868 rssi=-67
+2026-11-30 14:27:09.142 [I][dmxtest:048]: LOOP: n=54 mittel=18.52 ms max=23.68 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:09.977 [I][dmxtest:129]: T6: sek=68 pub=160 pkt=16 heap=188964 minheap=172868 rssi=-69
+2026-11-30 14:27:10.146 [I][dmxtest:048]: LOOP: n=54 mittel=18.67 ms max=23.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:11.019 [I][dmxtest:129]: T6: sek=69 pub=190 pkt=18 heap=187404 minheap=172868 rssi=-67
+2026-11-30 14:27:11.141 [I][dmxtest:048]: LOOP: n=53 mittel=18.89 ms max=24.44 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:12.020 [I][dmxtest:129]: T6: sek=70 pub=190 pkt=19 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:27:12.167 [I][dmxtest:048]: LOOP: n=54 mittel=18.83 ms max=23.98 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:12.989 [I][dmxtest:129]: T6: sek=71 pub=160 pkt=17 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:13.150 [I][dmxtest:048]: LOOP: n=54 mittel=18.54 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:14.013 [I][dmxtest:129]: T6: sek=72 pub=180 pkt=18 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:14.142 [I][dmxtest:048]: LOOP: n=54 mittel=18.70 ms max=23.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:14.986 [I][dmxtest:129]: T6: sek=73 pub=190 pkt=18 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:27:15.188 [I][dmxtest:048]: LOOP: n=54 mittel=18.74 ms max=25.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:16.067 [I][dmxtest:129]: T6: sek=74 pub=160 pkt=17 heap=187404 minheap=172868 rssi=-67
+2026-11-30 14:27:16.184 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:16.985 [I][dmxtest:129]: T6: sek=75 pub=170 pkt=16 heap=184496 minheap=172868 rssi=-68
+2026-11-30 14:27:17.188 [I][dmxtest:048]: LOOP: n=54 mittel=18.69 ms max=24.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:18.005 [I][dmxtest:129]: T6: sek=76 pub=190 pkt=19 heap=184740 minheap=172868 rssi=-68
+2026-11-30 14:27:18.210 [I][dmxtest:048]: LOOP: n=54 mittel=18.80 ms max=25.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:19.087 [I][dmxtest:129]: T6: sek=77 pub=190 pkt=20 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:27:19.211 [I][dmxtest:048]: LOOP: n=54 mittel=18.83 ms max=25.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:20.050 [I][dmxtest:129]: T6: sek=78 pub=170 pkt=17 heap=187404 minheap=172868 rssi=-67
+2026-11-30 14:27:20.211 [I][dmxtest:048]: LOOP: n=54 mittel=18.59 ms max=23.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:21.028 [I][dmxtest:129]: T6: sek=79 pub=170 pkt=17 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:21.256 [I][dmxtest:048]: LOOP: n=55 mittel=18.58 ms max=24.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:21.996 [I][dmxtest:129]: T6: sek=80 pub=180 pkt=18 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:22.244 [I][dmxtest:048]: LOOP: n=54 mittel=18.68 ms max=24.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:22.996 [I][dmxtest:129]: T6: sek=81 pub=180 pkt=18 heap=185832 minheap=172868 rssi=-69
+2026-11-30 14:27:23.253 [I][dmxtest:048]: LOOP: n=54 mittel=18.65 ms max=24.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:24.122 [I][dmxtest:129]: T6: sek=82 pub=170 pkt=17 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:24.257 [I][dmxtest:048]: LOOP: n=54 mittel=18.63 ms max=24.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:25.020 [I][dmxtest:129]: T6: sek=83 pub=160 pkt=15 heap=187032 minheap=172868 rssi=-68
+2026-11-30 14:27:25.287 [I][dmxtest:048]: LOOP: n=54 mittel=18.72 ms max=24.26 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:25.992 [I][dmxtest:129]: T6: sek=84 pub=190 pkt=20 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:27:26.301 [I][dmxtest:048]: LOOP: n=54 mittel=18.70 ms max=23.78 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:27.037 [I][dmxtest:129]: T6: sek=85 pub=190 pkt=19 heap=185832 minheap=172868 rssi=-69
+2026-11-30 14:27:27.326 [I][dmxtest:048]: LOOP: n=54 mittel=18.61 ms max=24.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:28.042 [I][dmxtest:129]: T6: sek=86 pub=150 pkt=15 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:28.320 [I][dmxtest:048]: LOOP: n=55 mittel=18.45 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:29.011 [I][dmxtest:129]: T6: sek=87 pub=160 pkt=16 heap=187404 minheap=172868 rssi=-67
+2026-11-30 14:27:29.362 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=24.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:29.984 [I][dmxtest:129]: T6: sek=88 pub=170 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:30.316 [I][dmxtest:048]: LOOP: n=54 mittel=18.80 ms max=24.93 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:31.115 [I][dmxtest:129]: T6: sek=89 pub=170 pkt=18 heap=185708 minheap=172868 rssi=-68
+2026-11-30 14:27:31.354 [I][dmxtest:048]: LOOP: n=54 mittel=18.54 ms max=25.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:32.041 [I][dmxtest:129]: T6: sek=90 pub=160 pkt=15 heap=182604 minheap=172868 rssi=-67
+2026-11-30 14:27:32.348 [I][dmxtest:048]: LOOP: n=55 mittel=18.47 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:33.031 [I][dmxtest:129]: T6: sek=91 pub=160 pkt=17 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:33.444 [I][dmxtest:048]: LOOP: n=54 mittel=18.76 ms max=23.32 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:33.987 [I][dmxtest:129]: T6: sek=92 pub=160 pkt=16 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:34.365 [I][dmxtest:048]: LOOP: n=55 mittel=18.45 ms max=24.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:35.000 [I][dmxtest:129]: T6: sek=93 pub=170 pkt=17 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:35.389 [I][dmxtest:048]: LOOP: n=54 mittel=18.63 ms max=23.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:35.980 [I][dmxtest:129]: T6: sek=94 pub=170 pkt=17 heap=185844 minheap=172868 rssi=-67
+2026-11-30 14:27:36.410 [I][dmxtest:048]: LOOP: n=54 mittel=18.65 ms max=24.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:37.055 [I][dmxtest:129]: T6: sek=95 pub=160 pkt=16 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:27:37.460 [I][dmxtest:048]: LOOP: n=55 mittel=18.42 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:37.983 [I][dmxtest:129]: T6: sek=96 pub=160 pkt=15 heap=182604 minheap=172868 rssi=-68
+2026-11-30 14:27:38.395 [I][dmxtest:048]: LOOP: n=54 mittel=18.54 ms max=22.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:39.008 [I][dmxtest:129]: T6: sek=97 pub=160 pkt=16 heap=185480 minheap=172868 rssi=-69
+2026-11-30 14:27:39.482 [I][dmxtest:048]: LOOP: n=55 mittel=18.36 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:40.124 [I][dmxtest:129]: T6: sek=98 pub=150 pkt=16 heap=187404 minheap=172868 rssi=-67
+2026-11-30 14:27:40.433 [I][dmxtest:048]: LOOP: n=55 mittel=18.35 ms max=22.10 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:41.019 [I][dmxtest:129]: T6: sek=99 pub=170 pkt=16 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:27:41.554 [I][dmxtest:048]: LOOP: n=54 mittel=18.70 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:42.066 [I][dmxtest:129]: T6: sek=100 pub=150 pkt=16 heap=187392 minheap=172868 rssi=-67
+2026-11-30 14:27:42.524 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:43.038 [I][dmxtest:129]: T6: sek=101 pub=160 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:43.435 [I][dmxtest:048]: LOOP: n=55 mittel=18.34 ms max=24.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:44.090 [I][dmxtest:129]: T6: sek=102 pub=160 pkt=16 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:44.479 [I][dmxtest:048]: LOOP: n=55 mittel=18.42 ms max=23.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:44.991 [I][dmxtest:129]: T6: sek=103 pub=160 pkt=15 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:27:45.498 [I][dmxtest:048]: LOOP: n=54 mittel=18.57 ms max=23.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:46.005 [I][dmxtest:129]: T6: sek=104 pub=160 pkt=17 heap=187392 minheap=172868 rssi=-67
+2026-11-30 14:27:46.473 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:47.060 [I][dmxtest:129]: T6: sek=105 pub=130 pkt=13 heap=187032 minheap=172868 rssi=-67
+2026-11-30 14:27:47.506 [I][dmxtest:048]: LOOP: n=54 mittel=18.54 ms max=25.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:48.017 [I][dmxtest:129]: T6: sek=106 pub=170 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:48.462 [I][dmxtest:048]: LOOP: n=55 mittel=18.29 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:49.029 [I][dmxtest:129]: T6: sek=107 pub=150 pkt=16 heap=187392 minheap=172868 rssi=-68
+2026-11-30 14:27:49.492 [I][dmxtest:048]: LOOP: n=54 mittel=18.76 ms max=24.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:50.009 [I][dmxtest:129]: T6: sek=108 pub=170 pkt=17 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:50.480 [I][dmxtest:048]: LOOP: n=55 mittel=18.31 ms max=23.63 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:51.018 [I][dmxtest:129]: T6: sek=109 pub=140 pkt=13 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:51.501 [I][dmxtest:048]: LOOP: n=55 mittel=18.18 ms max=23.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:52.052 [I][dmxtest:129]: T6: sek=110 pub=130 pkt=14 heap=186936 minheap=172868 rssi=-68
+2026-11-30 14:27:52.526 [I][dmxtest:048]: LOOP: n=55 mittel=18.24 ms max=23.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:53.101 [I][dmxtest:129]: T6: sek=111 pub=130 pkt=13 heap=187392 minheap=172868 rssi=-67
+2026-11-30 14:27:53.512 [I][dmxtest:048]: LOOP: n=55 mittel=18.18 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:54.003 [I][dmxtest:129]: T6: sek=112 pub=150 pkt=14 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:54.559 [I][dmxtest:048]: LOOP: n=55 mittel=18.24 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:54.997 [I][dmxtest:129]: T6: sek=113 pub=140 pkt=15 heap=187404 minheap=172868 rssi=-68
+2026-11-30 14:27:55.559 [I][dmxtest:048]: LOOP: n=54 mittel=18.76 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:56.055 [I][dmxtest:129]: T6: sek=114 pub=150 pkt=15 heap=187404 minheap=172868 rssi=-67
+2026-11-30 14:27:56.504 [I][dmxtest:048]: LOOP: n=55 mittel=18.22 ms max=25.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:57.031 [I][dmxtest:129]: T6: sek=115 pub=150 pkt=14 heap=185720 minheap=172868 rssi=-69
+2026-11-30 14:27:57.528 [I][dmxtest:048]: LOOP: n=54 mittel=18.52 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:58.040 [I][dmxtest:129]: T6: sek=116 pub=150 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:27:58.529 [I][dmxtest:048]: LOOP: n=55 mittel=18.35 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:27:58.996 [I][dmxtest:129]: T6: sek=117 pub=150 pkt=15 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:27:59.581 [I][dmxtest:048]: LOOP: n=55 mittel=18.56 ms max=24.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:00.020 [I][dmxtest:129]: T6: sek=118 pub=170 pkt=17 heap=185720 minheap=172868 rssi=-67
+2026-11-30 14:28:00.548 [I][dmxtest:048]: LOOP: n=55 mittel=18.40 ms max=23.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:01.109 [I][dmxtest:129]: T6: sek=119 pub=160 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:28:01.557 [I][dmxtest:048]: LOOP: n=55 mittel=18.46 ms max=24.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:02.061 [I][dmxtest:129]: T6: sek=120 pub=140 pkt=14 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:28:02.581 [I][dmxtest:048]: LOOP: n=55 mittel=18.45 ms max=23.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:02.998 [I][dmxtest:129]: T6: sek=121 pub=160 pkt=15 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:28:03.617 [I][dmxtest:048]: LOOP: n=54 mittel=18.55 ms max=25.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:04.011 [I][dmxtest:129]: T6: sek=122 pub=150 pkt=16 heap=185832 minheap=172868 rssi=-68
+2026-11-30 14:28:04.599 [I][dmxtest:048]: LOOP: n=55 mittel=18.38 ms max=23.75 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:05.007 [I][dmxtest:129]: T6: sek=123 pub=160 pkt=16 heap=185844 minheap=172868 rssi=-68
+2026-11-30 14:28:05.625 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=23.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:06.007 [I][dmxtest:129]: T6: sek=124 pub=160 pkt=16 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:06.655 [I][dmxtest:048]: LOOP: n=55 mittel=18.29 ms max=23.93 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:06.998 [I][dmxtest:129]: T6: sek=125 pub=130 pkt=13 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:07.596 [I][dmxtest:048]: LOOP: n=55 mittel=18.18 ms max=23.97 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:08.094 [I][dmxtest:129]: T6: sek=126 pub=140 pkt=14 heap=187424 minheap=172868 rssi=-68
+2026-11-30 14:28:08.666 [I][dmxtest:048]: LOOP: n=55 mittel=18.22 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:09.023 [I][dmxtest:129]: T6: sek=127 pub=140 pkt=14 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:09.612 [I][dmxtest:048]: LOOP: n=56 mittel=18.14 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:10.073 [I][dmxtest:129]: T6: sek=128 pub=110 pkt=11 heap=187424 minheap=172868 rssi=-69
+2026-11-30 14:28:10.635 [I][dmxtest:048]: LOOP: n=56 mittel=18.14 ms max=23.49 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:11.109 [I][dmxtest:129]: T6: sek=129 pub=140 pkt=13 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:11.667 [I][dmxtest:048]: LOOP: n=55 mittel=18.22 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:12.025 [I][dmxtest:129]: T6: sek=130 pub=140 pkt=15 heap=185864 minheap=172868 rssi=-67
+2026-11-30 14:28:12.725 [I][dmxtest:048]: LOOP: n=54 mittel=18.56 ms max=23.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:13.046 [I][dmxtest:129]: T6: sek=131 pub=160 pkt=16 heap=187052 minheap=172868 rssi=-68
+2026-11-30 14:28:13.654 [I][dmxtest:048]: LOOP: n=55 mittel=18.47 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:14.018 [I][dmxtest:129]: T6: sek=132 pub=160 pkt=16 heap=185852 minheap=172868 rssi=-65
+2026-11-30 14:28:14.736 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=25.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:15.043 [I][dmxtest:129]: T6: sek=133 pub=150 pkt=15 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:15.663 [I][dmxtest:048]: LOOP: n=54 mittel=18.57 ms max=25.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:16.017 [I][dmxtest:129]: T6: sek=134 pub=150 pkt=15 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:16.756 [I][dmxtest:048]: LOOP: n=55 mittel=18.40 ms max=24.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:16.998 [I][dmxtest:129]: T6: sek=135 pub=150 pkt=15 heap=188984 minheap=172868 rssi=-68
+2026-11-30 14:28:17.701 [I][dmxtest:048]: LOOP: n=56 mittel=17.98 ms max=23.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:18.028 [I][dmxtest:129]: T6: sek=136 pub=120 pkt=12 heap=187424 minheap=172868 rssi=-68
+2026-11-30 14:28:18.701 [I][dmxtest:048]: LOOP: n=55 mittel=18.44 ms max=24.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:19.111 [I][dmxtest:129]: T6: sek=137 pub=150 pkt=15 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:19.725 [I][dmxtest:048]: LOOP: n=54 mittel=18.63 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:20.034 [I][dmxtest:129]: T6: sek=138 pub=180 pkt=18 heap=187424 minheap=172868 rssi=-68
+2026-11-30 14:28:20.729 [I][dmxtest:048]: LOOP: n=55 mittel=18.24 ms max=24.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:21.011 [I][dmxtest:129]: T6: sek=139 pub=140 pkt=14 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:21.716 [I][dmxtest:048]: LOOP: n=54 mittel=18.69 ms max=24.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms
+2026-11-30 14:28:22.049 [I][dmxtest:129]: T6: sek=140 pub=160 pkt=16 heap=185864 minheap=172868 rssi=-68
+2026-11-30 14:28:22.762 [I][dmxtest:048]: LOOP: n=55 mittel=18.27 ms max=23.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.11 ms

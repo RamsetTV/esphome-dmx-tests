@@ -1,0 +1,6 @@
+Nachpruefung T3 vorher (65ab3a4e), 2026-11-30 15:07:52, Empfaenger ir-rf-nt3rx-v65 auf Platine 2, Sender ir-rf-nt3tx (Kanal 30 dauernd 77):
+Zustaende aus dem Ereignisstrom des Webservers:
+{"id":"sensor/A30 ohne Filter","domain":"sensor","name":"A30 ohne Filter","icon":"mdi:brightness-5","entity_category":0,"value":77,"state":"77"}
+{"id":"sensor/B30 mit timeout","domain":"sensor","name":"B30 mit timeout","icon":"mdi:brightness-5","entity_category":0,"value":-1,"state":"-1"}
+{"id":"sensor/D31 Kontrolle mit timeout","domain":"sensor","name":"D31 Kontrolle mit timeout","icon":"mdi:brightness-5","entity_category":0,"value":20,"state":"20"}
+Ergebnis: B30 (timeout 5 s, Ersatzwert -1) steht auf -1, obwohl Kanal 30 laufend mit 77 ankommt (RX-Zeilen jede Sekunde, 22.5 Rahmen/s). Der Ablauf geschah vor dem Beginn des Mitschnitts; deshalb meldet die automatische Auswertung 'lief nicht ab'. BEFUND T3 vorher: BESTAETIGT.

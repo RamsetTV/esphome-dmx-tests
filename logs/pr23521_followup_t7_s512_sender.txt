@@ -1,0 +1,170 @@
+# Stufe t7_s512 | Start 2026-11-30 14:36:48 | Sender: ir-rf-nt7tx-s512, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:50:30 +0100 | Empfaenger: ir-rf-nt7rx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:52:30 +0100 | Dauer 60 s
+2026-11-30 14:36:49.642 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=20.32 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:49.752 [I][dmxtest:057]: TX: sek=14 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:50.653 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:50.752 [I][dmxtest:057]: TX: sek=15 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:51.625 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:51.758 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (16 Pruefungen, Verletzungen 0)
+2026-11-30 14:36:51.810 [I][dmxtest:057]: TX: sek=16 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:52.630 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:52.752 [I][dmxtest:057]: TX: sek=17 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:53.630 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:53.750 [I][dmxtest:057]: TX: sek=18 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:54.639 [I][dmxtest:048]: LOOP: n=62 mittel=16.18 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:54.753 [I][dmxtest:057]: TX: sek=19 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:55.007 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-30 14:36:55.007 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-30 14:36:55.007 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-30 14:36:55.074 [C][dmx:217]: DMX Hub:
+2026-11-30 14:36:55.074 [C][dmx:218]:   UART: 1
+2026-11-30 14:36:55.074 [C][dmx:219]:   Mode: TX
+2026-11-30 14:36:55.074 [C][dmx:220]:   TX Pin: GPIO17
+2026-11-30 14:36:55.074 [C][dmx:221]:   RX Pin: GPIO16
+2026-11-30 14:36:55.074 [C][dmx:224]:   RTS Pin: GPIO4
+2026-11-30 14:36:55.074 [C][dmx:227]:   TX interval: 25 ms
+2026-11-30 14:36:55.642 [I][dmxtest:048]: LOOP: n=61 mittel=16.48 ms max=23.86 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:55.774 [I][dmxtest:057]: TX: sek=20 gesendet=29 fehler=0 pause=0 slots=512
+2026-11-30 14:36:56.672 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:56.781 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (21 Pruefungen, Verletzungen 0)
+2026-11-30 14:36:56.781 [I][dmxtest:057]: TX: sek=21 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:57.702 [I][dmxtest:048]: LOOP: n=62 mittel=16.24 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:57.911 [I][dmxtest:057]: TX: sek=22 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:58.659 [I][dmxtest:048]: LOOP: n=62 mittel=16.24 ms max=20.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:58.845 [I][dmxtest:057]: TX: sek=23 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:36:59.664 [I][dmxtest:048]: LOOP: n=64 mittel=15.77 ms max=20.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:36:59.752 [I][dmxtest:057]: TX: sek=24 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:00.668 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:00.766 [I][dmxtest:057]: TX: sek=25 gesendet=30 fehler=0 pause=0 slots=512
+# Messfenster beginnt 2026-11-30 14:37:02.303
+2026-11-30 14:37:02.680 [I][dmxtest:048]: LOOP: n=63 mittel=15.92 ms max=19.20 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:02.754 [I][dmxtest:057]: TX: sek=27 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:03.676 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:03.854 [I][dmxtest:057]: TX: sek=28 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:04.677 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:04.753 [I][dmxtest:057]: TX: sek=29 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:05.694 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:05.752 [I][dmxtest:057]: TX: sek=30 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:06.681 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:06.753 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (31 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:06.810 [I][dmxtest:057]: TX: sek=31 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:07.700 [I][dmxtest:048]: LOOP: n=62 mittel=16.19 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:07.837 [I][dmxtest:057]: TX: sek=32 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:08.693 [I][dmxtest:048]: LOOP: n=62 mittel=16.21 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:08.864 [I][dmxtest:057]: TX: sek=33 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:09.693 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:09.784 [I][dmxtest:057]: TX: sek=34 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:10.700 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:10.754 [I][dmxtest:057]: TX: sek=35 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:11.695 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:11.755 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (36 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:11.943 [I][dmxtest:057]: TX: sek=36 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:12.693 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:12.758 [I][dmxtest:057]: TX: sek=37 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:13.698 [I][dmxtest:048]: LOOP: n=62 mittel=16.21 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:13.768 [I][dmxtest:057]: TX: sek=38 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:14.706 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:14.809 [I][dmxtest:057]: TX: sek=39 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:15.723 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.73 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:15.926 [I][dmxtest:057]: TX: sek=40 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:16.763 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:16.815 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (41 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:16.815 [I][dmxtest:057]: TX: sek=41 gesendet=30 fehler=0 pause=0 slots=512
+2026-11-30 14:37:17.711 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:17.770 [I][dmxtest:057]: TX: sek=42 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:18.712 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:18.902 [I][dmxtest:057]: TX: sek=43 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:19.717 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:19.806 [I][dmxtest:057]: TX: sek=44 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:20.748 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:20.862 [I][dmxtest:057]: TX: sek=45 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:21.727 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=20.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:21.793 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (46 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:21.793 [I][dmxtest:057]: TX: sek=46 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:22.729 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:22.797 [I][dmxtest:057]: TX: sek=47 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:23.728 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:23.783 [I][dmxtest:057]: TX: sek=48 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:24.730 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:24.836 [I][dmxtest:057]: TX: sek=49 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:25.727 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:25.777 [I][dmxtest:057]: TX: sek=50 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:26.781 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:26.829 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (51 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:26.829 [I][dmxtest:057]: TX: sek=51 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:27.908 [I][dmxtest:048]: LOOP: n=62 mittel=16.14 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:27.908 [I][dmxtest:057]: TX: sek=52 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:28.731 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.62 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:28.778 [I][dmxtest:057]: TX: sek=53 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:29.742 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:29.862 [I][dmxtest:057]: TX: sek=54 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:30.738 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:30.877 [I][dmxtest:057]: TX: sek=55 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:31.793 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:31.895 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (56 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:31.895 [I][dmxtest:057]: TX: sek=56 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:32.757 [I][dmxtest:048]: LOOP: n=62 mittel=16.14 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:32.928 [I][dmxtest:057]: TX: sek=57 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:33.738 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:34.084 [I][dmxtest:057]: TX: sek=58 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:34.734 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:34.876 [I][dmxtest:057]: TX: sek=59 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:35.739 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=25.01 ms
+2026-11-30 14:37:35.793 [I][dmxtest:057]: TX: sek=60 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:36.741 [I][dmxtest:048]: LOOP: n=61 mittel=16.48 ms max=34.07 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:36.815 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (61 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:36.815 [I][dmxtest:057]: TX: sek=61 gesendet=30 fehler=0 pause=0 slots=512
+2026-11-30 14:37:37.951 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:37.951 [I][dmxtest:057]: TX: sek=62 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:38.756 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=18.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:38.866 [I][dmxtest:057]: TX: sek=63 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:39.750 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:39.826 [I][dmxtest:057]: TX: sek=64 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:40.744 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:40.916 [I][dmxtest:057]: TX: sek=65 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:41.759 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:41.949 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (66 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:41.949 [I][dmxtest:057]: TX: sek=66 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:42.763 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:42.858 [I][dmxtest:057]: TX: sek=67 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:43.771 [I][dmxtest:057]: TX: sek=68 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:43.847 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:44.767 [I][dmxtest:057]: TX: sek=69 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:44.827 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.23 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:45.762 [I][dmxtest:057]: TX: sek=70 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:45.933 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.24 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:46.772 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (71 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:46.819 [I][dmxtest:057]: TX: sek=71 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:46.819 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.23 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:47.797 [I][dmxtest:057]: TX: sek=72 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:47.797 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=17.44 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:48.802 [I][dmxtest:057]: TX: sek=73 gesendet=32 fehler=0 pause=0 slots=512
+2026-11-30 14:37:48.869 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=17.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:49.759 [I][dmxtest:057]: TX: sek=74 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:49.930 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=18.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:50.761 [I][dmxtest:057]: TX: sek=75 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:50.947 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:51.761 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (76 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:51.871 [I][dmxtest:057]: TX: sek=76 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:51.871 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:52.804 [I][dmxtest:057]: TX: sek=77 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:52.883 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=17.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:53.763 [I][dmxtest:057]: TX: sek=78 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:53.821 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:54.764 [I][dmxtest:057]: TX: sek=79 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:54.940 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=20.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:55.761 [I][dmxtest:057]: TX: sek=80 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:55.862 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:56.779 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (81 Pruefungen, Verletzungen 0)
+2026-11-30 14:37:56.827 [I][dmxtest:057]: TX: sek=81 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:56.989 [I][dmxtest:048]: LOOP: n=63 mittel=16.13 ms max=18.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:57.806 [I][dmxtest:057]: TX: sek=82 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:57.857 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:58.762 [I][dmxtest:057]: TX: sek=83 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:58.940 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=18.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:37:59.762 [I][dmxtest:057]: TX: sek=84 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:37:59.857 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:38:00.764 [I][dmxtest:057]: TX: sek=85 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:38:00.877 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms
+2026-11-30 14:38:01.765 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (86 Pruefungen, Verletzungen 0)
+2026-11-30 14:38:01.898 [I][dmxtest:057]: TX: sek=86 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 14:38:01.898 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=34.07 ms

@@ -1,0 +1,162 @@
+# Stufe t7_s512 | Start 2026-11-30 14:36:48 | Sender: ir-rf-nt7tx-s512, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:50:30 +0100 | Empfaenger: ir-rf-nt7rx, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 13:52:30 +0100 | Dauer 60 s
+2026-11-30 14:36:49.207 [I][dmxtest:096]: T7: sek=219 p0=23 p1=23 p2=23 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=24
+2026-11-30 14:36:49.635 [I][dmxtest:048]: LOOP: n=60 mittel=16.93 ms max=19.98 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:50.417 [I][dmxtest:096]: T7: sek=220 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:36:50.663 [I][dmxtest:048]: LOOP: n=58 mittel=17.41 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:50.907 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-30 14:36:50.907 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-30 14:36:50.907 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-30 14:36:50.987 [C][dmx:217]: DMX Hub:
+2026-11-30 14:36:50.987 [C][dmx:218]:   UART: 1
+2026-11-30 14:36:50.987 [C][dmx:219]:   Mode: RX
+2026-11-30 14:36:50.987 [C][dmx:220]:   TX Pin: GPIO17
+2026-11-30 14:36:50.987 [C][dmx:221]:   RX Pin: GPIO16
+2026-11-30 14:36:50.987 [C][dmx:224]:   RTS Pin: GPIO4
+2026-11-30 14:36:50.987 [C][dmx:227]:   TX interval: 25 ms
+2026-11-30 14:36:51.217 [I][dmxtest:096]: T7: sek=221 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:36:51.569 [I][dmxtest:048]: LOOP: n=56 mittel=17.96 ms max=28.77 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:52.215 [I][dmxtest:096]: T7: sek=222 p0=19 p1=19 p2=19 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:36:52.783 [I][dmxtest:048]: LOOP: n=57 mittel=17.74 ms max=21.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:53.242 [I][dmxtest:096]: T7: sek=223 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:36:53.599 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=21.16 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:54.233 [I][dmxtest:096]: T7: sek=224 p0=10 p1=10 p2=10 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=11
+2026-11-30 14:36:54.622 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=23.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:55.313 [I][dmxtest:096]: T7: sek=225 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:36:55.621 [I][dmxtest:048]: LOOP: n=58 mittel=17.24 ms max=22.19 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:55.851 [W][dmx:075]: Ignoring invalid DMX packet size (552 bytes)
+2026-11-30 14:36:56.363 [I][dmxtest:096]: T7: sek=226 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:36:56.620 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=20.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:57.404 [I][dmxtest:096]: T7: sek=227 p0=14 p1=14 p2=14 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:36:57.644 [I][dmxtest:048]: LOOP: n=58 mittel=17.41 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:58.202 [I][dmxtest:096]: T7: sek=228 p0=13 p1=13 p2=13 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=13
+2026-11-30 14:36:58.641 [I][dmxtest:048]: LOOP: n=58 mittel=17.45 ms max=20.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:36:59.204 [I][dmxtest:096]: T7: sek=229 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:36:59.848 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:00.333 [I][dmxtest:096]: T7: sek=230 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:00.663 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:02.302 [I][dmxtest:096]: T7: sek=232 p0=21 p1=21 p2=21 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=22
+# Messfenster beginnt 2026-11-30 14:37:02.302
+2026-11-30 14:37:02.709 [I][dmxtest:048]: LOOP: n=59 mittel=16.97 ms max=19.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:03.252 [I][dmxtest:096]: T7: sek=233 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:03.815 [I][dmxtest:048]: LOOP: n=57 mittel=17.68 ms max=21.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:04.223 [I][dmxtest:096]: T7: sek=234 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:04.676 [I][dmxtest:048]: LOOP: n=58 mittel=17.45 ms max=20.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:04.836 [W][dmx:075]: Ignoring invalid DMX packet size (554 bytes)
+2026-11-30 14:37:05.348 [I][dmxtest:096]: T7: sek=235 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:05.753 [I][dmxtest:048]: LOOP: n=57 mittel=17.68 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:05.805 [W][dmx:075]: Ignoring invalid DMX packet size (622 bytes)
+2026-11-30 14:37:06.295 [I][dmxtest:096]: T7: sek=236 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:06.782 [I][dmxtest:048]: LOOP: n=57 mittel=17.66 ms max=22.57 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:07.252 [I][dmxtest:096]: T7: sek=237 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:07.831 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:08.355 [I][dmxtest:096]: T7: sek=238 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:08.728 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=20.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:09.235 [I][dmxtest:096]: T7: sek=239 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:09.854 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:10.199 [I][dmxtest:096]: T7: sek=240 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:10.702 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:11.286 [I][dmxtest:096]: T7: sek=241 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:11.699 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:12.313 [I][dmxtest:096]: T7: sek=242 p0=19 p1=19 p2=19 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=19
+2026-11-30 14:37:12.746 [I][dmxtest:048]: LOOP: n=57 mittel=17.68 ms max=20.16 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:13.231 [I][dmxtest:096]: T7: sek=243 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:13.707 [I][dmxtest:048]: LOOP: n=58 mittel=17.51 ms max=20.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:14.360 [I][dmxtest:096]: T7: sek=244 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:14.802 [I][dmxtest:048]: LOOP: n=57 mittel=17.55 ms max=21.56 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:15.229 [I][dmxtest:096]: T7: sek=245 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:15.723 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=20.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:16.234 [I][dmxtest:096]: T7: sek=246 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:16.762 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=22.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:17.204 [I][dmxtest:096]: T7: sek=247 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:17.740 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=21.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:18.249 [I][dmxtest:096]: T7: sek=248 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:18.714 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:19.230 [I][dmxtest:096]: T7: sek=249 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:19.790 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:20.272 [I][dmxtest:096]: T7: sek=250 p0=19 p1=19 p2=19 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=19
+2026-11-30 14:37:20.915 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=22.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:21.248 [I][dmxtest:096]: T7: sek=251 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:21.758 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:22.248 [I][dmxtest:096]: T7: sek=252 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:22.783 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=21.67 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:23.212 [I][dmxtest:096]: T7: sek=253 p0=14 p1=14 p2=14 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:37:23.775 [I][dmxtest:048]: LOOP: n=57 mittel=17.65 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:24.319 [I][dmxtest:096]: T7: sek=254 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:24.908 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=21.09 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:25.243 [I][dmxtest:096]: T7: sek=255 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:25.756 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:26.263 [I][dmxtest:096]: T7: sek=256 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:26.872 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:27.217 [I][dmxtest:096]: T7: sek=257 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:27.809 [I][dmxtest:048]: LOOP: n=57 mittel=17.61 ms max=22.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:28.208 [I][dmxtest:096]: T7: sek=258 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:28.902 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=19.71 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:29.343 [I][dmxtest:096]: T7: sek=259 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:29.848 [I][dmxtest:048]: LOOP: n=58 mittel=17.45 ms max=21.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:29.903 [W][dmx:075]: Ignoring invalid DMX packet size (629 bytes)
+2026-11-30 14:37:30.202 [I][dmxtest:096]: T7: sek=260 p0=14 p1=14 p2=14 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:37:30.847 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=20.91 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:31.235 [I][dmxtest:096]: T7: sek=261 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:31.796 [I][dmxtest:048]: LOOP: n=58 mittel=17.43 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:32.217 [I][dmxtest:096]: T7: sek=262 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:32.849 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=22.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:33.242 [I][dmxtest:096]: T7: sek=263 p0=14 p1=14 p2=14 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:37:33.951 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=20.87 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:34.347 [I][dmxtest:096]: T7: sek=264 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:34.834 [I][dmxtest:048]: LOOP: n=57 mittel=17.58 ms max=21.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:35.279 [I][dmxtest:096]: T7: sek=265 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:35.865 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:35.865 [W][dmx:075]: Ignoring invalid DMX packet size (630 bytes)
+2026-11-30 14:37:36.274 [I][dmxtest:096]: T7: sek=266 p0=17 p1=17 p2=17 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=17
+2026-11-30 14:37:36.918 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=20.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:37.240 [I][dmxtest:096]: T7: sek=267 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:38.016 [I][dmxtest:048]: LOOP: n=58 mittel=17.47 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:38.260 [I][dmxtest:096]: T7: sek=268 p0=14 p1=14 p2=14 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:37:38.900 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:39.243 [I][dmxtest:096]: T7: sek=269 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:39.987 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=20.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:40.269 [I][dmxtest:096]: T7: sek=270 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:40.907 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:41.215 [I][dmxtest:096]: T7: sek=271 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:41.903 [I][dmxtest:048]: LOOP: n=58 mittel=17.53 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:42.247 [I][dmxtest:096]: T7: sek=272 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:42.901 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=21.10 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:43.231 [I][dmxtest:096]: T7: sek=273 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:43.950 [I][dmxtest:048]: LOOP: n=58 mittel=17.55 ms max=21.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:44.261 [I][dmxtest:096]: T7: sek=274 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:45.096 [I][dmxtest:048]: LOOP: n=58 mittel=17.48 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:45.287 [I][dmxtest:096]: T7: sek=275 p0=13 p1=13 p2=13 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=13
+2026-11-30 14:37:45.951 [I][dmxtest:048]: LOOP: n=58 mittel=17.47 ms max=20.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:46.231 [I][dmxtest:096]: T7: sek=276 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:46.953 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.29 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:47.199 [I][dmxtest:096]: T7: sek=277 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:48.011 [I][dmxtest:048]: LOOP: n=58 mittel=17.50 ms max=20.00 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:48.213 [I][dmxtest:096]: T7: sek=278 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:48.993 [I][dmxtest:048]: LOOP: n=58 mittel=17.43 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:49.273 [I][dmxtest:096]: T7: sek=279 p0=13 p1=13 p2=13 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=13
+2026-11-30 14:37:50.136 [I][dmxtest:048]: LOOP: n=57 mittel=17.63 ms max=21.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:50.248 [I][dmxtest:096]: T7: sek=280 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:51.018 [I][dmxtest:048]: LOOP: n=58 mittel=17.40 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:51.223 [I][dmxtest:096]: T7: sek=281 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:52.018 [I][dmxtest:048]: LOOP: n=57 mittel=17.60 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:52.274 [I][dmxtest:096]: T7: sek=282 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:53.092 [I][dmxtest:048]: LOOP: n=58 mittel=17.48 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:53.242 [I][dmxtest:096]: T7: sek=283 p0=14 p1=14 p2=14 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=14
+2026-11-30 14:37:54.049 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=20.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:54.297 [I][dmxtest:096]: T7: sek=284 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:55.059 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:55.235 [I][dmxtest:096]: T7: sek=285 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:56.141 [I][dmxtest:048]: LOOP: n=58 mittel=17.52 ms max=21.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:56.203 [I][dmxtest:096]: T7: sek=286 p0=16 p1=16 p2=16 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=16
+2026-11-30 14:37:57.060 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=19.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:57.397 [I][dmxtest:096]: T7: sek=287 p0=18 p1=18 p2=18 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=18
+2026-11-30 14:37:58.186 [I][dmxtest:048]: LOOP: n=58 mittel=17.54 ms max=21.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:58.245 [I][dmxtest:096]: T7: sek=288 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:37:59.228 [I][dmxtest:048]: LOOP: n=57 mittel=17.54 ms max=21.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:37:59.228 [I][dmxtest:096]: T7: sek=289 p0=13 p1=13 p2=13 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=13
+2026-11-30 14:38:00.263 [I][dmxtest:048]: LOOP: n=57 mittel=17.56 ms max=21.01 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:38:00.263 [I][dmxtest:096]: T7: sek=290 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:38:01.084 [I][dmxtest:048]: LOOP: n=58 mittel=17.45 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:38:01.292 [I][dmxtest:096]: T7: sek=291 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
+2026-11-30 14:38:02.132 [I][dmxtest:048]: LOOP: n=58 mittel=17.55 ms max=21.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=29.09 ms
+2026-11-30 14:38:02.284 [I][dmxtest:096]: T7: sek=292 p0=15 p1=15 p2=15 p3=0 falsch=0,0,0,0 v=111,222,99,-1 fr=15
