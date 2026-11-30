@@ -1,0 +1,12 @@
+diff --git a/esphome/components/dmx/dmx.cpp b/esphome/components/dmx/dmx.cpp
+--- a/esphome/components/dmx/dmx.cpp
++++ b/esphome/components/dmx/dmx.cpp
+@@ -298,6 +298,8 @@
+     config.root_device_parameter_count = static_cast<uint32_t>(32 + rdm_count);
+ 
+     config.product_category = RDM_PRODUCT_CATEGORY_DATA;
++    // esp_dmx#229: GET QUEUED_MESSAGE crashes the responder (queue_status.c reads with a NULL format). Without a queue the PID is not offered.
++    config.queue_size_max = 0;
+   }
+ #endif
+ 

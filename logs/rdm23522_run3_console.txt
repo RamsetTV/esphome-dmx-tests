@@ -1,0 +1,880 @@
+2026-11-30 22:19:39.927 [W][rdmtest:294]: RDMTEST: sek=26 rahmen=793 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=25 q_aktiv=1
+2026-11-30 22:19:39.928 [I][dmxtest:057]: TX: sek=26 gesendet=25 fehler=0 pause=0 slots=512
+2026-11-30 22:19:40.885 [W][rdmtest:294]: RDMTEST: sek=27 rahmen=827 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:19:40.944 [I][dmxtest:057]: TX: sek=27 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:19:41.871 [W][rdmtest:294]: RDMTEST: sek=28 rahmen=860 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:41.952 [I][dmxtest:057]: TX: sek=28 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:42.872 [W][rdmtest:294]: RDMTEST: sek=29 rahmen=893 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:42.943 [I][dmxtest:057]: TX: sek=29 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:43.898 [W][rdmtest:294]: RDMTEST: sek=30 rahmen=927 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:19:43.959 [I][dmxtest:057]: TX: sek=30 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:19:44.873 [W][rdmtest:294]: RDMTEST: sek=31 rahmen=960 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:44.928 [I][dmxtest:057]: TX: sek=31 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:45.869 [W][rdmtest:294]: RDMTEST: sek=32 rahmen=993 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:46.052 [I][dmxtest:057]: TX: sek=32 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:46.869 [W][rdmtest:294]: RDMTEST: sek=33 rahmen=1027 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:19:46.973 [I][dmxtest:057]: TX: sek=33 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:19:47.890 [W][rdmtest:294]: RDMTEST: sek=34 rahmen=1060 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:47.945 [I][dmxtest:057]: TX: sek=34 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:48.870 [W][rdmtest:294]: RDMTEST: sek=35 rahmen=1093 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:49.038 [I][dmxtest:057]: TX: sek=35 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:49.873 [W][rdmtest:294]: RDMTEST: sek=36 rahmen=1127 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:19:50.048 [I][dmxtest:057]: TX: sek=36 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:19:50.871 [W][rdmtest:294]: RDMTEST: sek=37 rahmen=1160 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:50.966 [I][dmxtest:057]: TX: sek=37 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:51.886 [W][rdmtest:294]: RDMTEST: sek=38 rahmen=1193 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:52.007 [I][dmxtest:057]: TX: sek=38 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:52.868 [W][rdmtest:294]: RDMTEST: sek=39 rahmen=1227 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:19:53.005 [I][dmxtest:057]: TX: sek=39 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:19:53.869 [W][rdmtest:294]: RDMTEST: sek=40 rahmen=1260 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:53.935 [I][dmxtest:057]: TX: sek=40 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:54.869 [W][rdmtest:294]: RDMTEST: sek=41 rahmen=1293 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:54.969 [I][dmxtest:057]: TX: sek=41 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:55.882 [W][rdmtest:294]: RDMTEST: sek=42 rahmen=1327 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:19:55.937 [I][dmxtest:057]: TX: sek=42 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:19:56.869 [W][rdmtest:294]: RDMTEST: sek=43 rahmen=1360 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:19:56.934 [I][dmxtest:057]: TX: sek=43 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:19:57.879 [W][rdmtest:294]: RDMTEST: sek=44 rahmen=1386 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=26 q_aktiv=1
+2026-11-30 22:19:57.940 [I][dmxtest:057]: TX: sek=44 gesendet=26 fehler=0 pause=0 slots=512
+2026-11-30 22:19:58.883 [W][rdmtest:294]: RDMTEST: sek=45 rahmen=1386 rdm_ok=7 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:19:58.954 [I][dmxtest:057]: TX: sek=45 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:19:59.165 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-11-30 22:19:59.268 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:19:59.268 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:19:59.268 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:19:59.268 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:19:59.268 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:19:59.268 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:19:59.268 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:19:59.365 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:19:59.365 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:19:59.365 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-11-30 22:19:59.365 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-11-30 22:19:59.365 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:19:59.365 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-11-30 22:19:59.872 [W][rdmtest:294]: RDMTEST: sek=46 rahmen=1411 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=25 q_aktiv=1
+2026-11-30 22:19:59.983 [I][dmxtest:057]: TX: sek=46 gesendet=25 fehler=0 pause=0 slots=512
+2026-11-30 22:20:00.896 [W][rdmtest:294]: RDMTEST: sek=47 rahmen=1444 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:00.955 [I][dmxtest:057]: TX: sek=47 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:01.875 [W][rdmtest:294]: RDMTEST: sek=48 rahmen=1477 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:02.039 [I][dmxtest:057]: TX: sek=48 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:02.874 [W][rdmtest:294]: RDMTEST: sek=49 rahmen=1511 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:03.053 [I][dmxtest:057]: TX: sek=49 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:03.871 [W][rdmtest:294]: RDMTEST: sek=50 rahmen=1544 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:03.927 [I][dmxtest:057]: TX: sek=50 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:04.890 [W][rdmtest:294]: RDMTEST: sek=51 rahmen=1577 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:05.006 [I][dmxtest:057]: TX: sek=51 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:05.875 [W][rdmtest:294]: RDMTEST: sek=52 rahmen=1611 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:06.130 [I][dmxtest:057]: TX: sek=52 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:06.871 [W][rdmtest:294]: RDMTEST: sek=53 rahmen=1644 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:06.950 [I][dmxtest:057]: TX: sek=53 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:07.879 [W][rdmtest:294]: RDMTEST: sek=54 rahmen=1677 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:08.001 [I][dmxtest:057]: TX: sek=54 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:08.890 [W][rdmtest:294]: RDMTEST: sek=55 rahmen=1711 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:08.948 [I][dmxtest:057]: TX: sek=55 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:09.872 [W][rdmtest:294]: RDMTEST: sek=56 rahmen=1744 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:09.931 [I][dmxtest:057]: TX: sek=56 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:10.871 [W][rdmtest:294]: RDMTEST: sek=57 rahmen=1777 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:11.046 [I][dmxtest:057]: TX: sek=57 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:11.872 [W][rdmtest:294]: RDMTEST: sek=58 rahmen=1811 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:11.923 [I][dmxtest:057]: TX: sek=58 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:12.877 [W][rdmtest:294]: RDMTEST: sek=59 rahmen=1844 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:12.932 [I][dmxtest:057]: TX: sek=59 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:13.871 [W][rdmtest:294]: RDMTEST: sek=60 rahmen=1877 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:13.967 [I][dmxtest:057]: TX: sek=60 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:14.874 [W][rdmtest:294]: RDMTEST: sek=61 rahmen=1911 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:15.170 [I][dmxtest:057]: TX: sek=61 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:15.871 [W][rdmtest:294]: RDMTEST: sek=62 rahmen=1944 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:15.949 [I][dmxtest:057]: TX: sek=62 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:16.871 [W][rdmtest:294]: RDMTEST: sek=63 rahmen=1977 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:16.985 [I][dmxtest:057]: TX: sek=63 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:17.895 [W][rdmtest:294]: RDMTEST: sek=64 rahmen=2004 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-11-30 22:20:17.956 [I][dmxtest:057]: TX: sek=64 gesendet=27 fehler=0 pause=0 slots=512
+2026-11-30 22:20:18.874 [W][rdmtest:294]: RDMTEST: sek=65 rahmen=2004 rdm_ok=15 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:20:19.040 [I][dmxtest:057]: TX: sek=65 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:20:19.270 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1510
+2026-11-30 22:20:19.270 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:20:19.270 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:20:19.270 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-11-30 22:20:19.270 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:19.270 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-11-30 22:20:19.453 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:19.453 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:20:19.453 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:19.453 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:20:19.453 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-11-30 22:20:19.454 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=41
+2026-11-30 22:20:19.454 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:19.454 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:20:19.874 [W][rdmtest:294]: RDMTEST: sek=66 rahmen=2028 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-11-30 22:20:20.060 [I][dmxtest:057]: TX: sek=66 gesendet=24 fehler=0 pause=0 slots=512
+2026-11-30 22:20:20.873 [W][rdmtest:294]: RDMTEST: sek=67 rahmen=2061 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:20.929 [I][dmxtest:057]: TX: sek=67 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:21.897 [W][rdmtest:294]: RDMTEST: sek=68 rahmen=2095 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:21.999 [I][dmxtest:057]: TX: sek=68 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:22.873 [W][rdmtest:294]: RDMTEST: sek=69 rahmen=2128 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:22.932 [I][dmxtest:057]: TX: sek=69 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:23.880 [W][rdmtest:294]: RDMTEST: sek=70 rahmen=2161 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:24.038 [I][dmxtest:057]: TX: sek=70 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:24.874 [W][rdmtest:294]: RDMTEST: sek=71 rahmen=2195 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:24.929 [I][dmxtest:057]: TX: sek=71 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:25.884 [W][rdmtest:294]: RDMTEST: sek=72 rahmen=2228 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:25.945 [I][dmxtest:057]: TX: sek=72 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:26.875 [W][rdmtest:294]: RDMTEST: sek=73 rahmen=2261 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:26.926 [I][dmxtest:057]: TX: sek=73 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:27.883 [W][rdmtest:294]: RDMTEST: sek=74 rahmen=2295 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:27.938 [I][dmxtest:057]: TX: sek=74 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:28.873 [W][rdmtest:294]: RDMTEST: sek=75 rahmen=2328 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:29.065 [I][dmxtest:057]: TX: sek=75 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:29.895 [W][rdmtest:294]: RDMTEST: sek=76 rahmen=2361 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:29.942 [I][dmxtest:057]: TX: sek=76 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:30.908 [W][rdmtest:294]: RDMTEST: sek=77 rahmen=2395 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:30.967 [I][dmxtest:057]: TX: sek=77 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:31.877 [W][rdmtest:294]: RDMTEST: sek=78 rahmen=2428 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:32.032 [I][dmxtest:057]: TX: sek=78 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:32.873 [W][rdmtest:294]: RDMTEST: sek=79 rahmen=2461 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:33.071 [I][dmxtest:057]: TX: sek=79 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:33.874 [W][rdmtest:294]: RDMTEST: sek=80 rahmen=2495 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:33.977 [I][dmxtest:057]: TX: sek=80 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:34.918 [W][rdmtest:294]: RDMTEST: sek=81 rahmen=2528 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:35.112 [I][dmxtest:057]: TX: sek=81 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:35.875 [W][rdmtest:294]: RDMTEST: sek=82 rahmen=2561 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:35.944 [I][dmxtest:057]: TX: sek=82 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:36.876 [W][rdmtest:294]: RDMTEST: sek=83 rahmen=2595 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:37.081 [I][dmxtest:057]: TX: sek=83 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:37.877 [W][rdmtest:294]: RDMTEST: sek=84 rahmen=2622 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-11-30 22:20:37.934 [I][dmxtest:057]: TX: sek=84 gesendet=27 fehler=0 pause=0 slots=512
+2026-11-30 22:20:38.891 [W][rdmtest:294]: RDMTEST: sek=85 rahmen=2622 rdm_ok=23 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:20:38.952 [I][dmxtest:057]: TX: sek=85 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:20:39.196 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-11-30 22:20:39.257 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:20:39.257 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:20:39.257 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:20:39.433 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:39.433 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-11-30 22:20:39.433 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:39.433 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:20:39.433 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:39.433 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:20:39.433 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:20:39.433 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:39.433 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:20:39.876 [W][rdmtest:294]: RDMTEST: sek=86 rahmen=2645 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-11-30 22:20:39.930 [I][dmxtest:057]: TX: sek=86 gesendet=23 fehler=0 pause=0 slots=512
+2026-11-30 22:20:40.874 [W][rdmtest:294]: RDMTEST: sek=87 rahmen=2679 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:41.045 [I][dmxtest:057]: TX: sek=87 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:41.879 [W][rdmtest:294]: RDMTEST: sek=88 rahmen=2712 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:41.925 [I][dmxtest:057]: TX: sek=88 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:42.889 [W][rdmtest:294]: RDMTEST: sek=89 rahmen=2745 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:42.939 [I][dmxtest:057]: TX: sek=89 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:43.876 [W][rdmtest:294]: RDMTEST: sek=90 rahmen=2779 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:43.932 [I][dmxtest:057]: TX: sek=90 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:44.886 [W][rdmtest:294]: RDMTEST: sek=91 rahmen=2812 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:45.057 [I][dmxtest:057]: TX: sek=91 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:45.875 [W][rdmtest:294]: RDMTEST: sek=92 rahmen=2845 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:45.964 [I][dmxtest:057]: TX: sek=92 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:46.875 [W][rdmtest:294]: RDMTEST: sek=93 rahmen=2879 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:46.936 [I][dmxtest:057]: TX: sek=93 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:47.903 [W][rdmtest:294]: RDMTEST: sek=94 rahmen=2912 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:47.957 [I][dmxtest:057]: TX: sek=94 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:48.876 [W][rdmtest:294]: RDMTEST: sek=95 rahmen=2945 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:48.928 [I][dmxtest:057]: TX: sek=95 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:49.879 [W][rdmtest:294]: RDMTEST: sek=96 rahmen=2979 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:50.058 [I][dmxtest:057]: TX: sek=96 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:50.879 [W][rdmtest:294]: RDMTEST: sek=97 rahmen=3012 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:50.977 [I][dmxtest:057]: TX: sek=97 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:51.894 [W][rdmtest:294]: RDMTEST: sek=98 rahmen=3045 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:51.959 [I][dmxtest:057]: TX: sek=98 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:52.884 [W][rdmtest:294]: RDMTEST: sek=99 rahmen=3079 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:52.941 [I][dmxtest:057]: TX: sek=99 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:53.897 [W][rdmtest:294]: RDMTEST: sek=100 rahmen=3112 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:53.950 [I][dmxtest:057]: TX: sek=100 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:54.875 [W][rdmtest:294]: RDMTEST: sek=101 rahmen=3145 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:54.929 [I][dmxtest:057]: TX: sek=101 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:55.902 [W][rdmtest:294]: RDMTEST: sek=102 rahmen=3179 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:20:55.959 [I][dmxtest:057]: TX: sek=102 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:20:56.880 [W][rdmtest:294]: RDMTEST: sek=103 rahmen=3212 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:20:56.932 [I][dmxtest:057]: TX: sek=103 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:20:57.877 [W][rdmtest:294]: RDMTEST: sek=104 rahmen=3240 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-11-30 22:20:57.941 [I][dmxtest:057]: TX: sek=104 gesendet=28 fehler=0 pause=0 slots=512
+2026-11-30 22:20:58.877 [W][rdmtest:294]: RDMTEST: sek=105 rahmen=3240 rdm_ok=30 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:20:58.929 [I][dmxtest:057]: TX: sek=105 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:20:59.197 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-11-30 22:20:59.370 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:20:59.370 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:20:59.370 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:20:59.370 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:59.370 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-11-30 22:20:59.370 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:59.370 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:20:59.370 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:59.433 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:20:59.433 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:20:59.433 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:20:59.433 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:20:59.884 [W][rdmtest:294]: RDMTEST: sek=106 rahmen=3263 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-11-30 22:20:59.940 [I][dmxtest:057]: TX: sek=106 gesendet=23 fehler=0 pause=0 slots=512
+2026-11-30 22:21:00.905 [W][rdmtest:294]: RDMTEST: sek=107 rahmen=3297 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:01.013 [I][dmxtest:057]: TX: sek=107 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:01.883 [W][rdmtest:294]: RDMTEST: sek=108 rahmen=3330 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:01.937 [I][dmxtest:057]: TX: sek=108 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:02.877 [W][rdmtest:294]: RDMTEST: sek=109 rahmen=3363 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:03.061 [I][dmxtest:057]: TX: sek=109 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:03.877 [W][rdmtest:294]: RDMTEST: sek=110 rahmen=3397 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:03.937 [I][dmxtest:057]: TX: sek=110 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:04.900 [W][rdmtest:294]: RDMTEST: sek=111 rahmen=3430 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:04.961 [I][dmxtest:057]: TX: sek=111 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:05.879 [W][rdmtest:294]: RDMTEST: sek=112 rahmen=3463 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:05.935 [I][dmxtest:057]: TX: sek=112 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:06.879 [W][rdmtest:294]: RDMTEST: sek=113 rahmen=3497 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:07.075 [I][dmxtest:057]: TX: sek=113 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:07.877 [W][rdmtest:294]: RDMTEST: sek=114 rahmen=3530 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:07.984 [I][dmxtest:057]: TX: sek=114 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:08.893 [W][rdmtest:294]: RDMTEST: sek=115 rahmen=3563 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:08.953 [I][dmxtest:057]: TX: sek=115 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:09.879 [W][rdmtest:294]: RDMTEST: sek=116 rahmen=3597 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:10.030 [I][dmxtest:057]: TX: sek=116 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:10.878 [W][rdmtest:294]: RDMTEST: sek=117 rahmen=3630 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:11.054 [I][dmxtest:057]: TX: sek=117 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:11.878 [W][rdmtest:294]: RDMTEST: sek=118 rahmen=3663 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:11.923 [I][dmxtest:057]: TX: sek=118 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:12.886 [W][rdmtest:294]: RDMTEST: sek=119 rahmen=3697 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:12.941 [I][dmxtest:057]: TX: sek=119 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:13.877 [W][rdmtest:294]: RDMTEST: sek=120 rahmen=3730 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:13.929 [I][dmxtest:057]: TX: sek=120 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:14.887 [W][rdmtest:294]: RDMTEST: sek=121 rahmen=3763 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:14.946 [I][dmxtest:057]: TX: sek=121 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:15.877 [W][rdmtest:294]: RDMTEST: sek=122 rahmen=3797 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:16.065 [I][dmxtest:057]: TX: sek=122 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:16.881 [W][rdmtest:294]: RDMTEST: sek=123 rahmen=3830 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:16.935 [I][dmxtest:057]: TX: sek=123 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:17.904 [W][rdmtest:294]: RDMTEST: sek=124 rahmen=3858 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-11-30 22:21:17.960 [I][dmxtest:057]: TX: sek=124 gesendet=28 fehler=0 pause=0 slots=512
+2026-11-30 22:21:18.882 [W][rdmtest:294]: RDMTEST: sek=125 rahmen=3858 rdm_ok=37 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:21:18.937 [I][dmxtest:057]: TX: sek=125 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:21:19.202 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1493
+2026-11-30 22:21:19.344 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:21:19.344 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:21:19.344 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:21:19.344 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:19.344 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-11-30 22:21:19.344 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:19.345 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:21:19.552 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:19.552 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:21:19.552 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-11-30 22:21:19.552 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-11-30 22:21:19.552 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:19.552 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:21:19.879 [W][rdmtest:294]: RDMTEST: sek=126 rahmen=3881 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-11-30 22:21:20.063 [I][dmxtest:057]: TX: sek=126 gesendet=23 fehler=0 pause=0 slots=512
+2026-11-30 22:21:20.880 [W][rdmtest:294]: RDMTEST: sek=127 rahmen=3914 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:20.935 [I][dmxtest:057]: TX: sek=127 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:21.898 [W][rdmtest:294]: RDMTEST: sek=128 rahmen=3948 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:21.955 [I][dmxtest:057]: TX: sek=128 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:22.882 [W][rdmtest:294]: RDMTEST: sek=129 rahmen=3981 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:22.938 [I][dmxtest:057]: TX: sek=129 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:23.880 [W][rdmtest:294]: RDMTEST: sek=130 rahmen=4014 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:23.950 [I][dmxtest:057]: TX: sek=130 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:24.879 [W][rdmtest:294]: RDMTEST: sek=131 rahmen=4048 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:24.973 [I][dmxtest:057]: TX: sek=131 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:25.893 [W][rdmtest:294]: RDMTEST: sek=132 rahmen=4081 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:26.012 [I][dmxtest:057]: TX: sek=132 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:26.881 [W][rdmtest:294]: RDMTEST: sek=133 rahmen=4114 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:27.024 [I][dmxtest:057]: TX: sek=133 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:27.893 [W][rdmtest:294]: RDMTEST: sek=134 rahmen=4148 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:28.056 [I][dmxtest:057]: TX: sek=134 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:28.879 [W][rdmtest:294]: RDMTEST: sek=135 rahmen=4181 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:28.930 [I][dmxtest:057]: TX: sek=135 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:29.892 [W][rdmtest:294]: RDMTEST: sek=136 rahmen=4214 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:29.948 [I][dmxtest:057]: TX: sek=136 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:30.880 [W][rdmtest:294]: RDMTEST: sek=137 rahmen=4248 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:30.931 [I][dmxtest:057]: TX: sek=137 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:31.886 [W][rdmtest:294]: RDMTEST: sek=138 rahmen=4281 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:31.942 [I][dmxtest:057]: TX: sek=138 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:32.879 [W][rdmtest:294]: RDMTEST: sek=139 rahmen=4314 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:32.961 [I][dmxtest:057]: TX: sek=139 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:33.879 [W][rdmtest:294]: RDMTEST: sek=140 rahmen=4348 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:33.924 [I][dmxtest:057]: TX: sek=140 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:34.904 [W][rdmtest:294]: RDMTEST: sek=141 rahmen=4381 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:34.952 [I][dmxtest:057]: TX: sek=141 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:35.879 [W][rdmtest:294]: RDMTEST: sek=142 rahmen=4414 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:36.039 [I][dmxtest:057]: TX: sek=142 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:36.878 [W][rdmtest:294]: RDMTEST: sek=143 rahmen=4448 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:36.955 [I][dmxtest:057]: TX: sek=143 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:37.882 [W][rdmtest:294]: RDMTEST: sek=144 rahmen=4476 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-11-30 22:21:37.981 [I][dmxtest:057]: TX: sek=144 gesendet=28 fehler=0 pause=0 slots=512
+2026-11-30 22:21:38.897 [W][rdmtest:294]: RDMTEST: sek=145 rahmen=4476 rdm_ok=45 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:21:38.958 [I][dmxtest:057]: TX: sek=145 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:21:39.206 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-11-30 22:21:39.264 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:21:39.264 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:21:39.265 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-11-30 22:21:39.445 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:39.445 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-11-30 22:21:39.445 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:39.445 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:21:39.445 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:39.445 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:21:39.445 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-11-30 22:21:39.445 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=41
+2026-11-30 22:21:39.445 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:39.635 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:21:39.884 [W][rdmtest:294]: RDMTEST: sek=146 rahmen=4499 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-11-30 22:21:40.030 [I][dmxtest:057]: TX: sek=146 gesendet=23 fehler=0 pause=0 slots=512
+2026-11-30 22:21:40.878 [W][rdmtest:294]: RDMTEST: sek=147 rahmen=4532 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:40.958 [I][dmxtest:057]: TX: sek=147 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:41.888 [W][rdmtest:294]: RDMTEST: sek=148 rahmen=4566 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:42.085 [I][dmxtest:057]: TX: sek=148 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:42.891 [W][rdmtest:294]: RDMTEST: sek=149 rahmen=4599 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:42.946 [I][dmxtest:057]: TX: sek=149 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:43.883 [W][rdmtest:294]: RDMTEST: sek=150 rahmen=4632 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:43.933 [I][dmxtest:057]: TX: sek=150 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:44.882 [W][rdmtest:294]: RDMTEST: sek=151 rahmen=4666 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:45.047 [I][dmxtest:057]: TX: sek=151 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:45.879 [W][rdmtest:294]: RDMTEST: sek=152 rahmen=4699 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:45.968 [I][dmxtest:057]: TX: sek=152 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:46.884 [W][rdmtest:294]: RDMTEST: sek=153 rahmen=4732 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:46.999 [I][dmxtest:057]: TX: sek=153 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:47.908 [W][rdmtest:294]: RDMTEST: sek=154 rahmen=4766 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:47.968 [I][dmxtest:057]: TX: sek=154 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:48.886 [W][rdmtest:294]: RDMTEST: sek=155 rahmen=4799 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:48.942 [I][dmxtest:057]: TX: sek=155 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:49.882 [W][rdmtest:294]: RDMTEST: sek=156 rahmen=4832 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:49.961 [I][dmxtest:057]: TX: sek=156 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:50.881 [W][rdmtest:294]: RDMTEST: sek=157 rahmen=4866 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:50.938 [I][dmxtest:057]: TX: sek=157 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:51.902 [W][rdmtest:294]: RDMTEST: sek=158 rahmen=4899 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:51.958 [I][dmxtest:057]: TX: sek=158 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:52.881 [W][rdmtest:294]: RDMTEST: sek=159 rahmen=4932 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:53.037 [I][dmxtest:057]: TX: sek=159 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:53.885 [W][rdmtest:294]: RDMTEST: sek=160 rahmen=4966 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:54.060 [I][dmxtest:057]: TX: sek=160 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:54.894 [W][rdmtest:294]: RDMTEST: sek=161 rahmen=4999 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:54.946 [I][dmxtest:057]: TX: sek=161 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:55.898 [W][rdmtest:294]: RDMTEST: sek=162 rahmen=5032 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:21:56.005 [I][dmxtest:057]: TX: sek=162 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:21:56.881 [W][rdmtest:294]: RDMTEST: sek=163 rahmen=5066 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:21:56.947 [I][dmxtest:057]: TX: sek=163 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:21:58.085 [W][rdmtest:294]: RDMTEST: sek=164 rahmen=5094 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-11-30 22:21:58.085 [I][dmxtest:057]: TX: sek=164 gesendet=28 fehler=0 pause=0 slots=512
+2026-11-30 22:21:58.887 [W][rdmtest:294]: RDMTEST: sek=165 rahmen=5094 rdm_ok=53 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:21:58.986 [I][dmxtest:057]: TX: sek=165 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:21:59.228 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1508
+2026-11-30 22:21:59.287 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:21:59.287 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:21:59.287 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:21:59.786 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-11-30 22:21:59.786 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:59.786 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:21:59.786 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:59.786 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:21:59.786 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:21:59.786 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:21:59.786 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:21:59.890 [W][rdmtest:294]: RDMTEST: sek=166 rahmen=5116 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-11-30 22:21:59.954 [I][dmxtest:057]: TX: sek=166 gesendet=22 fehler=0 pause=0 slots=512
+2026-11-30 22:22:00.882 [W][rdmtest:294]: RDMTEST: sek=167 rahmen=5150 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:01.028 [I][dmxtest:057]: TX: sek=167 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:01.881 [W][rdmtest:294]: RDMTEST: sek=168 rahmen=5183 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:02.060 [I][dmxtest:057]: TX: sek=168 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:02.884 [W][rdmtest:294]: RDMTEST: sek=169 rahmen=5216 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:02.986 [I][dmxtest:057]: TX: sek=169 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:03.884 [W][rdmtest:294]: RDMTEST: sek=170 rahmen=5250 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:03.992 [I][dmxtest:057]: TX: sek=170 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:04.913 [W][rdmtest:294]: RDMTEST: sek=171 rahmen=5283 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:04.966 [I][dmxtest:057]: TX: sek=171 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:05.886 [W][rdmtest:294]: RDMTEST: sek=172 rahmen=5316 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:06.062 [I][dmxtest:057]: TX: sek=172 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:06.882 [W][rdmtest:294]: RDMTEST: sek=173 rahmen=5350 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:07.067 [I][dmxtest:057]: TX: sek=173 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:07.884 [W][rdmtest:294]: RDMTEST: sek=174 rahmen=5383 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:07.980 [I][dmxtest:057]: TX: sek=174 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:08.902 [W][rdmtest:294]: RDMTEST: sek=175 rahmen=5416 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:09.015 [I][dmxtest:057]: TX: sek=175 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:09.886 [W][rdmtest:294]: RDMTEST: sek=176 rahmen=5450 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:10.051 [I][dmxtest:057]: TX: sek=176 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:10.882 [W][rdmtest:294]: RDMTEST: sek=177 rahmen=5483 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:11.056 [I][dmxtest:057]: TX: sek=177 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:11.881 [W][rdmtest:294]: RDMTEST: sek=178 rahmen=5516 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:11.930 [I][dmxtest:057]: TX: sek=178 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:12.896 [W][rdmtest:294]: RDMTEST: sek=179 rahmen=5550 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:13.005 [I][dmxtest:057]: TX: sek=179 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:13.882 [W][rdmtest:294]: RDMTEST: sek=180 rahmen=5583 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:13.930 [I][dmxtest:057]: TX: sek=180 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:14.883 [W][rdmtest:294]: RDMTEST: sek=181 rahmen=5616 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:14.958 [I][dmxtest:057]: TX: sek=181 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:15.884 [W][rdmtest:294]: RDMTEST: sek=182 rahmen=5650 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:16.076 [I][dmxtest:057]: TX: sek=182 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:16.889 [W][rdmtest:294]: RDMTEST: sek=183 rahmen=5683 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:16.945 [I][dmxtest:057]: TX: sek=183 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:17.884 [W][rdmtest:294]: RDMTEST: sek=184 rahmen=5712 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-11-30 22:22:17.936 [I][dmxtest:057]: TX: sek=184 gesendet=29 fehler=0 pause=0 slots=512
+2026-11-30 22:22:18.893 [W][rdmtest:294]: RDMTEST: sek=185 rahmen=5712 rdm_ok=60 rdm_fehler=0 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:22:18.943 [I][dmxtest:057]: TX: sek=185 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:22:19.244 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-11-30 22:22:19.303 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:22:19.303 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:22:19.303 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-11-30 22:22:19.465 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=0 typ=KEINE_ANTWORT(0xff) dmxerr=0 groesse=0
+2026-11-30 22:22:19.465 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:19.465 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:22:19.465 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:19.465 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:22:19.465 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-11-30 22:22:19.465 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-11-30 22:22:19.465 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:19.465 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-11-30 22:22:19.884 [W][rdmtest:294]: RDMTEST: sek=186 rahmen=5734 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-11-30 22:22:19.961 [I][dmxtest:057]: TX: sek=186 gesendet=22 fehler=0 pause=0 slots=512
+2026-11-30 22:22:20.902 [W][rdmtest:294]: RDMTEST: sek=187 rahmen=5768 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:21.106 [I][dmxtest:057]: TX: sek=187 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:21.907 [W][rdmtest:294]: RDMTEST: sek=188 rahmen=5801 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:22.013 [I][dmxtest:057]: TX: sek=188 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:22.885 [W][rdmtest:294]: RDMTEST: sek=189 rahmen=5834 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:22.941 [I][dmxtest:057]: TX: sek=189 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:23.886 [W][rdmtest:294]: RDMTEST: sek=190 rahmen=5868 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:24.068 [I][dmxtest:057]: TX: sek=190 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:24.883 [W][rdmtest:294]: RDMTEST: sek=191 rahmen=5901 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:24.938 [I][dmxtest:057]: TX: sek=191 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:25.902 [W][rdmtest:294]: RDMTEST: sek=192 rahmen=5934 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:26.008 [I][dmxtest:057]: TX: sek=192 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:26.885 [W][rdmtest:294]: RDMTEST: sek=193 rahmen=5968 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:26.942 [I][dmxtest:057]: TX: sek=193 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:27.889 [W][rdmtest:294]: RDMTEST: sek=194 rahmen=6001 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:28.074 [I][dmxtest:057]: TX: sek=194 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:28.884 [W][rdmtest:294]: RDMTEST: sek=195 rahmen=6034 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:28.937 [I][dmxtest:057]: TX: sek=195 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:29.895 [W][rdmtest:294]: RDMTEST: sek=196 rahmen=6068 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:29.950 [I][dmxtest:057]: TX: sek=196 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:30.886 [W][rdmtest:294]: RDMTEST: sek=197 rahmen=6101 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:30.936 [I][dmxtest:057]: TX: sek=197 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:31.884 [W][rdmtest:294]: RDMTEST: sek=198 rahmen=6134 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:32.049 [I][dmxtest:057]: TX: sek=198 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:32.889 [W][rdmtest:294]: RDMTEST: sek=199 rahmen=6168 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:32.970 [I][dmxtest:057]: TX: sek=199 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:33.896 [W][rdmtest:294]: RDMTEST: sek=200 rahmen=6201 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:33.946 [I][dmxtest:057]: TX: sek=200 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:34.912 [W][rdmtest:294]: RDMTEST: sek=201 rahmen=6234 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:34.958 [I][dmxtest:057]: TX: sek=201 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:35.891 [W][rdmtest:294]: RDMTEST: sek=202 rahmen=6268 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:35.941 [I][dmxtest:057]: TX: sek=202 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:36.916 [W][rdmtest:294]: RDMTEST: sek=203 rahmen=6301 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:36.967 [I][dmxtest:057]: TX: sek=203 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:37.886 [W][rdmtest:294]: RDMTEST: sek=204 rahmen=6330 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-11-30 22:22:37.943 [I][dmxtest:057]: TX: sek=204 gesendet=29 fehler=0 pause=0 slots=512
+2026-11-30 22:22:38.906 [W][rdmtest:294]: RDMTEST: sek=205 rahmen=6330 rdm_ok=67 rdm_fehler=1 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:22:38.975 [I][dmxtest:057]: TX: sek=205 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:22:39.238 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-11-30 22:22:39.387 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:22:39.387 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:22:39.387 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:22:39.387 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:39.387 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-11-30 22:22:39.387 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:39.387 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:22:39.387 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:39.435 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:22:39.435 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:22:39.524 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:39.524 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-11-30 22:22:39.524 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-11-30 22:22:39.524 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=0 typ=KEINE_ANTWORT(0xff) dmxerr=0 groesse=0
+2026-11-30 22:22:39.887 [W][rdmtest:294]: RDMTEST: sek=206 rahmen=6352 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-11-30 22:22:39.935 [I][dmxtest:057]: TX: sek=206 gesendet=22 fehler=0 pause=0 slots=512
+2026-11-30 22:22:40.887 [W][rdmtest:294]: RDMTEST: sek=207 rahmen=6386 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:41.062 [I][dmxtest:057]: TX: sek=207 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:41.888 [W][rdmtest:294]: RDMTEST: sek=208 rahmen=6419 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:41.945 [I][dmxtest:057]: TX: sek=208 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:42.900 [W][rdmtest:294]: RDMTEST: sek=209 rahmen=6452 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:43.013 [I][dmxtest:057]: TX: sek=209 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:43.890 [W][rdmtest:294]: RDMTEST: sek=210 rahmen=6486 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:43.957 [I][dmxtest:057]: TX: sek=210 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:44.890 [W][rdmtest:294]: RDMTEST: sek=211 rahmen=6519 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:45.055 [I][dmxtest:057]: TX: sek=211 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:45.894 [W][rdmtest:294]: RDMTEST: sek=212 rahmen=6552 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:46.010 [I][dmxtest:057]: TX: sek=212 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:46.900 [W][rdmtest:294]: RDMTEST: sek=213 rahmen=6586 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:46.954 [I][dmxtest:057]: TX: sek=213 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:47.923 [W][rdmtest:294]: RDMTEST: sek=214 rahmen=6619 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:48.031 [I][dmxtest:057]: TX: sek=214 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:48.895 [W][rdmtest:294]: RDMTEST: sek=215 rahmen=6652 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:48.952 [I][dmxtest:057]: TX: sek=215 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:49.888 [W][rdmtest:294]: RDMTEST: sek=216 rahmen=6686 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:49.974 [I][dmxtest:057]: TX: sek=216 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:50.888 [W][rdmtest:294]: RDMTEST: sek=217 rahmen=6719 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:51.011 [I][dmxtest:057]: TX: sek=217 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:51.936 [W][rdmtest:294]: RDMTEST: sek=218 rahmen=6752 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:52.018 [I][dmxtest:057]: TX: sek=218 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:52.888 [W][rdmtest:294]: RDMTEST: sek=219 rahmen=6786 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:53.043 [I][dmxtest:057]: TX: sek=219 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:53.894 [W][rdmtest:294]: RDMTEST: sek=220 rahmen=6819 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:54.118 [I][dmxtest:057]: TX: sek=220 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:54.888 [W][rdmtest:294]: RDMTEST: sek=221 rahmen=6852 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:54.940 [I][dmxtest:057]: TX: sek=221 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:55.906 [W][rdmtest:294]: RDMTEST: sek=222 rahmen=6886 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:22:55.961 [I][dmxtest:057]: TX: sek=222 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:22:56.890 [W][rdmtest:294]: RDMTEST: sek=223 rahmen=6919 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:22:57.037 [I][dmxtest:057]: TX: sek=223 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:22:57.890 [W][rdmtest:294]: RDMTEST: sek=224 rahmen=6948 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-11-30 22:22:58.070 [I][dmxtest:057]: TX: sek=224 gesendet=29 fehler=0 pause=0 slots=512
+2026-11-30 22:22:58.902 [W][rdmtest:294]: RDMTEST: sek=225 rahmen=6948 rdm_ok=74 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:22:59.096 [I][dmxtest:057]: TX: sek=225 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:22:59.285 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1508
+2026-11-30 22:22:59.350 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:22:59.350 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:22:59.350 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-11-30 22:22:59.350 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:59.350 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:22:59.398 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:59.398 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:22:59.445 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:59.445 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:22:59.445 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:22:59.599 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:22:59.599 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=30
+2026-11-30 22:22:59.901 [W][rdmtest:294]: RDMTEST: sek=226 rahmen=6970 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-11-30 22:22:59.958 [I][dmxtest:057]: TX: sek=226 gesendet=22 fehler=0 pause=0 slots=512
+2026-11-30 22:23:00.888 [W][rdmtest:294]: RDMTEST: sek=227 rahmen=7003 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:00.940 [I][dmxtest:057]: TX: sek=227 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:01.890 [W][rdmtest:294]: RDMTEST: sek=228 rahmen=7036 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:01.960 [I][dmxtest:057]: TX: sek=228 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:02.891 [W][rdmtest:294]: RDMTEST: sek=229 rahmen=7070 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:02.980 [I][dmxtest:057]: TX: sek=229 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:03.895 [W][rdmtest:294]: RDMTEST: sek=230 rahmen=7103 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:03.950 [I][dmxtest:057]: TX: sek=230 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:04.917 [W][rdmtest:294]: RDMTEST: sek=231 rahmen=7136 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:04.978 [I][dmxtest:057]: TX: sek=231 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:05.895 [W][rdmtest:294]: RDMTEST: sek=232 rahmen=7170 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:05.950 [I][dmxtest:057]: TX: sek=232 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:06.889 [W][rdmtest:294]: RDMTEST: sek=233 rahmen=7203 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:06.976 [I][dmxtest:057]: TX: sek=233 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:07.889 [W][rdmtest:294]: RDMTEST: sek=234 rahmen=7236 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:07.949 [I][dmxtest:057]: TX: sek=234 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:08.920 [W][rdmtest:294]: RDMTEST: sek=235 rahmen=7270 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:09.018 [I][dmxtest:057]: TX: sek=235 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:09.890 [W][rdmtest:294]: RDMTEST: sek=236 rahmen=7303 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:09.941 [I][dmxtest:057]: TX: sek=236 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:10.894 [W][rdmtest:294]: RDMTEST: sek=237 rahmen=7336 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:11.077 [I][dmxtest:057]: TX: sek=237 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:11.889 [W][rdmtest:294]: RDMTEST: sek=238 rahmen=7370 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:11.942 [I][dmxtest:057]: TX: sek=238 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:12.909 [W][rdmtest:294]: RDMTEST: sek=239 rahmen=7403 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:13.017 [I][dmxtest:057]: TX: sek=239 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:13.889 [W][rdmtest:294]: RDMTEST: sek=240 rahmen=7436 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:13.953 [I][dmxtest:057]: TX: sek=240 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:14.889 [W][rdmtest:294]: RDMTEST: sek=241 rahmen=7470 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:14.959 [I][dmxtest:057]: TX: sek=241 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:15.889 [W][rdmtest:294]: RDMTEST: sek=242 rahmen=7503 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:15.986 [I][dmxtest:057]: TX: sek=242 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:16.900 [W][rdmtest:294]: RDMTEST: sek=243 rahmen=7536 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:17.024 [I][dmxtest:057]: TX: sek=243 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:17.890 [W][rdmtest:294]: RDMTEST: sek=244 rahmen=7566 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=30 q_aktiv=1
+2026-11-30 22:23:18.033 [I][dmxtest:057]: TX: sek=244 gesendet=30 fehler=0 pause=0 slots=512
+2026-11-30 22:23:18.890 [W][rdmtest:294]: RDMTEST: sek=245 rahmen=7566 rdm_ok=81 rdm_fehler=2 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:23:18.951 [I][dmxtest:057]: TX: sek=245 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:23:19.279 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-11-30 22:23:19.365 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:23:19.365 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:23:19.365 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:23:19.418 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:19.418 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:23:19.418 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:19.418 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:23:19.569 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:19.569 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:23:19.569 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-11-30 22:23:19.569 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=41
+2026-11-30 22:23:19.570 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:19.570 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-11-30 22:23:19.570 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-11-30 22:23:19.570 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=0 typ=KEINE_ANTWORT(0xff) dmxerr=0 groesse=0
+2026-11-30 22:23:19.896 [W][rdmtest:294]: RDMTEST: sek=246 rahmen=7587 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=21 q_aktiv=1
+2026-11-30 22:23:19.978 [I][dmxtest:057]: TX: sek=246 gesendet=21 fehler=0 pause=0 slots=512
+2026-11-30 22:23:20.903 [W][rdmtest:294]: RDMTEST: sek=247 rahmen=7620 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:20.955 [I][dmxtest:057]: TX: sek=247 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:21.916 [W][rdmtest:294]: RDMTEST: sek=248 rahmen=7654 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:22.026 [I][dmxtest:057]: TX: sek=248 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:22.893 [W][rdmtest:294]: RDMTEST: sek=249 rahmen=7687 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:22.962 [I][dmxtest:057]: TX: sek=249 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:23.892 [W][rdmtest:294]: RDMTEST: sek=250 rahmen=7720 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:24.106 [I][dmxtest:057]: TX: sek=250 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:24.891 [W][rdmtest:294]: RDMTEST: sek=251 rahmen=7754 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:25.035 [I][dmxtest:057]: TX: sek=251 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:25.910 [W][rdmtest:294]: RDMTEST: sek=252 rahmen=7787 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:26.024 [I][dmxtest:057]: TX: sek=252 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:26.891 [W][rdmtest:294]: RDMTEST: sek=253 rahmen=7820 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:27.044 [I][dmxtest:057]: TX: sek=253 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:27.892 [W][rdmtest:294]: RDMTEST: sek=254 rahmen=7854 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:28.065 [I][dmxtest:057]: TX: sek=254 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:28.891 [W][rdmtest:294]: RDMTEST: sek=255 rahmen=7887 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:28.941 [I][dmxtest:057]: TX: sek=255 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:29.904 [W][rdmtest:294]: RDMTEST: sek=256 rahmen=7920 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:30.024 [I][dmxtest:057]: TX: sek=256 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:30.893 [W][rdmtest:294]: RDMTEST: sek=257 rahmen=7954 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:31.043 [I][dmxtest:057]: TX: sek=257 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:31.890 [W][rdmtest:294]: RDMTEST: sek=258 rahmen=7987 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:32.062 [I][dmxtest:057]: TX: sek=258 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:32.891 [W][rdmtest:294]: RDMTEST: sek=259 rahmen=8020 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:32.941 [I][dmxtest:057]: TX: sek=259 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:33.898 [W][rdmtest:294]: RDMTEST: sek=260 rahmen=8054 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:33.957 [I][dmxtest:057]: TX: sek=260 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:34.921 [W][rdmtest:294]: RDMTEST: sek=261 rahmen=8087 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:35.043 [I][dmxtest:057]: TX: sek=261 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:35.899 [W][rdmtest:294]: RDMTEST: sek=262 rahmen=8120 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:36.056 [I][dmxtest:057]: TX: sek=262 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:36.892 [W][rdmtest:294]: RDMTEST: sek=263 rahmen=8154 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:36.969 [I][dmxtest:057]: TX: sek=263 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:37.895 [W][rdmtest:294]: RDMTEST: sek=264 rahmen=8184 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=30 q_aktiv=1
+2026-11-30 22:23:38.002 [I][dmxtest:057]: TX: sek=264 gesendet=30 fehler=0 pause=0 slots=512
+2026-11-30 22:23:38.915 [W][rdmtest:294]: RDMTEST: sek=265 rahmen=8184 rdm_ok=89 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:23:38.976 [I][dmxtest:057]: TX: sek=265 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:23:39.333 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-11-30 22:23:39.390 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:23:39.390 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:23:39.390 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:23:39.390 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:39.390 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:23:39.436 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:39.436 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:23:39.486 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:39.486 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:23:39.486 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:23:39.651 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:39.651 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=30
+2026-11-30 22:23:39.893 [W][rdmtest:294]: RDMTEST: sek=266 rahmen=8204 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=20 q_aktiv=1
+2026-11-30 22:23:39.946 [I][dmxtest:057]: TX: sek=266 gesendet=20 fehler=0 pause=0 slots=512
+2026-11-30 22:23:40.894 [W][rdmtest:294]: RDMTEST: sek=267 rahmen=8238 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:41.072 [I][dmxtest:057]: TX: sek=267 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:41.893 [W][rdmtest:294]: RDMTEST: sek=268 rahmen=8271 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:41.949 [I][dmxtest:057]: TX: sek=268 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:42.916 [W][rdmtest:294]: RDMTEST: sek=269 rahmen=8304 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:42.971 [I][dmxtest:057]: TX: sek=269 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:43.893 [W][rdmtest:294]: RDMTEST: sek=270 rahmen=8338 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:43.951 [I][dmxtest:057]: TX: sek=270 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:44.893 [W][rdmtest:294]: RDMTEST: sek=271 rahmen=8371 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:45.082 [I][dmxtest:057]: TX: sek=271 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:45.896 [W][rdmtest:294]: RDMTEST: sek=272 rahmen=8404 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:45.950 [I][dmxtest:057]: TX: sek=272 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:46.895 [W][rdmtest:294]: RDMTEST: sek=273 rahmen=8438 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:46.945 [I][dmxtest:057]: TX: sek=273 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:47.893 [W][rdmtest:294]: RDMTEST: sek=274 rahmen=8471 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:47.941 [I][dmxtest:057]: TX: sek=274 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:48.907 [W][rdmtest:294]: RDMTEST: sek=275 rahmen=8504 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:48.961 [I][dmxtest:057]: TX: sek=275 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:49.897 [W][rdmtest:294]: RDMTEST: sek=276 rahmen=8538 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:50.085 [I][dmxtest:057]: TX: sek=276 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:50.897 [W][rdmtest:294]: RDMTEST: sek=277 rahmen=8571 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:51.007 [I][dmxtest:057]: TX: sek=277 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:51.921 [W][rdmtest:294]: RDMTEST: sek=278 rahmen=8604 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:51.984 [I][dmxtest:057]: TX: sek=278 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:52.899 [W][rdmtest:294]: RDMTEST: sek=279 rahmen=8638 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:53.057 [I][dmxtest:057]: TX: sek=279 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:53.896 [W][rdmtest:294]: RDMTEST: sek=280 rahmen=8671 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:54.093 [I][dmxtest:057]: TX: sek=280 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:54.893 [W][rdmtest:294]: RDMTEST: sek=281 rahmen=8704 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:54.999 [I][dmxtest:057]: TX: sek=281 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:55.919 [W][rdmtest:294]: RDMTEST: sek=282 rahmen=8738 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:23:56.163 [I][dmxtest:057]: TX: sek=282 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:23:56.893 [W][rdmtest:294]: RDMTEST: sek=283 rahmen=8771 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:23:56.952 [I][dmxtest:057]: TX: sek=283 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:23:57.899 [W][rdmtest:294]: RDMTEST: sek=284 rahmen=8802 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=31 q_aktiv=1
+2026-11-30 22:23:58.071 [I][dmxtest:057]: TX: sek=284 gesendet=31 fehler=0 pause=0 slots=512
+2026-11-30 22:23:58.894 [W][rdmtest:294]: RDMTEST: sek=285 rahmen=8802 rdm_ok=96 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:23:58.951 [I][dmxtest:057]: TX: sek=285 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:23:59.316 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-11-30 22:23:59.401 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:23:59.401 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:23:59.507 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:23:59.507 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:59.507 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:23:59.507 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:59.507 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:23:59.507 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:59.507 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:23:59.507 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:23:59.713 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:23:59.713 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=30
+2026-11-30 22:23:59.713 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-11-30 22:23:59.713 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=0 typ=KEINE_ANTWORT(0xff) dmxerr=0 groesse=0
+2026-11-30 22:23:59.912 [W][rdmtest:294]: RDMTEST: sek=286 rahmen=8822 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=20 q_aktiv=1
+2026-11-30 22:23:59.969 [I][dmxtest:057]: TX: sek=286 gesendet=20 fehler=0 pause=0 slots=512
+2026-11-30 22:24:00.894 [W][rdmtest:294]: RDMTEST: sek=287 rahmen=8855 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:01.050 [I][dmxtest:057]: TX: sek=287 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:01.893 [W][rdmtest:294]: RDMTEST: sek=288 rahmen=8888 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:02.207 [I][dmxtest:057]: TX: sek=288 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:02.894 [W][rdmtest:294]: RDMTEST: sek=289 rahmen=8922 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:02.990 [I][dmxtest:057]: TX: sek=289 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:03.909 [W][rdmtest:294]: RDMTEST: sek=290 rahmen=8955 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:04.015 [I][dmxtest:057]: TX: sek=290 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:04.930 [W][rdmtest:294]: RDMTEST: sek=291 rahmen=8988 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:05.041 [I][dmxtest:057]: TX: sek=291 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:05.905 [W][rdmtest:294]: RDMTEST: sek=292 rahmen=9022 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:06.097 [I][dmxtest:057]: TX: sek=292 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:06.894 [W][rdmtest:294]: RDMTEST: sek=293 rahmen=9055 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:06.978 [I][dmxtest:057]: TX: sek=293 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:07.898 [W][rdmtest:294]: RDMTEST: sek=294 rahmen=9088 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:08.114 [I][dmxtest:057]: TX: sek=294 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:08.920 [W][rdmtest:294]: RDMTEST: sek=295 rahmen=9122 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:08.979 [I][dmxtest:057]: TX: sek=295 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:09.902 [W][rdmtest:294]: RDMTEST: sek=296 rahmen=9155 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:10.059 [I][dmxtest:057]: TX: sek=296 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:10.895 [W][rdmtest:294]: RDMTEST: sek=297 rahmen=9188 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:10.973 [I][dmxtest:057]: TX: sek=297 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:11.899 [W][rdmtest:294]: RDMTEST: sek=298 rahmen=9222 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:11.997 [I][dmxtest:057]: TX: sek=298 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:12.913 [W][rdmtest:294]: RDMTEST: sek=299 rahmen=9255 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:12.975 [I][dmxtest:057]: TX: sek=299 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:13.896 [W][rdmtest:294]: RDMTEST: sek=300 rahmen=9288 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:14.052 [I][dmxtest:057]: TX: sek=300 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:14.895 [W][rdmtest:294]: RDMTEST: sek=301 rahmen=9322 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:14.964 [I][dmxtest:057]: TX: sek=301 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:15.900 [W][rdmtest:294]: RDMTEST: sek=302 rahmen=9355 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:16.006 [I][dmxtest:057]: TX: sek=302 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:16.909 [W][rdmtest:294]: RDMTEST: sek=303 rahmen=9388 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:16.967 [I][dmxtest:057]: TX: sek=303 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:17.934 [W][rdmtest:294]: RDMTEST: sek=304 rahmen=9420 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=32 q_aktiv=1
+2026-11-30 22:24:17.997 [I][dmxtest:057]: TX: sek=304 gesendet=32 fehler=0 pause=0 slots=512
+2026-11-30 22:24:18.896 [W][rdmtest:294]: RDMTEST: sek=305 rahmen=9420 rdm_ok=103 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:24:19.067 [I][dmxtest:057]: TX: sek=305 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:24:19.384 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1508
+2026-11-30 22:24:19.385 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:24:19.385 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-11-30 22:24:19.732 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Nov 30 2026'
+2026-11-30 22:24:19.732 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:19.732 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:24:19.732 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:19.732 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:24:19.732 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:19.732 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:24:19.732 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-11-30 22:24:19.732 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-11-30 22:24:19.999 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:19.999 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-11-30 22:24:20.140 [W][rdmtest:294]: RDMTEST: sek=306 rahmen=9439 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=19 q_aktiv=1
+2026-11-30 22:24:20.140 [I][dmxtest:057]: TX: sek=306 gesendet=19 fehler=0 pause=0 slots=512
+2026-11-30 22:24:21.278 [W][rdmtest:294]: RDMTEST: sek=307 rahmen=9472 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:21.418 [I][dmxtest:057]: TX: sek=307 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:21.927 [W][rdmtest:294]: RDMTEST: sek=308 rahmen=9506 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:21.984 [I][dmxtest:057]: TX: sek=308 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:22.903 [W][rdmtest:294]: RDMTEST: sek=309 rahmen=9539 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:22.952 [I][dmxtest:057]: TX: sek=309 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:23.897 [W][rdmtest:294]: RDMTEST: sek=310 rahmen=9572 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:23.943 [I][dmxtest:057]: TX: sek=310 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:24.897 [W][rdmtest:294]: RDMTEST: sek=311 rahmen=9606 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:24.956 [I][dmxtest:057]: TX: sek=311 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:25.920 [W][rdmtest:294]: RDMTEST: sek=312 rahmen=9639 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:25.980 [I][dmxtest:057]: TX: sek=312 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:26.897 [W][rdmtest:294]: RDMTEST: sek=313 rahmen=9672 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:27.051 [I][dmxtest:057]: TX: sek=313 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:27.901 [W][rdmtest:294]: RDMTEST: sek=314 rahmen=9706 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:27.972 [I][dmxtest:057]: TX: sek=314 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:28.898 [W][rdmtest:294]: RDMTEST: sek=315 rahmen=9739 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:28.948 [I][dmxtest:057]: TX: sek=315 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:29.917 [W][rdmtest:294]: RDMTEST: sek=316 rahmen=9772 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:30.020 [I][dmxtest:057]: TX: sek=316 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:30.902 [W][rdmtest:294]: RDMTEST: sek=317 rahmen=9806 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:30.954 [I][dmxtest:057]: TX: sek=317 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:31.900 [W][rdmtest:294]: RDMTEST: sek=318 rahmen=9839 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:32.079 [I][dmxtest:057]: TX: sek=318 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:32.902 [W][rdmtest:294]: RDMTEST: sek=319 rahmen=9872 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:33.099 [I][dmxtest:057]: TX: sek=319 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:33.907 [W][rdmtest:294]: RDMTEST: sek=320 rahmen=9906 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:34.018 [I][dmxtest:057]: TX: sek=320 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:34.932 [W][rdmtest:294]: RDMTEST: sek=321 rahmen=9939 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:35.039 [I][dmxtest:057]: TX: sek=321 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:35.898 [W][rdmtest:294]: RDMTEST: sek=322 rahmen=9972 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:36.067 [I][dmxtest:057]: TX: sek=322 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:36.899 [W][rdmtest:294]: RDMTEST: sek=323 rahmen=10006 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:36.945 [I][dmxtest:057]: TX: sek=323 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:37.900 [W][rdmtest:294]: RDMTEST: sek=324 rahmen=10038 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=32 q_aktiv=1
+2026-11-30 22:24:37.962 [I][dmxtest:057]: TX: sek=324 gesendet=32 fehler=0 pause=0 slots=512
+2026-11-30 22:24:38.925 [W][rdmtest:294]: RDMTEST: sek=325 rahmen=10038 rdm_ok=111 rdm_fehler=4 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:24:38.991 [I][dmxtest:057]: TX: sek=325 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:24:39.358 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1508
+2026-11-30 22:24:39.406 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:24:39.406 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:24:39.578 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-11-30 22:24:39.578 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:39.578 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-11-30 22:24:39.578 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:39.578 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:24:39.578 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:39.578 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-11-30 22:24:39.578 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:24:39.653 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:39.653 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-11-30 22:24:39.653 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-11-30 22:24:39.653 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=0 typ=KEINE_ANTWORT(0xff) dmxerr=0 groesse=0
+2026-11-30 22:24:39.905 [W][rdmtest:294]: RDMTEST: sek=326 rahmen=10056 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=18 q_aktiv=1
+2026-11-30 22:24:40.055 [I][dmxtest:057]: TX: sek=326 gesendet=19 fehler=0 pause=0 slots=512
+2026-11-30 22:24:40.899 [W][rdmtest:294]: RDMTEST: sek=327 rahmen=10090 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:41.090 [I][dmxtest:057]: TX: sek=327 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:41.902 [W][rdmtest:294]: RDMTEST: sek=328 rahmen=10123 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:41.958 [I][dmxtest:057]: TX: sek=328 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:42.918 [W][rdmtest:294]: RDMTEST: sek=329 rahmen=10156 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:42.985 [I][dmxtest:057]: TX: sek=329 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:43.904 [W][rdmtest:294]: RDMTEST: sek=330 rahmen=10190 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:44.067 [I][dmxtest:057]: TX: sek=330 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:44.899 [W][rdmtest:294]: RDMTEST: sek=331 rahmen=10223 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:45.076 [I][dmxtest:057]: TX: sek=331 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:45.898 [W][rdmtest:294]: RDMTEST: sek=332 rahmen=10256 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:45.947 [I][dmxtest:057]: TX: sek=332 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:46.915 [W][rdmtest:294]: RDMTEST: sek=333 rahmen=10290 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:47.020 [I][dmxtest:057]: TX: sek=333 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:47.902 [W][rdmtest:294]: RDMTEST: sek=334 rahmen=10323 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:47.952 [I][dmxtest:057]: TX: sek=334 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:48.899 [W][rdmtest:294]: RDMTEST: sek=335 rahmen=10356 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:48.976 [I][dmxtest:057]: TX: sek=335 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:49.900 [W][rdmtest:294]: RDMTEST: sek=336 rahmen=10390 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:49.951 [I][dmxtest:057]: TX: sek=336 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:50.910 [W][rdmtest:294]: RDMTEST: sek=337 rahmen=10423 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:51.005 [I][dmxtest:057]: TX: sek=337 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:51.898 [W][rdmtest:294]: RDMTEST: sek=338 rahmen=10456 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:51.954 [I][dmxtest:057]: TX: sek=338 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:52.908 [W][rdmtest:294]: RDMTEST: sek=339 rahmen=10490 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:53.060 [I][dmxtest:057]: TX: sek=339 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:53.899 [W][rdmtest:294]: RDMTEST: sek=340 rahmen=10523 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:53.945 [I][dmxtest:057]: TX: sek=340 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:54.901 [W][rdmtest:294]: RDMTEST: sek=341 rahmen=10556 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:54.945 [I][dmxtest:057]: TX: sek=341 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:24:55.924 [W][rdmtest:294]: RDMTEST: sek=342 rahmen=10590 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:24:56.036 [I][dmxtest:057]: TX: sek=342 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:56.903 [W][rdmtest:294]: RDMTEST: sek=343 rahmen=10623 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:56.953 [I][dmxtest:057]: TX: sek=343 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:57.907 [W][rdmtest:294]: RDMTEST: sek=344 rahmen=10656 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:24:58.081 [I][dmxtest:057]: TX: sek=344 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:24:58.900 [W][rdmtest:294]: RDMTEST: sek=345 rahmen=10656 rdm_ok=118 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-11-30 22:24:59.003 [I][dmxtest:057]: TX: sek=345 gesendet=0 fehler=0 pause=0 slots=512
+2026-11-30 22:24:59.405 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-11-30 22:24:59.469 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-11-30 22:24:59.469 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-11-30 22:24:59.469 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-11-30 22:24:59.469 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:59.469 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=30
+2026-11-30 22:24:59.626 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:59.626 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-11-30 22:24:59.626 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-11-30 22:24:59.626 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-11-30 22:24:59.626 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-11-30 22:24:59.626 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=30
+2026-11-30 22:24:59.918 [W][rdmtest:294]: RDMTEST: sek=346 rahmen=10674 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=18 q_aktiv=1
+2026-11-30 22:24:59.986 [I][dmxtest:057]: TX: sek=346 gesendet=18 fehler=0 pause=0 slots=512
+2026-11-30 22:25:00.905 [W][rdmtest:294]: RDMTEST: sek=347 rahmen=10707 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:25:01.038 [I][dmxtest:057]: TX: sek=347 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:25:01.900 [W][rdmtest:294]: RDMTEST: sek=348 rahmen=10741 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:25:02.011 [I][dmxtest:057]: TX: sek=348 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:25:02.900 [W][rdmtest:294]: RDMTEST: sek=349 rahmen=10774 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:25:02.959 [I][dmxtest:057]: TX: sek=349 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:25:03.912 [W][rdmtest:294]: RDMTEST: sek=350 rahmen=10807 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:25:03.974 [I][dmxtest:057]: TX: sek=350 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:25:04.944 [W][rdmtest:294]: RDMTEST: sek=351 rahmen=10841 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:25:04.995 [I][dmxtest:057]: TX: sek=351 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:25:05.901 [W][rdmtest:294]: RDMTEST: sek=352 rahmen=10874 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:25:05.996 [I][dmxtest:057]: TX: sek=352 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:25:06.902 [W][rdmtest:294]: RDMTEST: sek=353 rahmen=10907 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:25:06.950 [I][dmxtest:057]: TX: sek=353 gesendet=33 fehler=0 pause=0 slots=512
+2026-11-30 22:25:07.906 [W][rdmtest:294]: RDMTEST: sek=354 rahmen=10941 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-11-30 22:25:07.979 [I][dmxtest:057]: TX: sek=354 gesendet=34 fehler=0 pause=0 slots=512
+2026-11-30 22:25:08.925 [W][rdmtest:294]: RDMTEST: sek=355 rahmen=10974 rdm_ok=125 rdm_fehler=5 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-11-30 22:25:08.972 [I][dmxtest:057]: TX: sek=355 gesendet=33 fehler=0 pause=0 slots=512

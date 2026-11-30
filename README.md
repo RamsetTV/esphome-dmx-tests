@@ -4,6 +4,7 @@ Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed 
 
 | Date | Test series | Component under test |
 |---|---|---|
+| 2026-11-30, late evening | [RDM test](#rdm-test-of-pull-request-23522-2026-11-30) | #23522, head `cacef21a` (draft) |
 | 2026-11-30, evening | [Evening follow-up tests](#evening-follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `f77a9662`, `c9f641b7` and `d6dae92e` |
 | 2026-11-30 | [Follow-up tests](#follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `65ab3a4e` and `95ed3eb7` |
 | 2026-11-29 | [Retest](#retest-of-pull-request-23521-2026-11-29) | #23521, head `65ab3a4e` |
@@ -12,6 +13,85 @@ Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed 
 Within the evening tests the subsections follow the order of time. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
 
 All numbers come from the logs in [`logs/`](logs/). The firmware that produced each log is listed in [`tests/README.md`](tests/README.md).
+
+## RDM test of pull request #23522 (2026-11-30)
+
+Pull request [#23522](https://github.com/esphome/esphome/pull/23522) adds RDM to the component `dmx`. At the time of the test it was a draft. I tested it on hardware with an RDM controller of my own on one board and the component as an RDM responder on the other board.
+
+- Discovery, `DEVICE_INFO`, `SOFTWARE_VERSION_LABEL` and the manufacturer-specific PIDs `0x8001` to `0x8003` work. `SET 0x8001` changes the channel of a sensor at run time.
+- DMX reception is not disturbed while RDM runs. The fixed sensors showed 77 and 120 all the time.
+- A `GET QUEUED_MESSAGE` request restarts the responder in 13 of 14 evaluable cases. The cause is in `esp_dmx`, see below. Setting `config.queue_size_max = 0` in the component avoids the restart in my test.
+- Open point: about half of my `DEVICE_INFO` requests received an empty answer. I do not know yet whether the cause is my controller or the responder.
+
+### What was tested
+
+| Item | Value |
+|---|---|
+| Responder | ESPHome installed from pull request #23522 at head `cacef21a` (draft), ESPHome 2026.12.0-dev, `dmx` from the core of this installation, `esp_dmx` at commit `56a9ba4e`. Mode `rx`, `rdm: true`, `rts_pin: 4`. Two template numbers (30 and 60 at start) select the channels of two sensors with `channel_id`. Fixed sensors on slots 30 and 60. The component offers the manufacturer-specific PIDs `0x8001` to `0x8004` for these entities. |
+| Controller ("console") | My own firmware. It uses the RDM controller functions of `esp_dmx` at `56a9ba4e`. The component of #23521 is included only as the driver and sends nothing itself. A separate task sends one DMX frame every 30 ms (slot 30 = 77, slot 60 = 120) and one RDM step between two frames. |
+| Hardware | the same two boards as in the tests above, one DMX cable, terminated at both ends |
+| Requests of the console | discovery every 20 s. For each UID found: `DEVICE_INFO`, `SOFTWARE_VERSION_LABEL`, `GET` of `0x8001`, `0x8002` and `0x8003`, `SET 0x8001` (alternating 40 and 41, unicast only and only to a device of product category `0x0800`), and a control `GET 0x8001`. `GET QUEUED_MESSAGE` (PID `0x0020`, status type `0x02`) after a start delay and then about every 40 s. |
+| Safety rule of the console | every request passes one function that blocks everything except `GET` and `SET 0x8001` to a single unicast UID. No request was blocked in any run. |
+
+| Run | Responder | Duration of the log capture |
+|---|---|---|
+| 1 | head `cacef21a` unchanged, `GET QUEUED_MESSAGE` after 90 s | about 5 min |
+| 2 | like run 1, `GET QUEUED_MESSAGE` after about 150 s | about 5 min |
+| 3 | like run 1, `GET QUEUED_MESSAGE` after about 3 min, full log | about 5.5 min |
+| 4 | head `cacef21a` with `config.queue_size_max = 0` ([`tests/rdm23522_queue_size_0.patch`](tests/rdm23522_queue_size_0.patch)) | about 5.5 min |
+
+In runs 1 and 2 the log level of the console hid most of the RDM output. These two logs therefore show only part of the lines (for example the lines of the `GET QUEUED_MESSAGE` requests), and the counts of restarts come from the log of the responder. Runs 3 and 4 contain the full output. The firmware is [`tests/rdm23522_console.yaml`](tests/rdm23522_console.yaml) with [`tests/rdm23522_console.h`](tests/rdm23522_console.h), [`tests/rdm23522_responder.yaml`](tests/rdm23522_responder.yaml) and [`tests/rdm23522_responder_queue0.yaml`](tests/rdm23522_responder_queue0.yaml). The logs are `logs/rdm23522_run1_*` to `logs/rdm23522_run4_queue0_*`, with the suffix `_console` for the controller and `_responder` for the responder. In the logs, the RDM UID of the responder is replaced by `<uid>`. The log lines are in German, as in the earlier logs.
+
+### Discovery
+
+In each of runs 3 and 4, 16 discovery passes took place. Every pass found exactly one responder and took about 1.5 s. The console sends no DMX frames during a pass. The one-second counts of the console show a mean of 30.9 frames/s (run 3) and 31.0 frames/s (run 4) and a minimum of 0 frames/s, which falls in such a pass.
+
+### Device information
+
+`DEVICE_INFO` returned this answer when it was complete: product category `0x0800`, footprint 0, DMX start address `0xFFFF`, model `0x0000`, software ID `0x00040100`. `SOFTWARE_VERSION_LABEL` returned the version text of `esp_dmx` with the build date (`4.1.0 Nov 30 2026`) in 10 of 16 requests in run 3 and in 14 of 16 requests in run 4. The other requests received an ACK without text.
+
+### Manufacturer-specific PIDs and `SET`
+
+| Request | Result |
+|---|---|
+| `GET 0x8001` (channel A) | 30 at the start of a run, later the value that had been set |
+| `GET 0x8002` (channel B) | 60 |
+| `GET 0x8003` (fixed sensor on slot 30, read only) | 30 |
+| `SET 0x8001` = 40 or 41 | ACK. The template number in ESPHome follows (`kanalA` shows 40 or 41), and the dynamic sensor stops showing 77 and reads the new slot (the console writes only slots 22, 30 and 60, so the new slot carries 0). |
+| `GET 0x8001` after the `SET` | the value that was set |
+
+In run 3, one of the 16 `GET 0x8001` requests received no answer. Of the 7 `SET` commands, 6 were followed by a control read with the new value. In one case the answer to the `SET` was an empty ACK, and the control read returned the previous value. In run 4, all 8 `SET` commands were followed by a control read with the new value. There are fewer `SET` commands than discovery passes because the console sends `SET` only when the answer to `DEVICE_INFO` shows category `0x0800` (see the open point below).
+
+**DMX reception during RDM.** The fixed sensors on slots 30 and 60 showed 77 and 120 in every log line of runs 3 and 4, also during discovery and `SET`.
+
+### `GET QUEUED_MESSAGE` restarts the responder
+
+| Run | Requests | Restarts of the responder |
+|---|---|---|
+| 1 | 6 | 6 |
+| 2 | 5 | 3 of 4 evaluable (the first request caused no restart, the capture ended during the fifth) |
+| 3 | 4 | 4 |
+
+A restart shows in the log of the responder in three ways: a gap of about 17 s, the second counter and the uptime start again from a small value, and the template numbers are back at their start values (30 and 60). The gap begins within about one second after the request of the console, and the console received no answer (`KEINE_ANTWORT`). In total this is 13 restarts in 14 evaluable requests.
+
+My reading of the source is this. For `GET QUEUED_MESSAGE`, `src/rdm/responder/queue_status.c` in `esp_dmx` sets `.request.format = NULL`. Reading the request parameter data then calls `rdm_read_pd` and `rdm_format_encode` with a `NULL` format, which leads to a `NULL` access. This matches the issue [someweisguy/esp_dmx#229](https://github.com/someweisguy/esp_dmx/issues/229). The component uses `DMX_CONFIG_DEFAULT` with `queue_size_max` 32, so the request reaches this code. I did not run a debugger on the responder. The restart is the observation, the `NULL` access is my reading of the source.
+
+### Workaround: `queue_size_max = 0`
+
+In run 4 the component sets `config.queue_size_max = 0` ([`tests/rdm23522_queue_size_0.patch`](tests/rdm23522_queue_size_0.patch)). `GET QUEUED_MESSAGE` was then answered 4 times out of 4 with a NACK `UNKNOWN_PID`, and the responder did not restart. Everything else worked as before: 16 of 16 discovery passes, `DEVICE_INFO`, `GET` and `SET 0x8001`. The log of the responder shows no gap and no counter reset.
+
+### Open point: empty answers to `DEVICE_INFO`
+
+In run 3, 9 of 16 `DEVICE_INFO` requests were answered with an ACK of size 0 and category 0 (all fields 0), and in run 4 it was 8 of 16. In the other requests the answer was complete. The label request (see above) also received an empty ACK in some cases. Because of the safety rule, the console sends no `SET` after an empty answer. I do not know whether the cause is my controller code, the timing of the console, or the responder. I report it as an open point and not as an error of the pull request.
+
+### Not covered by the RDM test
+
+- `rdm: true` without `rts_pin`.
+- Two responders on one line.
+- A commercial lighting console or commercial RDM fixtures. The controller is my own firmware, and one responder was on the line in every run.
+- RDM requests to the broadcast address and RDM `SET` commands other than `0x8001`. My console does not send them.
+- Long-term runs. The runs lasted about 5 to 6 minutes.
+- A debugger on the responder. The `NULL` access is my reading of the source.
 
 ## Evening follow-up tests of pull request #23521 (2026-11-30)
 
