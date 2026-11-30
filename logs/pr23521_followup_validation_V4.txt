@@ -1,0 +1,18 @@
+INFO ESPHome 2026.12.0-dev
+INFO Reading configuration V4.yaml...
+INFO External components are overriding built-in components:
+  source: komponente_f77a9662
+  components: dmx, uart
+Failed config
+
+dmx: [source V4.yaml:14]
+  id: bus
+  mode: rx
+  
+  uart_num: 0 conflicts with the logger hardware UART. Choose a different uart_num, or set logger baud_rate: 0 / hardware_uart to a USB option.
+  uart_num: 0
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+  tx_interval: 25ms
+  timeout: 5s

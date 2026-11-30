@@ -1,0 +1,8 @@
+# Summary of the compile run K4 on head c9f641b7: ESPHome version, esp_dmx source, memory use, warnings and result (the full compiler log is not kept).
+INFO ESPHome 2026.12.0-dev
+NOTE: [2/33] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+NOTE: [2/33] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+main.cpp:33:46: warning: extra tokens at end of '#include' directive
+undefined reference to `vtable for esphome::dmx::DMXLightOutput'
+collect2.exe: error: ld returned 1 exit status
+ERROR ninja all size failed with exit code 1

@@ -1,0 +1,20 @@
+INFO ESPHome 2026.12.0-dev
+INFO Reading configuration V3.yaml...
+INFO External components are overriding built-in components:
+  source: komponente_f77a9662
+  components: dmx, uart
+Failed config
+
+sensor.dmx: [source V3.yaml:23]
+  
+  dmx sensor requires hub mode 'rx', not 'tx'.
+  platform: dmx
+  dmx_id: bus
+  channel: 30
+  name: K30
+  disabled_by_default: False
+  force_update: False
+  unit_of_measurement: ''
+  icon: mdi:brightness-5
+  accuracy_decimals: 0
+  state_class: measurement

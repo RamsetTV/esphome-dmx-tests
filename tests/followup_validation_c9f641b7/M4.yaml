@@ -1,0 +1,39 @@
+esphome:
+  name: val-m4
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  - id: bus
+    mode: rx
+    uart_num: 1
+    tx_pin: 17
+    rx_pin: 16
+    rts_pin: 4
+  - id: bus2
+    mode: tx
+    uart_num: 2
+    tx_pin: 18
+    rx_pin: 19
+    rts_pin: 21
+sensor:
+  - platform: dmx
+    dmx_id: bus
+    channel: 30
+    name: "K30"
+number:
+  - platform: dmx
+    dmx_id: bus2
+    channels:
+      - channel: 5
+        name: "N5"
+light:
+  - platform: dmx
+    dmx_id: bus2
+    name: "L1"
+    type: dimmer
+    first_channel: 10

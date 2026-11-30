@@ -1,0 +1,32 @@
+esphome:
+  name: val-k6
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  id: bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+light:
+  - platform: dmx
+    dmx_id: bus
+    name: "L1"
+    type: dimmer
+    first_channel: 1
+  - platform: dmx
+    dmx_id: bus
+    name: "L2"
+    type: rgb
+    first_channel: 11
+  - platform: dmx
+    dmx_id: bus
+    name: "L3"
+    type: rgbw
+    first_channel: 21

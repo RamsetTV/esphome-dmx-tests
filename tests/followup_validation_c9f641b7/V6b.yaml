@@ -1,0 +1,24 @@
+esphome:
+  name: val-v6b
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+uart:
+  tx_pin: 25
+  rx_pin: 26
+  baud_rate: 9600
+dmx:
+  id: bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+sensor:
+  - platform: dmx
+    dmx_id: bus
+    channel: 30
+    name: "K30"

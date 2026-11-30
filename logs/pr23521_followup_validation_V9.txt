@@ -1,0 +1,18 @@
+INFO ESPHome 2026.12.0-dev
+INFO Reading configuration V9.yaml...
+INFO External components are overriding built-in components:
+  source: komponente_f77a9662
+  components: dmx, uart
+Failed config
+
+dmx: [source V9.yaml:15]
+  
+  uart_num: 2 is not available on ESP32C3. Available UART numbers are 0-1.
+  id: bus
+  mode: rx
+  uart_num: 2
+  tx_pin: 5
+  rx_pin: 6
+  rts_pin: 7
+  tx_interval: 25ms
+  timeout: 5s

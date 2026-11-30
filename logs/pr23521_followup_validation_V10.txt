@@ -1,0 +1,15 @@
+INFO ESPHome 2026.12.0-dev
+INFO Reading configuration V10.yaml...
+INFO External components are overriding built-in components:
+  source: komponente_f77a9662
+  components: dmx, uart
+Failed config
+
+sensor.dmx: [source V10.yaml:23]
+  platform: dmx
+  dmx_id: bus
+  channel: 30
+  name: K30
+  
+  [timeout] is an invalid option for [sensor.dmx]. Please check the indentation.
+  timeout: 5s

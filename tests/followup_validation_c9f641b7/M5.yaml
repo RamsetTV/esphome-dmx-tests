@@ -1,0 +1,26 @@
+esphome:
+  name: val-m5
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  - id: bus
+    mode: rx
+    uart_num: 1
+    tx_pin: 17
+    rx_pin: 16
+    rts_pin: 4
+  - id: bus2
+    mode: rx
+    uart_num: 2
+    tx_pin: 18
+    rx_pin: 19
+    rts_pin: 21
+sensor:
+  - platform: dmx
+    channel: 30
+    name: "K30"

@@ -1,0 +1,126 @@
+INFO ESPHome 2026.12.0-dev
+
+INFO Reading configuration V9b.yaml...
+esphome:
+  name: val-v9b
+  min_version: 2026.12.0-dev
+  build_path: build\val-v9b
+  friendly_name: ''
+  platformio_options: {}
+  build_flags: []
+  environment_variables: {}
+  includes: []
+  includes_c: []
+  libraries: []
+  name_add_mac_suffix: false
+  friendly_name_separator: ' '
+  merge_warnings: true
+  debug_scheduler: false
+  suspend_loop: false
+  areas: []
+  devices: []
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+    version: 6.1.1
+    sdkconfig_options: {}
+    log_level: ERROR
+    advanced:
+      compiler_optimization: SIZE
+      enable_idf_experimental_features: false
+      enable_lwip_assert: true
+      ignore_efuse_custom_mac: false
+      ignore_efuse_mac_crc: false
+      sram1_as_iram: false
+      enable_lwip_mdns_queries: true
+      enable_lwip_bridge_interface: false
+      enable_lwip_tcpip_core_locking: true
+      enable_lwip_check_thread_safety: true
+      disable_libc_locks_in_iram: true
+      disable_vfs_support_termios: true
+      disable_vfs_support_select: true
+      disable_vfs_support_dir: true
+      freertos_in_iram: false
+      ringbuf_in_iram: false
+      heap_in_iram: false
+      execute_from_psram: false
+      loop_task_stack_size: 8192
+      enable_ota_rollback: false
+      enable_ota_downgrade_protection: false
+      use_full_certificate_bundle: false
+      include_builtin_idf_components: []
+      enable_full_printf: false
+      disable_debug_stubs: true
+      disable_ocd_aware: true
+      disable_usb_serial_jtag_secondary: true
+      disable_dev_null_vfs: true
+      disable_mbedtls_peer_cert: true
+      disable_mbedtls_pkcs7: true
+      disable_mbedtls_tls: true
+      disable_mbedtls_tls_server: true
+      disable_mbedtls_tls_extras: true
+      enable_mbedtls_tls13: false
+      disable_regi2c_in_iram: true
+      adc_oneshot_in_iram: false
+      disable_fatfs: true
+    components: []
+  flash_size: 4MB
+  watchdog_timeout: 5s
+  variant: ESP32C3
+  cpu_frequency: 160MHZ
+wifi:
+  domain: .local
+  reboot_timeout: 15min
+  power_save_mode: LIGHT
+  fast_connect:
+    enabled: false
+    storage: flash
+  lease_cache:
+    enabled: false
+  enable_btm: false
+  enable_rrm: false
+  enable_sae_pk: false
+  passive_scan: false
+  enable_on_boot: true
+  post_connect_roaming: true
+  min_auth_mode: WPA2
+  networks:
+    - ssid: dummy
+      password: dummy12345
+      priority: 0
+  use_address: <name>.local
+logger:
+  baud_rate: 0
+  tx_buffer_size: 512
+  deassert_rts_dtr: false
+  boot_log_buffer_size: 0
+  boot_logs: {}
+  task_log_buffer_size: 768
+  hardware_uart: USB_SERIAL_JTAG
+  level: DEBUG
+  logs: {}
+  runtime_tag_levels: false
+  boot_log_level: WARN
+dmx:
+  - id: bus
+    mode: rx
+    uart_num: 1
+    tx_pin: 5
+    rx_pin: 6
+    rts_pin: 7
+    tx_interval: 25ms
+    timeout: 5s
+sensor:
+  - platform: dmx
+    dmx_id: bus
+    channel: 30
+    name: K30
+    disabled_by_default: false
+    force_update: false
+    unit_of_measurement: ''
+    icon: mdi:brightness-5
+    accuracy_decimals: 0
+    state_class: measurement
+
+INFO Configuration is valid!

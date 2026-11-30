@@ -1,0 +1,33 @@
+diff --git a/esphome/components/dmx/dmx.cpp b/esphome/components/dmx/dmx.cpp
+--- a/esphome/components/dmx/dmx.cpp
++++ b/esphome/components/dmx/dmx.cpp
+@@ -138,19 +138,29 @@
+ 
+   // Dynamic RX channels.
+   for (auto &ds : this->dynamic_sensors_) {
++    // No valid channel selected: report "unknown" once instead of keeping the value of the previous channel.
++    auto no_channel = [&ds]() {
++      if (!std::isnan(ds.sensor->state)) {
++        ds.sensor->publish_state(NAN);
++      }
++    };
++
+     if (ds.channel_number == nullptr || !ds.channel_number->has_state()) {
++      no_channel();
+       continue;
+     }
+ 
+     const float channel_value = ds.channel_number->state;
+ 
+     if (!std::isfinite(channel_value) || channel_value < 1.0f || channel_value > 512.0f) {
++      no_channel();
+       continue;
+     }
+ 
+     const uint16_t channel = static_cast<uint16_t>(channel_value);
+ 
+     if (static_cast<float>(channel) != channel_value) {
++      no_channel();
+       continue;
+     }
+ 

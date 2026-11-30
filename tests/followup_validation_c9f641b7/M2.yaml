@@ -1,0 +1,31 @@
+esphome:
+  name: val-m2
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  - id: bus
+    mode: rx
+    uart_num: 1
+    tx_pin: 17
+    rx_pin: 16
+    rts_pin: 4
+  - id: bus2
+    mode: rx
+    uart_num: 1
+    tx_pin: 18
+    rx_pin: 19
+    rts_pin: 21
+sensor:
+  - platform: dmx
+    dmx_id: bus
+    channel: 30
+    name: "A30"
+  - platform: dmx
+    dmx_id: bus2
+    channel: 31
+    name: "B31"

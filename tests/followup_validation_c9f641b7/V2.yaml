@@ -1,0 +1,22 @@
+esphome:
+  name: val-v2
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  id: bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+number:
+  - platform: dmx
+    dmx_id: bus
+    channels:
+      - channel: 5
+        name: "N5"

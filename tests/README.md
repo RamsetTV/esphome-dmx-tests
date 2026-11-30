@@ -42,8 +42,28 @@ The comments in the files are in English. **The log strings and identifiers are 
 | Follow-up, T9, hub in mode `tx` without light and number | `followup_t9_tx` | `ir-rf-dmx-test12rx` | `pr23521_followup_t9_hub_sender.txt`, `pr23521_followup_t9_hub_receiver.txt` |
 | Follow-up, T4b, new head unmodified, stress sender | `ir-rf-dmx-test5_wifi` | `followup_t4b_rx_base` | `pr23521_followup_t4b_basis_sender.txt`, `pr23521_followup_t4b_basis_receiver.txt` |
 | Follow-up, T4b, new head with my receive loop, stress sender | `ir-rf-dmx-test5_wifi` | `followup_t4b_rx_loop` | `pr23521_followup_t4b_schleife_sender.txt`, `pr23521_followup_t4b_schleife_receiver.txt` |
+| Evening, head `f77a9662` unchanged, build only (compile error) | - | `followup_t8_rx_f77a9662_unpatched` | `pr23521_followup_f77a9662_build-error.txt` |
+| Evening, T9 again, patched head | `followup_t9_tx_patched` | `ir-rf-dmx-test12rx` | `pr23521_followup_t9_patched_sender.txt`, `pr23521_followup_t9_patched_receiver.txt` |
+| Evening, T2 again, patched head | `followup_t2_tx_patched` | `ir-rf-dmx-test12rx` | `pr23521_followup_t2_patched_sender.txt`, `pr23521_followup_t2_patched_receiver.txt` |
+| Evening, T8 again, patched head, built-in timeout 5 s | `followup_t8_tx` | `followup_t8_rx_patched` | `pr23521_followup_t8_patched_sender.txt`, `pr23521_followup_t8_patched_receiver.txt` |
+| Evening, T8 again, patched head, `timeout: 0s` | `followup_t8_tx` | `followup_t8_rx_patched_timeout_off` | `pr23521_followup_t8_patched_timeout-off_sender.txt`, `pr23521_followup_t8_patched_timeout-off_receiver.txt` |
+| Evening, T10, number platform and sensor with `channel_id` | `followup_t10_tx_number` | `followup_t10_rx_channel_id` | `pr23521_followup_t10_number-sensor_sender.txt`, `pr23521_followup_t10_number-sensor_receiver.txt`, `pr23521_followup_t10_number-sensor_steps.txt` |
+| Evening, T10 with the NaN fix for an invalid channel | `followup_t10_tx_number` | `followup_t10_rx_channel_id_fix` | `pr23521_followup_t10_channel-fix_sender.txt`, `pr23521_followup_t10_channel-fix_receiver.txt`, `pr23521_followup_t10_channel-fix_steps.txt` |
+| Evening, validation and compile runs | - | `followup_validation/V*.yaml`, `followup_validation/K*.yaml` | `pr23521_followup_validation_V*.txt`, `pr23521_followup_validation_K*_summary.txt` |
+| Regression, head `c9f641b7` unchanged, build of a light (link error) | - | `followup_c9f641b7_t2_tx_unchanged` | `pr23521_followup_c9f641b7_build-error_light-tx.txt`, `pr23521_followup_c9f641b7_build-error_light-fade.txt` |
+| Regression, T9, hub in mode `tx` without light and number | `followup_c9f641b7_t9_tx` | `ir-rf-dmx-test12rx` | `pr23521_followup_c9f641b7_t9_sender.txt`, `pr23521_followup_c9f641b7_t9_receiver.txt` |
+| Regression, T2, `tx_interval: 1s` (head plus two `defines.h` lines) | `followup_c9f641b7_t2_tx_defines` | `ir-rf-dmx-test12rx` | `pr23521_followup_c9f641b7_t2_sender.txt`, `pr23521_followup_c9f641b7_t2_receiver.txt` |
+| Regression, T1, three lights fading (head plus two `defines.h` lines) | `followup_c9f641b7_t1_tx_fade_defines` | `ir-rf-dmx-test12rx` | `pr23521_followup_c9f641b7_t1_sender.txt`, `pr23521_followup_c9f641b7_t1_receiver.txt` |
+| Regression, T8, built-in timeout of the head | `followup_t8_tx` | `followup_c9f641b7_t8_rx` | `pr23521_followup_c9f641b7_t8_sender.txt`, `pr23521_followup_c9f641b7_t8_receiver.txt` |
+| Regression, T11 A, number platform and `channel_id` sensor | `followup_c9f641b7_t11_tx_number` | `followup_c9f641b7_t11_rx_channel_id` | `pr23521_followup_c9f641b7_t11a_number-channel_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
+| Regression, T11 B, 25-slot frames, unchanged head | `followup_t7_tx_25slots` | `followup_c9f641b7_t11_rx_channel_id` | `pr23521_followup_c9f641b7_t11b_short-frames_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
+| Regression, T12 A, fix for fixed sensors, full frames | `followup_c9f641b7_t11_tx_number` | `followup_c9f641b7_t11_rx_channel_id_static_fix` | `pr23521_followup_c9f641b7_t12a_static-fix_full-frames_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
+| Regression, T12 B, fix for fixed sensors, 25-slot frames | `followup_t7_tx_25slots` | `followup_c9f641b7_t11_rx_channel_id_static_fix` | `pr23521_followup_c9f641b7_t12b_static-fix_short-frames_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
+| Regression, validation and compile runs on `c9f641b7` | - | `followup_validation_c9f641b7/V*.yaml`, `M*.yaml`, `K*.yaml` | `pr23521_followup_validation_c9_V*.txt`, `..._M*.txt`, `..._K*_summary.txt` |
 
 In the logs of the follow-up tests, `sender` is the board that sends and `receiver` is the board that receives. The name of the firmware inside each file (`ir-rf-nt1tx-f65` and so on) is the name in the first line of the log. The `Light write` lines of the old head in `pr23521_followup_t1_vor_sender.txt` and `pr23521_followup_t2_vor_sender.txt` are cut to the first 100, and a comment line in the log gives the number that was left out. `pr23521_followup_t3_vor_check.txt` is not a log of the board. It holds the states of the sensors that I read afterwards from the event stream of the web server of the receiver.
+
+The logs of the evening tests (`t9_patched`, `t2_patched`, `t8_patched`, `t10_*`, `c9f641b7_*`) were cleaned the same way. The `*_steps.txt` files hold the steps of the script that set the numbers in T10. `pr23521_followup_f77a9662_build-error.txt` holds only the compiler error lines of the build, with the build paths removed. The `K*_summary.txt` files hold only the memory use and the `esp_dmx` source of the compile runs, not the full compiler log.
 
 The first line of most logs contains the stage of the test runner (`Stufe`), the firmware image and the start time. Image names with a letter suffix (`test4c`, `test6b`, `test8c`) are later builds of the same YAML file.
 
@@ -72,6 +92,18 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
    - `components_pr23521_95ed3eb7_pinned/dmx`: a copy of the new head with one line changed in `__init__.py`, see `followup_t5_pin_esp_dmx.diff` (line 183: `ref=` is the commit `56a9ba4ef126f798a9a5bc9558796af416f3b03c` instead of the branch name)
    - `components_pr23521_95ed3eb7_t4b/dmx`: a copy of the new head with `followup_t4b_loop.diff` applied to `dmx.cpp`
 6. `followup_t4b_rx_loop.yaml` and `followup_t4b_rx_base.yaml` include `dmx_test_commit.h` from this folder. The T4b runs used the stress sender `ir-rf-dmx-test5_wifi`.
+
+7. The files of the evening tests use these further component folders, built the same way from the repository `KoenBreeman/ESPHome_fork`, branch `dmx-core`:
+   - `components_pr23521_f77a9662/dmx`: the component at head `f77a9662` (unchanged)
+   - `components_pr23521_f77a9662_patched/dmx`: a copy of it with `followup_f77a9662_corrections.patch` applied (`git apply` from the root of the ESPHome source tree, paths are `esphome/components/dmx/...`)
+   - `components_pr23521_f77a9662_patched_channelfix/dmx`: the same copy with `followup_channel_invalid_nan.patch` applied on top
+   - `followup_validation/*.yaml` expect the first two folders one level above (`../components_pr23521_f77a9662*`). The WiFi values in them are dummy values.
+   - `followup_c9f641b7_light_include.patch` is a proposal for the head `c9f641b7` (removes the `#include` that `light.py` adds to `main.cpp` with a trailing semicolon). It is not part of any of the firmware above.
+   - Regression test of head `c9f641b7`: ESPHome was installed from the pull request at this commit (`pip install git+https://github.com/KoenBreeman/ESPHome_fork@c9f641b713e270fa80f257e802e15027533622ab`). Its `dmx` and `uart` are used by the firmware `followup_c9f641b7_*` without a local copy, except for two folders:
+   - `components_pr23521_c9f641b7_defines/dmx`: the component of that commit with one line `#include "esphome/core/defines.h"` added in front of `#ifdef USE_LIGHT` in `dmx_light.cpp` and in `dmx_light.h` (used by `followup_c9f641b7_t1_tx_fade_defines.yaml` and `followup_c9f641b7_t2_tx_defines.yaml`)
+   - `components_pr23521_c9f641b7_static/dmx`: the component of that commit with only `dmx.cpp` changed, so that fixed sensors behind the end of a frame publish NaN once (the first hunk of `followup_c9f641b7_proposal.patch`; used by `followup_c9f641b7_t11_rx_channel_id_static_fix.yaml`)
+   - `followup_c9f641b7_proposal.patch` contains all changes of these two folders plus the removal of the `add_global` line from `light.py`. It applies to `c9f641b7`. `followup_c9f641b7_light_include.patch` contains only the last change and is part of it.
+   - The senders of the evening tests write only slots from 30 on (T10: slots 30 and 60).
 
 **Warning:** The senders write all slots, including slot 1. Do not run them while real DMX fixtures are connected to the line. The senders of the follow-up tests T1 to T3 and T5 to T9 write only slots from 30 on. The sender of T4b is the stress sender and writes all slots.
 
@@ -128,3 +160,7 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
 | `SENDER9: set_slot(30, n)` | T9: the lambda called `set_slot` |
 | `SCHRITT n: k7=.. k30=.. k50=.. k60=..` | step n of the light/number test: expected values of slot 7, slot 30, slots 50-52, slots 60-63 |
 | `WERTE: ... Kanaele N \| k7=.. ...` | values that the receiver sees on those slots; `Rahmen` = frames received so far |
+| `T10TX: n30=.. n60=.. tx30=.. tx60=..` | T10 sender: state of the two number entities and the value in the send buffer of slots 30 and 60 |
+| `T10RX: kanal=.. dyn=.. pub=.. k30=.. k60=..` | T10 receiver, once per second: selected channel of the `channel_id` sensor, its last value (`-2` = NaN, `-9` = none yet), publications of this sensor in the last second, values of the fixed sensors on slots 30 and 60 |
+| `SCHRITT p1: N30 = v` / `p2: Kanal = v` | T10 step file: the script set the number N30 (phase 1) or the channel number (phase 2) to v; `HTTP 200` = accepted by the web server |
+| `T10RX: ...` in the logs of T11 and T12 | the same line as for T10 above (the label of the line is the old name of the test) |

@@ -1,0 +1,16 @@
+INFO ESPHome 2026.12.0-dev
+
+INFO Reading configuration V6c.yaml...
+Failed config
+
+dmx: [source V6c.yaml:14]
+  - id: bus
+    mode: rx
+
+    uart_num: 0 conflicts with an ESPHome uart: bus (ports assigned to uart: components: [0]). Pick a free uart_num, or remove/reconfigure the conflicting uart: entry.
+    uart_num: 0
+    tx_pin: 17
+    rx_pin: 16
+    rts_pin: 4
+    tx_interval: 25ms
+    timeout: 5s

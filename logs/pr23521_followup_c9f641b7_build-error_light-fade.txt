@@ -1,0 +1,4 @@
+# Link error of the build light-fade on head c9f641b7 (unchanged component), build and tool paths removed.
+undefined reference to `vtable for esphome::dmx::DMXLightOutput'
+collect2.exe: error: ld returned 1 exit status
+ERROR ninja all size failed with exit code 1

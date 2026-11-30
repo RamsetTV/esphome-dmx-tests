@@ -1,0 +1,17 @@
+INFO ESPHome 2026.12.0-dev
+
+INFO Reading configuration V2.yaml...
+Failed config
+
+number.dmx: [source V2.yaml:18]
+  platform: dmx
+
+  dmx number requires hub mode 'tx', not 'rx'.
+  dmx_id: bus
+  channels:
+    - channel: 5
+      name: N5
+      disabled_by_default: False
+      mode: AUTO
+      icon: mdi:brightness-5
+      unit_of_measurement: ''

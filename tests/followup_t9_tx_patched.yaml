@@ -1,0 +1,71 @@
+# Follow-up 3 (evening): T9 on the patched head (f77a9662 + the corrections of followup_f77a9662_corrections.patch). Expected: it sends now.
+# =====================================================================
+#  Follow-up test 2026-11-30 | T9 sender: hub in mode tx WITHOUT light and WITHOUT number, only set_slot(30, counter) from a lambda once per second
+#  Component: f77a9662 with the patch followup_f77a9662_corrections.patch. Only slot 30 is written.
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt9tx-vor
+  friendly_name: T9 Hub ohne Licht
+  includes:
+    - dmx_nachtest.h
+    - dmx_nachtest2.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt9tx-vor | Hub tx ohne Licht/Zahl, set_slot(30) je 1 s");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_f77a9662_patched
+    components: [dmx, uart]
+
+logger:
+  level: DEBUG
+  baud_rate: 0
+  logs:
+    sensor: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          nt_nebelwache(id(dmx_bus));
+          static uint8_t zaehler = 0;
+          zaehler = (uint8_t) (zaehler % 200 + 10);
+          id(dmx_bus).set_slot(30, zaehler);
+          ESP_LOGI("dmxtest", "SENDER9: set_slot(30, %u)", (unsigned) zaehler);

@@ -1,0 +1,43 @@
+diff --git a/esphome/components/dmx/dmx.cpp b/esphome/components/dmx/dmx.cpp
+--- a/esphome/components/dmx/dmx.cpp
++++ b/esphome/components/dmx/dmx.cpp
+@@ -127,6 +127,10 @@
+     }
+ 
+     if (cs.channel >= received_size) {
++      // Slot not in this (short) frame: report "unknown" once, like the dynamic sensors.
++      if (!std::isnan(cs.sensor->state)) {
++        cs.sensor->publish_state(NAN);
++      }
+       continue;
+     }
+ 
+diff --git a/esphome/components/dmx/dmx_light.cpp b/esphome/components/dmx/dmx_light.cpp
+--- a/esphome/components/dmx/dmx_light.cpp
++++ b/esphome/components/dmx/dmx_light.cpp
+@@ -1,3 +1,5 @@
++#include "esphome/core/defines.h"
++
+ #ifdef USE_LIGHT
+ 
+ #include "dmx_light.h"
+diff --git a/esphome/components/dmx/dmx_light.h b/esphome/components/dmx/dmx_light.h
+--- a/esphome/components/dmx/dmx_light.h
++++ b/esphome/components/dmx/dmx_light.h
+@@ -1,5 +1,7 @@
+ #pragma once
+ 
++#include "esphome/core/defines.h"
++
+ #ifdef USE_LIGHT
+ 
+ #include <cstdint>
+diff --git a/esphome/components/dmx/light.py b/esphome/components/dmx/light.py
+--- a/esphome/components/dmx/light.py
++++ b/esphome/components/dmx/light.py
+@@ -85,5 +85,3 @@
+     cg.add(var.set_parent(parent))
+     cg.add(var.set_first_channel(config[CONF_FIRST_CHANNEL]))
+     cg.add(var.set_light_type(TYPE_TO_ENUM[config[CONF_TYPE]]))
+-
+-    cg.add_global(cg.RawExpression('#include "esphome/components/dmx/dmx_light.h"'))

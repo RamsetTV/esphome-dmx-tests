@@ -1,0 +1,7 @@
+# Summary of the compile run K2: ESPHome version, esp_dmx source, memory use and result (the full compiler log is not kept).
+NOTE: [1/3] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+NOTE: [1/3] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+NOTE: [1/3] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+RAM:   [===       ]  33.2% (used 106644 bytes from 321296 bytes)
+Flash: [====      ]  38.9% (used 713866 bytes from 1835008 bytes)
+INFO Successfully compiled program.

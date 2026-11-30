@@ -1,0 +1,20 @@
+INFO ESPHome 2026.12.0-dev
+
+INFO Reading configuration V7.yaml...
+Failed config
+
+dmx: [source V7.yaml:11]
+  - id: bus
+    mode: rx
+    uart_num: 1
+    tx_pin: 17
+    rx_pin: 16
+    tx_interval: 25ms
+    timeout: 5s
+  - id: bus2
+    mode: rx
+
+    uart_num: 1 is already used by another dmx instance.
+    uart_num: 1
+    tx_pin: 18
+    rx_pin: 19

@@ -1,0 +1,28 @@
+esphome:
+  name: val-k4
+esp32:
+  board: esp32dev
+  framework:
+    type: arduino
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  id: bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+number:
+  - platform: dmx
+    dmx_id: bus
+    channels:
+      - channel: 5
+        name: "N5"
+light:
+  - platform: dmx
+    dmx_id: bus
+    name: "L1"
+    type: dimmer
+    first_channel: 10

@@ -1,0 +1,162 @@
+# Stufe t2_c9 | Start 2026-11-30 20:34:11 | Sender: ir-rf-nt2tx-c9d, ESPHome 2026.12.0-dev, uebersetzt 2026-11-30 20:29:39 +0100 | Empfaenger: ir-rf-dmx-test12rx, ESPHome 2026.11.1, uebersetzt 2026-11-28 16:40:54 +0100 | Dauer 130 s
+2026-11-30 20:34:12.621 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214894, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:13.648 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214895, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:13.951 [W][app:188]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-11-30 20:34:13.951 [W][app:200]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-11-30 20:34:13.951 [W][app:227]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-11-30 20:34:14.667 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214896, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:15.698 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214897, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:16.619 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214898, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:17.622 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214899, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:18.660 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214900, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:19.600 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214901, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:20.721 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214902, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:21.615 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214903, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:22.657 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214904, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:24.607 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214906, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+# Messfenster beginnt 2026-11-30 20:34:24.608
+2026-11-30 20:34:25.627 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214907, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:26.664 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214908, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:27.673 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214909, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:28.610 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214910, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:29.621 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:34:29.825 [I][dmxtest:089]: WERTE: kein Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214910, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:30.641 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=252 k50=0 0 0 k60=0 0 0 0 | Rahmen 214912, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:31.665 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=219 k50=0 0 0 k60=0 0 0 0 | Rahmen 214913, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:32.700 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=219 k50=0 0 0 k60=0 0 0 0 | Rahmen 214913, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:33.611 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=150 k50=0 0 0 k60=0 0 0 0 | Rahmen 214914, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:34.635 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=71 k50=0 0 0 k60=0 0 0 0 | Rahmen 214915, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:35.668 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=17 k50=0 0 0 k60=0 0 0 0 | Rahmen 214916, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:36.683 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214917, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:37.606 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214918, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:37.716 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:34:38.630 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214919, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:39.653 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214920, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:40.681 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214921, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:41.606 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214922, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:42.625 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214923, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:43.649 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214924, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:44.672 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214925, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:45.608 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214926, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:46.615 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214927, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:46.806 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:34:47.640 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214928, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:48.664 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214929, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:49.604 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214930, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:50.610 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214931, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:51.742 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214932, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:52.659 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214933, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:53.667 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214934, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:54.603 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214935, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:55.612 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214936, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:56.652 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214937, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:57.675 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214938, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:57.896 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:34:58.608 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214939, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:34:59.622 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214940, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:00.645 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214941, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:01.653 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=10 k50=0 0 0 k60=0 0 0 0 | Rahmen 214942, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:02.607 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=56 k50=0 0 0 k60=0 0 0 0 | Rahmen 214943, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:03.615 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=132 k50=0 0 0 k60=0 0 0 0 | Rahmen 214944, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:04.624 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=206 k50=0 0 0 k60=0 0 0 0 | Rahmen 214945, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:05.647 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=248 k50=0 0 0 k60=0 0 0 0 | Rahmen 214946, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:06.073 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:06.604 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214947, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:07.614 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214948, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:08.633 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214949, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:09.661 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214950, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:10.665 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214951, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:11.806 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214952, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:12.036 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:12.632 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214953, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:13.762 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214954, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:14.682 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214955, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:15.606 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214956, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:16.620 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214957, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:17.643 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214958, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:18.675 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214959, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:19.697 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214960, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:20.622 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214961, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:21.639 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214962, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:22.646 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214963, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:23.182 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:23.685 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214964, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:25.023 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214965, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:25.632 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214966, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:26.655 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214967, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:27.679 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214968, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:28.621 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214969, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:29.631 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 214970, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:30.341 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:30.654 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=254 k50=0 0 0 k60=0 0 0 0 | Rahmen 214971, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:31.655 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=233 k50=0 0 0 k60=0 0 0 0 | Rahmen 214972, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:32.612 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=173 k50=0 0 0 k60=0 0 0 0 | Rahmen 214973, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:33.619 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=95 k50=0 0 0 k60=0 0 0 0 | Rahmen 214974, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:34.335 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:34.642 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=30 k50=0 0 0 k60=0 0 0 0 | Rahmen 214975, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:35.648 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=2 k50=0 0 0 k60=0 0 0 0 | Rahmen 214976, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:36.603 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214977, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:37.613 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214978, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:38.637 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214979, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:39.659 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214980, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:40.694 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214981, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:41.607 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214982, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:42.629 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214983, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:43.756 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214984, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:44.783 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214985, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:45.605 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214986, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:46.626 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214987, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:47.646 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214988, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:48.679 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214989, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:49.608 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214990, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:50.622 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214991, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:51.746 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214992, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:52.666 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214993, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:53.671 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214994, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:54.721 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:54.721 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214995, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:55.634 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214996, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:56.664 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214997, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:57.682 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214998, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:58.605 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:35:58.715 [I][dmxtest:089]: WERTE: kein Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214998, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:35:59.638 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 214999, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:00.662 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=0 k50=0 0 0 k60=0 0 0 0 | Rahmen 215000, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:01.675 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=4 k50=0 0 0 k60=0 0 0 0 | Rahmen 215001, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:02.609 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=39 k50=0 0 0 k60=0 0 0 0 | Rahmen 215002, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:03.621 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=109 k50=0 0 0 k60=0 0 0 0 | Rahmen 215003, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:04.646 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=187 k50=0 0 0 k60=0 0 0 0 | Rahmen 215004, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:05.688 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=240 k50=0 0 0 k60=0 0 0 0 | Rahmen 215005, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:06.611 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215006, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:07.624 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215007, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:07.731 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:36:08.639 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215008, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:09.647 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215009, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:10.687 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215010, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:11.610 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215011, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:12.631 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215012, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:12.846 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:36:13.662 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215013, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:14.680 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215014, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:15.609 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215015, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:16.611 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215016, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:17.650 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215017, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:18.675 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215018, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:18.878 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:36:19.610 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215019, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:20.626 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215020, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:21.646 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215021, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:21.955 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:36:22.672 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215022, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:23.608 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215023, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:24.615 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215024, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:25.622 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215025, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:26.670 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215026, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:26.971 [W][dmx512_rx:225]: DMX signal lost
+2026-11-30 20:36:27.692 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215027, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:28.614 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215028, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:29.631 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215029, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:30.656 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=255 k50=0 0 0 k60=0 0 0 0 | Rahmen 215030, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:31.686 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=243 k50=0 0 0 k60=0 0 0 0 | Rahmen 215031, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:32.616 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=194 k50=0 0 0 k60=0 0 0 0 | Rahmen 215032, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0
+2026-11-30 20:36:33.624 [I][dmxtest:089]: WERTE: Signal Kanaele 512 | k7=0 k30=117 k50=0 0 0 k60=0 0 0 0 | Rahmen 215033, Ueberlaeufe 0, fremde Startcodes 0, Grenze unbewiesen 0

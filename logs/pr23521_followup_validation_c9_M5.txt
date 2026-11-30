@@ -1,0 +1,17 @@
+INFO ESPHome 2026.12.0-dev
+
+INFO Reading configuration M5.yaml...
+Failed config
+
+sensor.dmx: [source M5.yaml:24]
+
+  Too many candidates found for 'dmx_id' type 'dmx::DMXComponent' Some are 'bus', 'bus2'.
+  platform: dmx
+  channel: 30
+  name: K30
+  disabled_by_default: False
+  force_update: False
+  unit_of_measurement: ''
+  icon: mdi:brightness-5
+  accuracy_decimals: 0
+  state_class: measurement

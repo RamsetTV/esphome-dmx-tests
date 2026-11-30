@@ -1,0 +1,7 @@
+# Summary of the compile run K1 on head c9f641b7: ESPHome version, esp_dmx source, memory use, warnings and result (the full compiler log is not kept).
+INFO ESPHome 2026.12.0-dev
+NOTE: [1/3] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+NOTE: [1/3] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+RAM:   [===       ]  30.9% (used 105471 bytes from 341760 bytes)
+Flash: [====      ]  36.9% (used 677743 bytes from 1835008 bytes)
+INFO Successfully compiled program.

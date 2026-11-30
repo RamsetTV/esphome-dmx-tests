@@ -1,0 +1,16 @@
+INFO ESPHome 2026.12.0-dev
+
+INFO Reading configuration V8.yaml...
+Failed config
+
+dmx: [source V8.yaml:10]
+
+  uart_num: 3 is not available on ESP32. Available UART numbers are 0-2.
+  - id: bus
+    mode: rx
+    uart_num: 3
+    tx_pin: 17
+    rx_pin: 16
+    rts_pin: 4
+    tx_interval: 25ms
+    timeout: 5s

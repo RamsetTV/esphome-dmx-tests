@@ -1,0 +1,26 @@
+esphome:
+  name: val-v9
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+external_components:
+  - source:
+      type: local
+      path: ../components_pr23521_f77a9662
+    components: [dmx, uart]
+wifi: {ssid: "dummy", password: "dummy12345"}
+logger:
+  baud_rate: 0
+dmx:
+  id: bus
+  mode: rx
+  uart_num: 2
+  tx_pin: 5
+  rx_pin: 6
+  rts_pin: 7
+sensor:
+  - platform: dmx
+    dmx_id: bus
+    channel: 30
+    name: "K30"

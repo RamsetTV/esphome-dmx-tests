@@ -1,0 +1,14 @@
+# Build of the unchanged head f77a9662 (firmware followup_t8_rx_f77a9662_unpatched): compiler output of dmx.cpp, build paths removed.
+ir-rf-nt8rx-f77/src/esphome/components/dmx/dmx.cpp:104:13: error: 'class esphome::dmx::DMXComponent' has no member named 'publish_timeout_'; did you mean 'publish_inputs_'?
+  104 |       this->publish_timeout_();
+      |             ^~~~~~~~~~~~~~~~
+      |             publish_inputs_
+ir-rf-nt8rx-f77/src/esphome/components/dmx/dmx.cpp:162:6: error: no declaration matches 'void esphome::dmx::DMXComponent::publish_timeout_()'
+  162 | void DMXComponent::publish_timeout_() {
+      |      ^~~~~~~~~~~~
+ir-rf-nt8rx-f77/src/esphome/components/dmx/dmx.cpp:162:6: note: no functions named 'void esphome::dmx::DMXComponent::publish_timeout_()'
+In file included from ir-rf-nt8rx-f77/src/esphome/components/dmx/dmx.cpp:2:
+ir-rf-nt8rx-f77/src/esphome/components/dmx/dmx.h:91:7: note: 'class esphome::dmx::DMXComponent' defined here
+   91 | class DMXComponent : public Component {
+      |       ^~~~~~~~~~~~
+ERROR ninja all size failed with exit code 1

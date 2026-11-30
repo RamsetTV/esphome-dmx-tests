@@ -1,0 +1,99 @@
+diff --git a/esphome/components/dmx/__init__.py b/esphome/components/dmx/__init__.py
+--- a/esphome/components/dmx/__init__.py
++++ b/esphome/components/dmx/__init__.py
+@@ -162,5 +162,5 @@
+     add_idf_component(
+         name="esp_dmx",
+         repo="https://github.com/KoenBreeman/esp_dmx.git",
+-        ref="fix/cmake-esp-driver-gptimer",
++        ref="56a9ba4ef126f798a9a5bc9558796af416f3b03c",
+     )
+diff --git a/esphome/components/dmx/dmx.cpp b/esphome/components/dmx/dmx.cpp
+--- a/esphome/components/dmx/dmx.cpp
++++ b/esphome/components/dmx/dmx.cpp
+@@ -3,6 +3,7 @@
+ #include "esphome/core/log.h"
+ #include "esphome/core/application.h"
+ #include <utility>
++#include <cinttypes>
+ #include <cstdio>
+ 
+ #ifdef USE_ESP32
+@@ -19,6 +20,12 @@
+   this->rx_data_[0] = 0;
+   this->tx_data_[0] = 0;
+ 
++  if (this->uart_num_ < 0 || this->uart_num_ >= UART_NUM_MAX) {
++    ESP_LOGE(TAG, "Invalid UART number %d; available UARTs are 0-%d", this->uart_num_, UART_NUM_MAX - 1);
++    this->mark_failed();
++    return;
++  }
++
+ #ifdef USE_ESP32
+   if (uart_is_driver_installed(static_cast<uart_port_t>(this->uart_num_))) {
+     ESP_LOGE(TAG, "UART%d is already in use. Check logger and UART configuration.", this->uart_num_);
+@@ -29,12 +36,6 @@
+ 
+   dmx_config_t config = DMX_CONFIG_DEFAULT;
+ 
+-  if (this->uart_num_ < 0 || this->uart_num_ >= UART_NUM_MAX) {
+-    ESP_LOGE(TAG, "Invalid UART number %d; available UARTs are 0-%d", this->uart_num_, UART_NUM_MAX - 1);
+-    this->mark_failed();
+-    return;
+-  }
+-
+   if (!dmx_driver_install(this->dmx_port_, &config, nullptr, 0)) {
+     ESP_LOGE(TAG, "Failed to install DMX driver on UART%d", this->uart_num_);
+     this->mark_failed();
+@@ -89,7 +90,11 @@
+ 
+           if (bytes_read == packet_size) {
+             this->last_rx_ms_ = now;
+-            this->rx_timeout_triggered_ = false;
++            if (this->rx_timeout_triggered_) {
++              this->rx_timeout_triggered_ = false;
++              this->status_clear_warning();
++              ESP_LOGI(TAG, "DMX input restored");
++            }
+             this->publish_inputs_(packet_size);
+           } else {
+             ESP_LOGW(TAG, "Incomplete DMX read: expected %u bytes, received %u", static_cast<unsigned>(packet_size),
+@@ -100,7 +105,7 @@
+         ESP_LOGW(TAG, "DMX error: %d", packet.err);
+       }
+     }
+-    if (!this->rx_timeout_triggered_ && now - this->last_rx_ms_ >= this->timeout_ms_) {
++    if (this->timeout_ms_ > 0 && !this->rx_timeout_triggered_ && now - this->last_rx_ms_ >= this->timeout_ms_) {
+       this->publish_timeout_();
+       this->rx_timeout_triggered_ = true;
+     }
+@@ -161,14 +166,15 @@
+ 
+ void DMXComponent::publish_timeout_() {
+   for (auto &cs : this->static_sensors_) {
+-    cs.sensor->publish_state(-1);
++    cs.sensor->publish_state(NAN);
+   }
+ 
+   for (auto &ds : this->dynamic_sensors_) {
+-    ds.sensor->publish_state(-1);
++    ds.sensor->publish_state(NAN);
+   }
+ 
+-  ESP_LOGW(TAG, "DMX input timeout");
++  this->status_set_warning();
++  ESP_LOGW(TAG, "No DMX input for %" PRIu32 " ms", this->timeout_ms_);
+ }
+ 
+ void DMXComponent::send_universe_() {
+diff --git a/esphome/components/dmx/dmx.h b/esphome/components/dmx/dmx.h
+--- a/esphome/components/dmx/dmx.h
++++ b/esphome/components/dmx/dmx.h
+@@ -127,6 +127,7 @@
+ 
+  protected:
+   void publish_inputs_(size_t received_size);
++  void publish_timeout_();
+   void send_universe_();
+ 
+   int tx_pin_{-1};
