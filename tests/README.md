@@ -62,6 +62,9 @@ The table lists the runs in the order in which they were made, from the report o
 | Regression, T12 A, fix for fixed sensors, full frames | `followup_c9f641b7_t11_tx_number` | `followup_c9f641b7_t11_rx_channel_id_static_fix` | `pr23521_followup_c9f641b7_t12a_static-fix_full-frames_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
 | Regression, T12 B, fix for fixed sensors, 25-slot frames | `followup_t7_tx_25slots` | `followup_c9f641b7_t11_rx_channel_id_static_fix` | `pr23521_followup_c9f641b7_t12b_static-fix_short-frames_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
 | Regression, validation and compile runs on `c9f641b7` | - | `followup_validation_c9f641b7/V*.yaml`, `M*.yaml`, `K*.yaml` | `pr23521_followup_validation_c9_V*.txt`, `..._M*.txt`, `..._K*_summary.txt` |
+| Regression, T13 A, receiver on UART 2, sender on UART 1 | `followup_c9f641b7_t11_tx_number` | `followup_c9f641b7_t13_rx_uart2` | `pr23521_followup_c9f641b7_t13a_uart2-receiver_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
+| Regression, T13 B, sender on UART 2, receiver on UART 1 | `followup_c9f641b7_t13_tx_uart2` | `followup_c9f641b7_t11_rx_channel_id` | `pr23521_followup_c9f641b7_t13b_uart2-sender_sender.txt`, `..._receiver.txt`, `..._steps.txt` |
+| Head `d6dae92e`, build only (light and receiver), not run | `followup_d6dae92e_t2_tx_light` | `followup_d6dae92e_t11_rx_channel_id` | `pr23521_followup_d6dae92e_build_summary.txt` |
 
 In the logs of the follow-up tests, `sender` is the board that sends and `receiver` is the board that receives. The name of the firmware inside each file (`ir-rf-nt1tx-f65` and so on) is the name in the first line of the log. The `Light write` lines of the old head in `pr23521_followup_t1_vor_sender.txt` and `pr23521_followup_t2_vor_sender.txt` are cut to the first 100, and a comment line in the log gives the number that was left out. `pr23521_followup_t3_vor_check.txt` is not a log of the board. It holds the states of the sensors that I read afterwards from the event stream of the web server of the receiver.
 
@@ -104,6 +107,8 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
    - Regression test of head `c9f641b7`: ESPHome was installed from the pull request at this commit (`pip install git+https://github.com/KoenBreeman/ESPHome_fork@c9f641b713e270fa80f257e802e15027533622ab`). Its `dmx` and `uart` are used by the firmware `followup_c9f641b7_*` without a local copy, except for two folders:
    - `components_pr23521_c9f641b7_defines/dmx`: the component of that commit with one line `#include "esphome/core/defines.h"` added in front of `#ifdef USE_LIGHT` in `dmx_light.cpp` and in `dmx_light.h` (used by `followup_c9f641b7_t1_tx_fade_defines.yaml` and `followup_c9f641b7_t2_tx_defines.yaml`)
    - `components_pr23521_c9f641b7_static/dmx`: the component of that commit with only `dmx.cpp` changed, so that fixed sensors behind the end of a frame publish NaN once (the first hunk of `followup_c9f641b7_proposal.patch`; used by `followup_c9f641b7_t11_rx_channel_id_static_fix.yaml`)
+   - Head `d6dae92e`: ESPHome was installed from the pull request at this commit. The two `followup_d6dae92e_*.yaml` files use its `dmx` and `uart` without a local copy. They were only built.
+   - T13 (`followup_c9f641b7_t13_*.yaml`) uses the unchanged core of the `c9f641b7` installation.
    - `followup_c9f641b7_proposal.patch` contains all changes of these two folders plus the removal of the `add_global` line from `light.py`. It applies to `c9f641b7`. `followup_c9f641b7_light_include.patch` contains only the last change and is part of it.
    - The senders of the evening tests write only slots from 30 on (T10: slots 30 and 60).
 

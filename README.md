@@ -4,18 +4,18 @@ Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed 
 
 | Date | Test series | Component under test |
 |---|---|---|
-| 2026-11-30, evening | [Evening follow-up tests](#evening-follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `f77a9662` and `c9f641b7` |
+| 2026-11-30, evening | [Evening follow-up tests](#evening-follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `f77a9662`, `c9f641b7` and `d6dae92e` |
 | 2026-11-30 | [Follow-up tests](#follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `65ab3a4e` and `95ed3eb7` |
 | 2026-11-29 | [Retest](#retest-of-pull-request-23521-2026-11-29) | #23521, head `65ab3a4e` |
 | 2026-11-28 | [Report, sections 1 to 6](#1-summary) | #22528 |
 
-Within the evening tests the three subsections follow the order of time. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
+Within the evening tests the subsections follow the order of time. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
 
 All numbers come from the logs in [`logs/`](logs/). The firmware that produced each log is listed in [`tests/README.md`](tests/README.md).
 
 ## Evening follow-up tests of pull request #23521 (2026-11-30)
 
-In the evening the author had pushed further commits. I tested them on the same two boards as in the follow-up tests below. The three subsections follow the three test series of the evening. The first series repeats T2, T8 and T9 on a newer head. The second series contains the parts that no run had covered on hardware yet, including the new test T10.
+In the evening the author had pushed further commits. I tested them on the same two boards as in the follow-up tests below. The subsections follow the test series of the evening in the order of time. The first series repeats T2, T8 and T9 on a newer head. The second series contains the parts that no run had covered on hardware yet, including the new test T10. The third and fourth series test the head `c9f641b7` and the head `d6dae92e` together with a hub on UART2.
 
 ### Evening, head f77a9662
 
@@ -191,12 +191,28 @@ The extension of the author in commit `f382b686` works for the dynamic sensor. T
 
 **Combined patch.** [`tests/followup_c9f641b7_proposal.patch`](tests/followup_c9f641b7_proposal.patch) is the patch against `c9f641b7` with three changes: the two `defines.h` includes in the light files, NaN for fixed sensors behind the end of the frame, and the removal of the `add_global` line from `light.py` that causes the warning above. The older file [`tests/followup_c9f641b7_light_include.patch`](tests/followup_c9f641b7_light_include.patch) contains only the last change and is part of the combined patch. The combined patch builds without errors and without compiler warnings with a light ([`tests/followup_c9f641b7_t2_tx_defines.yaml`](tests/followup_c9f641b7_t2_tx_defines.yaml) with the combined patch instead of the two lines) and with the sensors of T12.
 
+### Head d6dae92e and UART2
+
+In commit `d6dae92e` the author took over the `defines.h` fix, the removal of the `add_global` line from `light.py`, and the pin of `esp_dmx` to the commit `56a9ba4e`. I also tested a point that does not depend on the head: a hub on `uart_num: 2`.
+
+**Build of head d6dae92e.** I installed ESPHome from the pull request at `d6dae92e` (ESPHome 2026.12.0-dev) and built two configurations under Windows with ESP-IDF 6.1.1, without any local copy of the component. The first has a light with `tx_interval: 1s` ([`tests/followup_d6dae92e_t2_tx_light.yaml`](tests/followup_d6dae92e_t2_tx_light.yaml)). It is the configuration that did not link on `c9f641b7`. The second is the receiver with sensors and `channel_id` ([`tests/followup_d6dae92e_t11_rx_channel_id.yaml`](tests/followup_d6dae92e_t11_rx_channel_id.yaml)). Both build without errors. The build logs contain no compiler warning lines, and `esp_dmx` was built from `56a9ba4e`. The light configuration needs 798,982 bytes of flash (43.5 %) and 48,775 bytes of RAM (27.0 %). The receiver needs 788,174 bytes of flash (43.0 %) and 48,159 bytes of RAM (26.6 %). The summary is in [`logs/pr23521_followup_d6dae92e_build_summary.txt`](logs/pr23521_followup_d6dae92e_build_summary.txt). These two firmware images were only built. I did not run them on the boards.
+
+**T13: a hub on UART2.** The issue [someweisguy/esp_dmx#228](https://github.com/someweisguy/esp_dmx/issues/228) reports a crash with `DMX_NUM_2`, because `#if DMX_NUM_MAX > 2` tests an enum constant. In the fork at `56a9ba4e`, my reading of the source is this. `src/dmx/hal/uart.c` already uses the `SOC_UART_*` macros. `src/dmx/hal/gpio.c` still contains `#if DMX_NUM_MAX > 2`. As a result the sniffer pin of port 2 starts as 0 instead of -1, which has no effect as long as the sniffer is not used. I tested this on the boards with head `c9f641b7` (core of the installation, `esp_dmx` at `56a9ba4e`, the same commit that `d6dae92e` pins). The hub uses `uart_num: 2` on the same pins as before (GPIO 17, 16 and 4). The other board uses `uart_num: 1`. The firmware is [`tests/followup_c9f641b7_t13_rx_uart2.yaml`](tests/followup_c9f641b7_t13_rx_uart2.yaml) and [`tests/followup_c9f641b7_t13_tx_uart2.yaml`](tests/followup_c9f641b7_t13_tx_uart2.yaml). The other side is the firmware of T11 ([`tests/followup_c9f641b7_t11_tx_number.yaml`](tests/followup_c9f641b7_t11_tx_number.yaml) and [`tests/followup_c9f641b7_t11_rx_channel_id.yaml`](tests/followup_c9f641b7_t11_rx_channel_id.yaml)). A script set the numbers through the web server. The steps are in the files `logs/pr23521_followup_c9f641b7_t13*_steps.txt`.
+
+| Part | Sender | Receiver | Values set | Result |
+|---|---|---|---|---|
+| A | UART 1 | UART 2 | slot 30 = 77, slot 60 = 120, then slot 30 = 33 | the receiver shows 77 and 120, then 33 |
+| B | UART 2 | UART 1 | slot 30 = 55, slot 60 = 66, then slot 30 = 222 | the receiver shows 55 and 66, then 222 |
+
+In both parts the dynamic sensor and the fixed sensors showed the same values, and the sender reported the values in its send buffer. There was no crash and no restart in the logs. The receiver logged `Ignoring invalid DMX packet size` 2 times in part B (518 and 658 bytes). A hub on UART2 works in both directions on my boards. I did not use the sniffer, and I did not test UART2 together with a second hub.
+
 ### Not covered by the evening tests
 
 - Number platform, `channel_id` and short frames were tested only with values from the web interface and the API and with my own sender on my own boards. No console and no fixture was connected.
 - The builds for ESP32-S3, ESP32-C3 and the Arduino framework were not run on hardware.
 - clang-tidy was not run on any of my patches.
-- Two hubs on one board (`MULTI_CONF`) were only validated and compiled for a receiver and a sender, not run on hardware.
+- Two hubs on one board (`MULTI_CONF`) were only validated and compiled for a receiver and a sender, not run on hardware. A single hub on UART2 was tested on hardware (T13), but without the sniffer and not together with a second hub.
+- The firmware built on head `d6dae92e` was not run on the boards.
 - The link error was seen only under Windows with GCC 15.2. I did not build on Linux.
 - T12 was tested only with the 25-slot sender and with full frames.
 

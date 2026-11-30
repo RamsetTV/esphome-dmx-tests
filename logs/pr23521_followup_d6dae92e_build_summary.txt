@@ -1,0 +1,17 @@
+# Summary of the builds on head d6dae92e (ESPHome 2026.12.0-dev installed from the pull request at this commit, Windows, ESP-IDF 6.1.1). Only result and size are kept.
+
+Build: light, tx_interval 1s (followup_d6dae92e_t2_tx_light.yaml)
+INFO ESPHome 2026.12.0-dev
+NOTE: [2/5] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+NOTE: [2/5] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+RAM:   [===       ]  27.0% (used 48775 bytes from 180736 bytes)
+Flash: [====      ]  43.5% (used 798982 bytes from 1835008 bytes)
+INFO Successfully compiled program.
+
+Build: receiver with sensors and channel_id (followup_d6dae92e_t11_rx_channel_id.yaml)
+INFO ESPHome 2026.12.0-dev
+NOTE: [2/5] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+NOTE: [2/5] esp_dmx (56a9ba4ef126f798a9a5bc9558796af416f3b03c)
+RAM:   [===       ]  26.6% (used 48159 bytes from 180736 bytes)
+Flash: [====      ]  43.0% (used 788174 bytes from 1835008 bytes)
+INFO Successfully compiled program.
