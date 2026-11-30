@@ -86,7 +86,7 @@ The sender writes slot 30 = 77 (constant), slot 31 alternating between 10 and 20
 
 With the old head an unchanged value is not published. The filter therefore ran into its timeout after 5 s, although frames arrived all the time. The control sensor D31 never timed out in either run.
 
-The timeout of the old head happened before the log capture started. The automatic evaluation therefore reports "did not time out" for this run. I read the state afterwards from the event stream of the web server of the receiver: A30 77, B30 -1, D31 20. That reading is in [`logs/pr23521_followup_t3_vor_check.txt`](logs/pr23521_followup_t3_vor_check.txt). I wrote the German text of this file by hand during the run.
+The timeout of the old head happened before the log capture started. The automatic evaluation therefore reports "did not time out" for this run. I read the state afterwards from the event stream of the web server of the receiver: A30 77, B30 -1, D31 20. That reading is in [`logs/pr23521_followup_t3_vor_check.txt`](logs/pr23521_followup_t3_vor_check.txt). The German text in this file was written during the run. It is not output of the evaluation script.
 
 The first two attempts of this run stopped because the upload to the sending board was reset (`curl: (56)`). The board kept its old firmware. The third attempt worked and is the log in this repository.
 
