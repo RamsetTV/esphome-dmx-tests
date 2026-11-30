@@ -1,0 +1,34 @@
+--- components_pr23521_95ed3eb7/dmx/dmx.cpp
++++ components_pr23521_95ed3eb7_t4b/dmx/dmx.cpp
+@@ -57,14 +57,20 @@
+ 
+   // RX mode: receive DMX
+   if (this->mode_ == DMXMode::DMX_MODE_RX) {
++    // FOLLOW-UP T4b: fetch all pending packets in one pass (at most 16); only the first call waits 1 tick
++    for (int nt_drain = 0; nt_drain < 16; nt_drain++) {
+     dmx_packet_t packet{};
+ 
+-    const size_t received_size = dmx_receive_num(this->dmx_port_, &packet, DMX_PACKET_SIZE, 1);
++    const size_t received_size = dmx_receive_num(this->dmx_port_, &packet, DMX_PACKET_SIZE, nt_drain == 0 ? 1 : 0);
+ 
+-    if (received_size > 0) {
++    if (received_size == 0) {
++      break;
++    }
++
++    {
+       // Handle valid RDM packets immediately.
+       if (packet.is_rdm) {
+-        return;
++        continue;
+       }
+ 
+       // Handle normal DMX packets, including shorter-than-expected frames.
+@@ -87,6 +93,7 @@
+         ESP_LOGW(TAG, "DMX error: %d", packet.err);
+       }
+     }
++    }  // FOLLOW-UP T4b: end of the loop
+ 
+     return;
+   }

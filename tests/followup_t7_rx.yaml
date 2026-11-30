@@ -1,0 +1,93 @@
+# =====================================================================
+#  Follow-up test 2026-11-30 | T7 receiver: sensors on slots 20 / 24 (inside the short frame) and 60 (outside it at 25 slots)
+#  Component components_pr23521_95ed3eb7, mode rx, no filter. Expected values 111 / 222 / 99. One line per second "T7: p0=slot 20, p1=slot 24, p2=slot 60, fr=frames (slot 22 changes)".
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt7rx
+  friendly_name: T7 Empfaenger kurze Rahmen
+  includes:
+    - dmx_nachtest.h
+    - dmx_nachtest2.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+          nt_frame_probe(id(dmx_bus), 22);
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt7rx | Sensoren Kanal 20, 24, 60");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_95ed3eb7
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  baud_rate: 0
+  logs:
+    sensor: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+sensor:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 20
+    name: "K20"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_sens_pub(0, x, 111);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 24
+    name: "K24"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_sens_pub(1, x, 222);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 60
+    name: "K60"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_sens_pub(2, x, 99);
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          nt_sens_bericht("T7");

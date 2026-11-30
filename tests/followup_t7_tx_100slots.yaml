@@ -1,0 +1,71 @@
+# =====================================================================
+#  Follow-up test 2026-11-30 | T7 sender: fixed frame length of 100 slots only (101 bytes with start code)
+#  Component components_pr23521_95ed3eb7 only as driver (mode tx, NO light / NO number: it sends nothing itself); frames are sent with dmx_write/dmx_send_num
+#  every 25 ms. Slot 20 = 111, 24 = 222, 60 = 99 (only if inside the frame), slot 22 = frame counter. Slots 1-13 always 0 (nt_eigen_*).
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt7tx-s100
+  friendly_name: T7 Sender 100 Kanaele
+  includes:
+    - dmx_nachtest.h
+    - dmx_nachtest2.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+          nt_eigen_init();
+          nt_eig.buf[20] = 111; nt_eig.buf[24] = 222; nt_eig.buf[60] = 99;      // constant, known values (slot 60 is inside the frame only from 60 slots on)
+          nt_eig.buf[22] = (uint8_t) (++nt_eig.zaehler & 0xFF);                // frame counter: changes between two frames
+          nt_eigen_loop(1, 100, 25);
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt7tx-s100 | feste Rahmenlaenge 100 Kanaele, Takt 25 ms");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_95ed3eb7
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  baud_rate: 0
+  logs:
+    sensor: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          nt_eigen_wache_bericht(100);

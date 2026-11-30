@@ -1,0 +1,88 @@
+# =====================================================================
+#  Follow-up test 2026-11-30 | T4b CHANGED COMPONENT: receiver like test firmware 6 (sample check dmx_test_commit.h),
+#  but the component fetches ALL pending packets per pass (loop, at most 16; see followup_t4b_loop.diff).
+#  Sender: the existing test firmware 5 (stress sender with changing frame length). WARNING: this sender writes ALL
+#  slots, including 1-13: do not run it while real DMX fixtures are connected to the line.
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt4brx
+  friendly_name: T4b Empfaenger Schleife
+  includes:
+    - dmx_test_commit.h
+  on_loop:
+    then:
+      - lambda: dmx_commit_probe(id(dmx_bus));
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_95ed3eb7_t4b
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  logs:
+    sensor: INFO
+    esp32_ble_tracker: INFO
+    bluetooth_proxy: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+esp32_ble_tracker:
+  scan_parameters:
+    active: true
+
+bluetooth_proxy:
+  active: true
+
+dmx:
+  id: dmx_bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4          # direction pin of the RS-485 transceiver (DE and /RE together)
+
+sensor:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 13
+    name: "DMX Kanal 13 (Commit)"
+  - platform: wifi_signal
+    name: "WLAN Signal"
+    update_interval: 30s
+
+interval:
+  - interval: 3s
+    then:
+      - lambda: |-
+          static uint32_t runde = 0, p0 = 0;
+          runde++;
+          const DmxCommitPruef &p = dmx_commit;
+          ESP_LOGI("dmxtest", "COMMIT %u: Proben %u (%.1f je s) | ganz 512: %u | genau 200: %u, 24: %u, 13: %u | Mischung aus zwei Rahmen: %u (davon Rest = Vorgaenger: %u) | Ausreisser-Proben %u | Kopf falsch %u | max Abschnitte %u | nicht gesehen %u in %u Spruengen | erste Mischung: Anfang %u Nr %u Rest-Nr %u | erster Ausreisser: Kanal %u Wert %u Nr %u",
+                   (unsigned) runde, (unsigned) p.proben, (p.proben - p0) / 3.0f, (unsigned) p.ganz512,
+                   (unsigned) p.genau[0], (unsigned) p.genau[1], (unsigned) p.genau[2],
+                   (unsigned) p.gemischt, (unsigned) p.gemischt_vorgaenger, (unsigned) p.ausreisser, (unsigned) p.kopf_falsch,
+                   (unsigned) p.max_abschnitte, (unsigned) p.uebersprungen, (unsigned) p.spruenge,
+                   (unsigned) p.g_laenge, (unsigned) p.g_nr, (unsigned) p.g_rest_nr,
+                   (unsigned) p.a_kanal, (unsigned) p.a_wert, (unsigned) p.a_nr);
+          p0 = p.proben;

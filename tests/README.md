@@ -1,6 +1,6 @@
 # Test firmware and how the logs were produced
 
-All tests ran on two identical boards (classic ESP32 DevKit, isolated RS-485 transceiver ISO3082, DE and /RE connected together to GPIO4, RX on GPIO16, TX on GPIO17, UART 1). The boards were connected with one DMX cable (1 m, 120 Ω termination on both boards). The software was ESPHome 2026.11.1, with ESP-IDF 5.5.6.
+All tests ran on two identical boards (classic ESP32 DevKit, isolated RS-485 transceiver ISO3082, DE and /RE connected together to GPIO4, RX on GPIO16, TX on GPIO17, UART 1). The boards were connected with one DMX cable (1 m, 120 Ω termination on both boards). The software was ESPHome 2026.11.1, with ESP-IDF 5.5.6. The retest and the follow-up tests used ESPHome 2026.12.0-dev with ESP-IDF 6.1.1, except for the checking receivers that were used as built on 2026-11-28.
 
 The comments in the files are in English. **The log strings and identifiers are in German.** They were left as recorded, so that the logs match the firmware that produced them. A glossary is at the end of this page.
 
@@ -24,6 +24,26 @@ The comments in the files are in English. **The log strings and identifiers are 
 | Retest, component of #23521 receiving, stress sender | `ir-rf-dmx-test5_wifi` | `ir-rf-dmx-test6_pr23521` | `pr23521_rx_stress-sender.txt`, `pr23521_rx_stress-sender_sender.txt` |
 | Retest, component of #23521 sending a pattern through `set_slots()` | `ir-rf-dmx-test10tx_pr23521` | `ir-rf-dmx-test10rx` | `pr23521_tx_pattern_sender.txt`, `pr23521_tx_pattern_receiver.txt` |
 | Retest, component of #23521 sending through its light and number platforms | `ir-rf-dmx-test12tx_pr23521` | `ir-rf-dmx-test12rx` | `pr23521_tx_light-number_sender.txt`, `pr23521_tx_light-number_receiver.txt` |
+| Follow-up, T1, old head, three lights fading | `followup_t1_tx_fade_before` | `ir-rf-dmx-test12rx` | `pr23521_followup_t1_vor_sender.txt`, `pr23521_followup_t1_vor_receiver.txt` |
+| Follow-up, T1, new head, three lights fading | `followup_t1_tx_fade_after` | `ir-rf-dmx-test12rx` | `pr23521_followup_t1_nach_sender.txt`, `pr23521_followup_t1_nach_receiver.txt` |
+| Follow-up, T1, new head, same commands without transition | `followup_t1_tx_reference` | `ir-rf-dmx-test12rx` | `pr23521_followup_t1_referenz_sender.txt`, `pr23521_followup_t1_referenz_receiver.txt` |
+| Follow-up, T2, old head, `tx_interval: 1s` during a fade | `followup_t2_tx_before` | `ir-rf-dmx-test12rx` | `pr23521_followup_t2_vor_sender.txt`, `pr23521_followup_t2_vor_receiver.txt` |
+| Follow-up, T2, new head | `followup_t2_tx_after` | `ir-rf-dmx-test12rx` | `pr23521_followup_t2_nach_sender.txt`, `pr23521_followup_t2_nach_receiver.txt` |
+| Follow-up, T3, old head, `timeout` filter on a constant value | `followup_t3_tx` | `followup_t3_rx_before` | `pr23521_followup_t3_vor_sender.txt`, `pr23521_followup_t3_vor_receiver.txt`, `pr23521_followup_t3_vor_check.txt` |
+| Follow-up, T3, new head | `followup_t3_tx` | `followup_t3_rx_after` | `pr23521_followup_t3_nach_sender.txt`, `pr23521_followup_t3_nach_receiver.txt` |
+| Follow-up, T5, new head, `esp_dmx` pinned to a commit | `followup_t3_tx` | `followup_t5_rx_pinned` | `pr23521_followup_t5_pin_sender.txt`, `pr23521_followup_t5_pin_receiver.txt` |
+| Follow-up, T6, old head, 10 sensors | `followup_t3_tx` | `followup_t6_rx_before_10sensors` | `pr23521_followup_t6_vor_sender.txt`, `pr23521_followup_t6_vor_receiver.txt` |
+| Follow-up, T6, new head, 10 sensors | `followup_t3_tx` | `followup_t6_rx_after_10sensors` | `pr23521_followup_t6_nach10_sender.txt`, `pr23521_followup_t6_nach10_receiver.txt` |
+| Follow-up, T6, new head, 1 sensor | `followup_t3_tx` | `followup_t6_rx_after_1sensor` | `pr23521_followup_t6_nach1_sender.txt`, `pr23521_followup_t6_nach1_receiver.txt` |
+| Follow-up, T7, frames of 25 slots | `followup_t7_tx_25slots` | `followup_t7_rx` | `pr23521_followup_t7_s25_sender.txt`, `pr23521_followup_t7_s25_receiver.txt` |
+| Follow-up, T7, frames of 100 slots | `followup_t7_tx_100slots` | `followup_t7_rx` | `pr23521_followup_t7_s100_sender.txt`, `pr23521_followup_t7_s100_receiver.txt` |
+| Follow-up, T7, frames of 512 slots | `followup_t7_tx_512slots` | `followup_t7_rx` | `pr23521_followup_t7_s512_sender.txt`, `pr23521_followup_t7_s512_receiver.txt` |
+| Follow-up, T8, signal loss | `followup_t8_tx` | `followup_t8_rx` | `pr23521_followup_t8_pause_sender.txt`, `pr23521_followup_t8_pause_receiver.txt` |
+| Follow-up, T9, hub in mode `tx` without light and number | `followup_t9_tx` | `ir-rf-dmx-test12rx` | `pr23521_followup_t9_hub_sender.txt`, `pr23521_followup_t9_hub_receiver.txt` |
+| Follow-up, T4b, new head unmodified, stress sender | `ir-rf-dmx-test5_wifi` | `followup_t4b_rx_base` | `pr23521_followup_t4b_basis_sender.txt`, `pr23521_followup_t4b_basis_receiver.txt` |
+| Follow-up, T4b, new head with my receive loop, stress sender | `ir-rf-dmx-test5_wifi` | `followup_t4b_rx_loop` | `pr23521_followup_t4b_schleife_sender.txt`, `pr23521_followup_t4b_schleife_receiver.txt` |
+
+In the logs of the follow-up tests, `sender` is the board that sends and `receiver` is the board that receives. The name of the firmware inside each file (`ir-rf-nt1tx-f65` and so on) is the name in the first line of the log. The `Light write` lines of the old head in `pr23521_followup_t1_vor_sender.txt` and `pr23521_followup_t2_vor_sender.txt` are cut to the first 100, and a comment line in the log gives the number that was left out. `pr23521_followup_t3_vor_check.txt` is not a log of the board. It holds the states of the sensors that I read afterwards from the event stream of the web server of the receiver.
 
 The first line of most logs contains the stage of the test runner (`Stufe`), the firmware image and the start time. Image names with a letter suffix (`test4c`, `test6b`, `test8c`) are later builds of the same YAML file.
 
@@ -46,7 +66,14 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
 3. The files that use the PR component expect it in `components_commit/dmx`, `components_commit_diag/dmx` and `components_commit_diag2/dmx` next to the YAML files. These folders are not part of this repository. See `../pr22528_local_changes/README.md`.
 4. The files of the retest (`*_pr23521.yaml`, `ir-rf-dmx-test5_wifi.yaml`) need no local copy. They were built with ESPHome installed from the branch of pull request #23521 (`pip install git+https://github.com/KoenBreeman/ESPHome_fork@65ab3a4e3d69d5ee4ad0b12902473b3749ce2cc4`). `dmx512_rx` does not compile with ESP-IDF 6.1.1 because it includes `soc/uart_periph.h`. The two checking receivers were therefore used as built on 2026-11-28.
 
-**Warning:** The senders write all slots, including slot 1. Do not run them while real DMX fixtures are connected to the line.
+5. The files of the follow-up tests (`followup_*.yaml`, `dmx_nachtest.h`, `dmx_nachtest2.h`) use the component of pull request #23521 as a local external component. The component files are not part of this repository, they belong to the pull request. Put the six files `__init__.py`, `dmx.cpp`, `dmx.h`, `light.py`, `number.py` and `sensor.py` of the component (repository `KoenBreeman/ESPHome_fork`, branch `dmx-core`) in a folder `dmx` inside each of these folders next to the YAML files:
+   - `components_pr23521_65ab3a4e/dmx`: the component at commit `65ab3a4e` (old head)
+   - `components_pr23521_95ed3eb7/dmx`: the component at commit `95ed3eb7c5dd030fc190a4ebc07e662a396937d1` (new head)
+   - `components_pr23521_95ed3eb7_pinned/dmx`: a copy of the new head with one line changed in `__init__.py`, see `followup_t5_pin_esp_dmx.diff` (line 183: `ref=` is the commit `56a9ba4ef126f798a9a5bc9558796af416f3b03c` instead of the branch name)
+   - `components_pr23521_95ed3eb7_t4b/dmx`: a copy of the new head with `followup_t4b_loop.diff` applied to `dmx.cpp`
+6. `followup_t4b_rx_loop.yaml` and `followup_t4b_rx_base.yaml` include `dmx_test_commit.h` from this folder. The T4b runs used the stress sender `ir-rf-dmx-test5_wifi`.
+
+**Warning:** The senders write all slots, including slot 1. Do not run them while real DMX fixtures are connected to the line. The senders of the follow-up tests T1 to T3 and T5 to T9 write only slots from 30 on. The sender of T4b is the stress sender and writes all slots.
 
 ## Glossary for the log lines
 
@@ -86,5 +113,18 @@ The first line of most logs contains the stage of the test runner (`Stufe`), the
 | `SENDER n: Muster gesetzt, Nummer k` | sender line: pattern number k was written with `set_slots()` |
 | `SENDER: N Rahmen gesendet (x je s)` | frames sent (per second) |
 | `SENDER: Betriebsart n (.. Kanaele, Rahmen an Rahmen), seit s s` | stress sender with WiFi: current mode n (slots per frame; `Rahmen an Rahmen` = frames back to back, `Pause` = pause between frames), s seconds in this mode |
+| `LOOP: n=.. mittel=.. max=.. ueber30=.. ueber50=.. ueber100=.. gesamtmax=..` | follow-up tests: once per second, the intervals between two passes of the main loop in the last second: number, mean, longest, number above 30 / 50 / 100 ms, longest since start |
+| `NEBELWACHE: ok, Kanaele 1-13 sind 0 (n Pruefungen, Verletzungen v)` | the sender checks that slots 1 to 13 of its send buffer are 0 (every 5th check is logged). `VERLETZT` would mean that one of them was not 0. |
+| `PHASE name (Uebergang n s)` | follow-up tests T1, T2, T8: a phase of the test cycle starts (`fade_auf` = fade up, `fade_ab` = fade down, `ruhe_hoch` / `ruhe_tief` = steady high / low, `senden` / `pause` / `senden_wieder` = sender sends / pauses / sends again). `Uebergang` = transition. |
+| `Light write: type=.. values=..` | log line of the old head of the component for every light change |
+| `runtime_stats` lines `name: count=.., avg=.., max=.., total=..` | ESPHome runtime statistics per component, every 5 s: calls, mean and longest duration of a call, total time |
+| `SENDER: Kanal 30 = 77, Kanal 31 = 20` | T3, T5, T6: the values that the sender writes (slot 30, slot 31) |
+| `RX: Kanal 30 = .., Kanal 31 = .., Kanal 1-13 Summe 0` | T3, T5: values that the receiver reads once per second, and the sum of slots 1 to 13 |
+| `PUB: A30=.. B30=.. D31=.. PKT=..` | T3, T5: published samples of the three sensors and frames taken (totals since start) |
+| `SENSOR name: value` | T3, T5: the value of a sensor after its filters changed |
+| `T6: sek=.. pub=.. pkt=.. heap=.. minheap=.. rssi=..` | T6: per second, published samples (all sensors), frames taken, free heap, lowest free heap since start, WiFi signal |
+| `T7: sek=.. p0=.. p1=.. p2=.. p3=.. falsch=.. v=.. fr=..` / `T8: ...` | T7, T8: per second, samples published by each sensor (`p0` to `p3`), wrong values, last value of each sensor (`-1` = none yet or timeout), frames taken (`fr`) |
+| `TX: sek=.. gesendet=.. fehler=.. pause=.. slots=..` | T7, T8: per second, frames sent, send errors, pause state, slots per frame |
+| `SENDER9: set_slot(30, n)` | T9: the lambda called `set_slot` |
 | `SCHRITT n: k7=.. k30=.. k50=.. k60=..` | step n of the light/number test: expected values of slot 7, slot 30, slots 50-52, slots 60-63 |
 | `WERTE: ... Kanaele N \| k7=.. ...` | values that the receiver sees on those slots; `Rahmen` = frames received so far |

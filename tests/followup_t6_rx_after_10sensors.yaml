@@ -1,0 +1,149 @@
+# =====================================================================
+#  Follow-up test 2026-11-30 | T6 load from publishing EVERY sample (10 sensors)
+#  Pull request #23521, component from components_pr23521_95ed3eb7 (AFTER), mode: rx. Sender: followup_t3_tx (slot 30 constant 77, slot 31 alternates every 2 s, slot 32 counter).
+#  Sensors on slot 30 and 33-42 (constant or almost constant), NO filter; counters: published samples / s, frames / s, heap, WiFi signal.
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt6rx-v95-10
+  friendly_name: T6 Last nachher 10
+  includes:
+    - dmx_nachtest.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+          nt_rx_pkt_probe(id(dmx_bus));
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt6rx-v95-10 | Komponente 95ed3eb7 | 10 Sensoren");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_95ed3eb7
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  baud_rate: 0
+  logs:
+    sensor: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+sensor:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 30
+    name: "S0 Kanal 30"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(0, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 33
+    name: "S1 Kanal 33"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(1, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 34
+    name: "S2 Kanal 34"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(2, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 35
+    name: "S3 Kanal 35"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(3, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 36
+    name: "S4 Kanal 36"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(4, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 37
+    name: "S5 Kanal 37"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(5, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 38
+    name: "S6 Kanal 38"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(6, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 39
+    name: "S7 Kanal 39"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(7, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 40
+    name: "S8 Kanal 40"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(8, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 41
+    name: "S9 Kanal 41"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(9, x);
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          nt_t6_bericht();

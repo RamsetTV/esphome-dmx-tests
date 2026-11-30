@@ -1,0 +1,119 @@
+# =====================================================================
+#  Follow-up test 2026-11-30 | T3 receiver: sensors with the timeout filter on constant values (AFTER)
+#  Pull request #23521, component from components_pr23521_95ed3eb7 (AFTER, new head), mode: rx. Sender: followup_t3_tx (slot 30 constant 77, slot 31 alternates every 2 s, slot 32 counter).
+#  Expectation: every sample is published -> B30 does NOT time out.
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt3rx-v95
+  friendly_name: T3 Empfaenger timeout nachher
+  includes:
+    - dmx_nachtest.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+          nt_rx_pkt_probe(id(dmx_bus));
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt3rx-v95 | Komponente 95ed3eb7 | 3 Sensoren");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_95ed3eb7
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  baud_rate: 0
+  logs:
+    sensor: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+# Tags: 0 = A30 (no filter), 1 = B30 (timeout 5 s, -1), 2 = D31 control (slot 31 alternates, timeout 5 s, -1)
+# nt_pub_zaehlen: counts EVERY published sample (on_raw_value, before the filters); nt_sensor_wert: output only on a changed value / timeout (-1) after the filters.
+sensor:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 30
+    name: "A30 ohne Filter"
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(0, x);
+    on_value:
+      then:
+        - lambda: |-
+            nt_sensor_wert(0, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 30
+    name: "B30 mit timeout"
+    filters:
+      - timeout:
+          timeout: 5s
+          value: -1
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(1, x);
+    on_value:
+      then:
+        - lambda: |-
+            nt_sensor_wert(1, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 31
+    name: "D31 Kontrolle mit timeout"
+    filters:
+      - timeout:
+          timeout: 5s
+          value: -1
+    on_raw_value:
+      then:
+        - lambda: |-
+            nt_pub_zaehlen(2, x);
+    on_value:
+      then:
+        - lambda: |-
+            nt_sensor_wert(2, x);
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          unsigned nebel = 0;
+          for (int c = 1; c <= 13; c++) nebel += id(dmx_bus).get_rx_channel(c);
+          ESP_LOGI("dmxtest", "RX: Kanal 30 = %u, Kanal 31 = %u, Kanal 1-13 Summe %u", (unsigned) id(dmx_bus).get_rx_channel(30),
+                   (unsigned) id(dmx_bus).get_rx_channel(31), nebel);
+          nt_sekundenbericht();

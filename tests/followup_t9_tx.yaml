@@ -1,0 +1,70 @@
+# =====================================================================
+#  Follow-up test 2026-11-30 | T9 sender: hub in mode tx WITHOUT light and WITHOUT number, only set_slot(30, counter) from a lambda once per second
+#  Component components_pr23521_95ed3eb7 UNCHANGED. Expectation from review finding 3: nothing is sent (tx_enabled_ stays false). Only slot 30 is written.
+# =====================================================================
+
+esphome:
+  name: ir-rf-nt9tx
+  friendly_name: T9 Hub ohne Licht
+  includes:
+    - dmx_nachtest.h
+    - dmx_nachtest2.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt9tx | Hub tx ohne Licht/Zahl, set_slot(30) je 1 s");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components_pr23521_95ed3eb7
+    components: [dmx]
+
+logger:
+  level: DEBUG
+  baud_rate: 0
+  logs:
+    sensor: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          nt_nebelwache(id(dmx_bus));
+          static uint8_t zaehler = 0;
+          zaehler = (uint8_t) (zaehler % 200 + 10);
+          id(dmx_bus).set_slot(30, zaehler);
+          ESP_LOGI("dmxtest", "SENDER9: set_slot(30, %u)", (unsigned) zaehler);
