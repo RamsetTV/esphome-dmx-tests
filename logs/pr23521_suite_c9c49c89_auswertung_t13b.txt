@@ -1,0 +1,8 @@
+===== Stufe t13b: Sender t13tx auf Platine 1, Empfaenger t10rx auf Platine 2, 32 s, Start 2026-12-01 14:54:39 =====
+Platine 2 (freier ESP32): ir-rf-su-t13rx (uebersetzt 2026-12-01 14:24:54 +0100)  <-  t10rx.ota.bin (788480 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-su-t10rx | ESPHome 2026.12.0-dev | uebersetzt 2026-12-01 13:37:45 +0100
+Platine 1 (Modul des Nebel-Controllers): ir-rf-su-t10tx (uebersetzt 2026-12-01 14:23:08 +0100)  <-  t13tx.ota.bin (785136 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-su-t13tx | ESPHome 2026.12.0-dev | uebersetzt 2026-12-01 14:26:46 +0100
+Stufe t13b: 4 Pruefungen, davon bestanden 3, nicht bestanden 0, ohne Daten 1 | NEBELWACHE VERLETZT: 0

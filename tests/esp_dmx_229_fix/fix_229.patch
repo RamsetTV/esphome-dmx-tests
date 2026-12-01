@@ -1,0 +1,25 @@
+diff --git a/src/rdm/driver.c b/src/rdm/driver.c
+index 3ad83a6e..5a2e43da 100644
+--- a/src/rdm/driver.c
++++ b/src/rdm/driver.c
+@@ -202,6 +202,7 @@ size_t rdm_read_pd(dmx_port_t dmx_num, const char *format, void *destination,
+                    size_t size) {
+   DMX_CHECK(dmx_num < DMX_NUM_MAX, 0, "dmx_num error");
+   DMX_CHECK(rdm_format_is_valid(format), 0, "format is invalid");
++  DMX_CHECK(format != NULL || destination == NULL, 0, "format is null");
+   DMX_CHECK(dmx_driver_is_installed(dmx_num), 0, "driver is not installed");
+ 
+   dmx_driver_t *const driver = dmx_driver[dmx_num];
+diff --git a/src/rdm/responder/queue_status.c b/src/rdm/responder/queue_status.c
+index a8527ae3..6a659ac0 100644
+--- a/src/rdm/responder/queue_status.c
++++ b/src/rdm/responder/queue_status.c
+@@ -88,7 +88,7 @@ bool rdm_register_queued_message(dmx_port_t dmx_num, uint32_t max_count,
+       .pid_cc = RDM_CC_GET,
+       .ds = RDM_DS_NOT_DEFINED,
+       .get = {.handler = rdm_rhd_get_queued_message,
+-              .request.format = NULL,
++              .request.format = "b$",
+               .response.format = "b$"},
+       .set = {.handler = NULL, .request.format = NULL, .response.format = NULL},
+       .pdl_size = sizeof(uint8_t),

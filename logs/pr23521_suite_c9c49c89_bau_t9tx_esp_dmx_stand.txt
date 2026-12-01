@@ -1,0 +1,88 @@
+﻿    version: 7.4.3
+  esp_dmx:
+    component_hash: 398e5872e7a4ff8ad450d31df87873dff7856bd87418c5d5c73dd954f609e504
+    dependencies: []
+    source:
+      git: https://github.com/KoenBreeman/esp_dmx.git
+      path: .
+      type: git
+    version: bec2584e4b17770d48a11e7fca9d17d3baa90424
+  esp_dmx:
+    component_hash: 398e5872e7a4ff8ad450d31df87873dff7856bd87418c5d5c73dd954f609e504
+    dependencies: []
+    source:
+      git: https://github.com/KoenBreeman/esp_dmx.git
+      path: .
+      type: git
+    version: bec2584e4b17770d48a11e7fca9d17d3baa90424
+  espressif/mdns:
+      git: https://github.com/KoenBreeman/esp_dmx.git
+      path: .
+      type: git
+    version: bec2584e4b17770d48a11e7fca9d17d3baa90424
+  espressif/mdns:
+    component_hash: ae75315ecdc03357e40b490cf5b3e8177f98c184236dd93a0e4c6647a18fed67
+    dependencies:
+    - name: idf
+      require: private
+      type: git
+    version: bec2584e4b17770d48a11e7fca9d17d3baa90424
+  espressif/mdns:
+    component_hash: ae75315ecdc03357e40b490cf5b3e8177f98c184236dd93a0e4c6647a18fed67
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+    version: bec2584e4b17770d48a11e7fca9d17d3baa90424
+  espressif/mdns:
+    component_hash: ae75315ecdc03357e40b490cf5b3e8177f98c184236dd93a0e4c6647a18fed67
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.15.0
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+    version: 1.15.0
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+  zorxx/multipart-parser:
+    component_hash: a80b98bbdd530829b5a4df54cd8332a265ef4d310392562cf37d4cac548c5fd2
+    dependencies: []
+    source:
+    version: 6.1.1
+  zorxx/multipart-parser:
+    component_hash: a80b98bbdd530829b5a4df54cd8332a265ef4d310392562cf37d4cac548c5fd2
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.1
+direct_dependencies:
+    version: 1.0.1
+direct_dependencies:
+- bblanchon/arduinojson
+- esp_dmx
+- espressif/mdns
+- zorxx/multipart-parser
+manifest_hash: eb3e7c5b6ee1c999175bed2dc0f29d44e9b7e0ccde30d6410b49dc02765febe4
+target: esp32
+version: 3.0.0
+- esp_dmx
+- espressif/mdns
+- zorxx/multipart-parser
+manifest_hash: eb3e7c5b6ee1c999175bed2dc0f29d44e9b7e0ccde30d6410b49dc02765febe4
+target: esp32
+version: 3.0.0
+version: 3.0.0

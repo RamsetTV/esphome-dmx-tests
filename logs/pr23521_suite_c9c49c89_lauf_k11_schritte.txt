@@ -1,0 +1,7 @@
+# Stufe k11 | Start 2026-12-01 14:52:56 | Sender ir-rf-nt7tx-s25 | Empfaenger ir-rf-su-t10rx | Dauer 40 s
+2026-12-01 14:53:06.963 SCHRITT MARKE e0 kurze Rahmen nach vollen
+2026-12-01 14:53:12.172 SCHRITT p2: Kanal = 24 -> HTTP 200 (Kanal)
+2026-12-01 14:53:17.093 SCHRITT p2: Kanal = 20 -> HTTP 200 (Kanal)
+2026-12-01 14:53:22.068 SCHRITT p2: Kanal = 60 -> HTTP 200 (Kanal)
+2026-12-01 14:53:27.234 SCHRITT p2: Kanal = 30 -> HTTP 200 (Kanal)
+2026-12-01 14:53:27.235 SCHRITT Ende der Aktionen

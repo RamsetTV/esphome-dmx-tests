@@ -1,0 +1,191 @@
+# =====================================================================
+#  T15 | Sender-Vergleich mit der Komponente andyboeh/esphome-dmx512 (die Komponente des Nebel-Controllers), Einstellungen wie im Controller:
+#  dmx512: uart_num 1, enable_pin GPIO4, tx_pin GPIO17, periodic_update true, update_interval 30.
+#  Dieselben 13 Ausgaenge auf Kanal 30..42 (gleiche min_power / max_power / inverted / zero_means_zero wie nt15tx) und dieselben Marker 52/53,
+#  derselbe Schrittablauf (t15_tx.h), aber OHNE Lichter und Luefter (die Komponente hat keine). Keine Nebelmaschine an der Leitung.
+#  SICHERHEIT: die Komponente hat keinen Lesezugriff auf ihren Sendepuffer (device_values_ ist protected), nt_nebelwache() ist hier nicht moeglich.
+#  Kanal >= 30 ist aber festgelegt: (1) alle Ausgaenge dieser Datei haben channel >= 30 (t15.py prueft das vor jedem Aufspielen, Abbruch sonst),
+#  (2) es gibt keinen anderen Weg in den Puffer (write_channel wird nur von den Ausgaengen gerufen), (3) der Puffer beginnt mit 0,
+#  (4) der Empfaenger nt15rx meldet die Summe der Kanaele 1-13 je Sekunde (nebel=), die Auswertung bricht bei ungleich 0 ab.
+# =====================================================================
+esphome:
+  name: ir-rf-nt15tx-512
+  friendly_name: T15 dmx512 Sender
+  includes:
+    - t15_tx.h
+  on_loop:
+    then:
+      - lambda: |-
+          (void) 0;
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt15tx-512 | T15");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source: github://andyboeh/esphome-dmx512@648f03c0c6ce822dce74cca97087d03253ab2753
+    components: [dmx512]
+
+logger:
+  level: INFO
+  logs:
+    sensor: WARN
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+uart:
+  id: dmx_uart
+  baud_rate: 250000
+  stop_bits: 2
+  tx_pin:
+    number: GPIO17
+    allow_other_uses: true
+
+dmx512:
+  id: dmx
+  uart_id: dmx_uart
+  uart_num: 1
+  enable_pin: GPIO4
+  tx_pin:
+    number: GPIO17
+    allow_other_uses: true
+  periodic_update: true
+  update_interval: 30
+
+output:
+  # Kanal 30: Nebeldichte
+  - platform: dmx512
+    id: o_fog_t15
+    universe: dmx
+    channel: 30
+  # Kanal 31: Gruppe A rot
+  - platform: dmx512
+    id: o_a_r_t15
+    universe: dmx
+    channel: 31
+    min_power: 0.1
+    max_power: 0.9
+  # Kanal 32: Gruppe A gruen
+  - platform: dmx512
+    id: o_a_g_t15
+    universe: dmx
+    channel: 32
+    min_power: 0.2
+    zero_means_zero: true
+  # Kanal 33: Gruppe A blau
+  - platform: dmx512
+    id: o_a_b_t15
+    universe: dmx
+    channel: 33
+    max_power: 0.5
+  # Kanal 34: Gruppe A Effekt
+  - platform: dmx512
+    id: o_a_fx_t15
+    universe: dmx
+    channel: 34
+    inverted: true
+  # Kanal 35: Gruppe A Speed
+  - platform: dmx512
+    id: o_a_spd_t15
+    universe: dmx
+    channel: 35
+  # Kanal 36: Gruppe B rot
+  - platform: dmx512
+    id: o_b_r_t15
+    universe: dmx
+    channel: 36
+    min_power: 0.1
+    max_power: 0.9
+    inverted: true
+  # Kanal 37: Gruppe B gruen
+  - platform: dmx512
+    id: o_b_g_t15
+    universe: dmx
+    channel: 37
+  # Kanal 38: Gruppe B blau
+  - platform: dmx512
+    id: o_b_b_t15
+    universe: dmx
+    channel: 38
+    min_power: 0.05
+    max_power: 0.95
+    zero_means_zero: true
+  # Kanal 39: Gruppe B Effekt
+  - platform: dmx512
+    id: o_b_fx_t15
+    universe: dmx
+    channel: 39
+  # Kanal 40: Gruppe B Speed
+  - platform: dmx512
+    id: o_b_spd_t15
+    universe: dmx
+    channel: 40
+  # Kanal 41: A+B Effekt
+  - platform: dmx512
+    id: o_ab_fx_t15
+    universe: dmx
+    channel: 41
+  # Kanal 42: A+B Speed
+  - platform: dmx512
+    id: o_ab_spd_t15
+    universe: dmx
+    channel: 42
+  # Marker (nur Kanal >= 30): 52 = Schrittzaehler, 53 = Phase
+  - platform: dmx512
+    id: o_mark_step
+    universe: dmx
+    channel: 52
+  - platform: dmx512
+    id: o_mark_phase
+    universe: dmx
+    channel: 53
+
+interval:
+  - interval: 10ms
+    then:
+      - lambda: |-
+          static T15Ctx cx;
+          if (!cx.ready) {
+            cx.out[0] = id(o_fog_t15);
+            cx.out[1] = id(o_a_r_t15);
+            cx.out[2] = id(o_a_g_t15);
+            cx.out[3] = id(o_a_b_t15);
+            cx.out[4] = id(o_a_fx_t15);
+            cx.out[5] = id(o_a_spd_t15);
+            cx.out[6] = id(o_b_r_t15);
+            cx.out[7] = id(o_b_g_t15);
+            cx.out[8] = id(o_b_b_t15);
+            cx.out[9] = id(o_b_fx_t15);
+            cx.out[10] = id(o_b_spd_t15);
+            cx.out[11] = id(o_ab_fx_t15);
+            cx.out[12] = id(o_ab_spd_t15);
+            cx.mark_step = id(o_mark_step);
+            cx.mark_phase = id(o_mark_phase);
+            cx.mark_off = 0.3f;
+          }
+          t15_tick(cx);
+  - interval: 1s
+    then:
+      - lambda: |-
+          static uint32_t sek = 0;
+          sek++;
+          ESP_LOGI("dmxtest", "T15TX: sek=%u", (unsigned) sek);

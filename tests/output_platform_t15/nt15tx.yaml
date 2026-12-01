@@ -1,0 +1,259 @@
+# =====================================================================
+#  T15 | Sender fuer die Ausgabe-Plattform `output: platform: dmx` (Antrag #23521, Kopf c9c49c89 + neue Plattform aus Zweig dmx-output)
+#  Platine 1 = Sender, Platine 2 = Empfaenger nt15rx. NUR die beiden Platinen am DMX-Kabel, KEINE Nebelmaschine.
+#  Beschreibt NUR Kanaele ab 30 (13 Ausgaenge 30..42 = Nachbildung des Nebel-Controllers, Lichter 43..51, Marker 52/53).
+#  nt_nebelwache() prueft jede Sekunde, dass Kanal 1-13 im Sendepuffer 0 sind (setzt sie sonst auf 0, Zeile "NEBELWACHE VERLETZT").
+# =====================================================================
+esphome:
+  name: ir-rf-nt15tx
+  friendly_name: T15 Ausgabe Sender
+  includes:
+    - dmx_nachtest.h
+    - t15_tx.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt15tx | T15");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: komponente_dmx_output  # Ordner components/dmx des Zweigs dmx-output (RamsetTV/esphome)
+    components: [dmx]
+
+logger:
+  level: INFO
+  baud_rate: 0
+  logs:
+    sensor: WARN
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: tx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+output:
+  # Kanal 30: Nebeldichte
+  - platform: dmx
+    id: o_fog_t15
+    dmx_id: dmx_bus
+    channel: 30
+  # Kanal 31: Gruppe A rot
+  - platform: dmx
+    id: o_a_r_t15
+    dmx_id: dmx_bus
+    channel: 31
+    min_power: 0.1
+    max_power: 0.9
+  # Kanal 32: Gruppe A gruen
+  - platform: dmx
+    id: o_a_g_t15
+    dmx_id: dmx_bus
+    channel: 32
+    min_power: 0.2
+    zero_means_zero: true
+  # Kanal 33: Gruppe A blau
+  - platform: dmx
+    id: o_a_b_t15
+    dmx_id: dmx_bus
+    channel: 33
+    max_power: 0.5
+  # Kanal 34: Gruppe A Effekt
+  - platform: dmx
+    id: o_a_fx_t15
+    dmx_id: dmx_bus
+    channel: 34
+    inverted: true
+  # Kanal 35: Gruppe A Speed
+  - platform: dmx
+    id: o_a_spd_t15
+    dmx_id: dmx_bus
+    channel: 35
+  # Kanal 36: Gruppe B rot
+  - platform: dmx
+    id: o_b_r_t15
+    dmx_id: dmx_bus
+    channel: 36
+    min_power: 0.1
+    max_power: 0.9
+    inverted: true
+  # Kanal 37: Gruppe B gruen
+  - platform: dmx
+    id: o_b_g_t15
+    dmx_id: dmx_bus
+    channel: 37
+  # Kanal 38: Gruppe B blau
+  - platform: dmx
+    id: o_b_b_t15
+    dmx_id: dmx_bus
+    channel: 38
+    min_power: 0.05
+    max_power: 0.95
+    zero_means_zero: true
+  # Kanal 39: Gruppe B Effekt
+  - platform: dmx
+    id: o_b_fx_t15
+    dmx_id: dmx_bus
+    channel: 39
+  # Kanal 40: Gruppe B Speed
+  - platform: dmx
+    id: o_b_spd_t15
+    dmx_id: dmx_bus
+    channel: 40
+  # Kanal 41: A+B Effekt
+  - platform: dmx
+    id: o_ab_fx_t15
+    dmx_id: dmx_bus
+    channel: 41
+  # Kanal 42: A+B Speed
+  - platform: dmx
+    id: o_ab_spd_t15
+    dmx_id: dmx_bus
+    channel: 42
+  # Marker (nur Kanal >= 30): 52 = Schrittzaehler, 53 = Phase
+  - platform: dmx
+    id: o_mark_step
+    dmx_id: dmx_bus
+    channel: 52
+  - platform: dmx
+    id: o_mark_phase
+    dmx_id: dmx_bus
+    channel: 53
+  - platform: dmx
+    id: o_mono
+    dmx_id: dmx_bus
+    channel: 43
+  - platform: dmx
+    id: o_rgb_r
+    dmx_id: dmx_bus
+    channel: 44
+  - platform: dmx
+    id: o_rgb_g
+    dmx_id: dmx_bus
+    channel: 45
+  - platform: dmx
+    id: o_rgb_b
+    dmx_id: dmx_bus
+    channel: 46
+  - platform: dmx
+    id: o_cw
+    dmx_id: dmx_bus
+    channel: 47
+  - platform: dmx
+    id: o_ww
+    dmx_id: dmx_bus
+    channel: 48
+  - platform: dmx
+    id: o_ct
+    dmx_id: dmx_bus
+    channel: 49
+  - platform: dmx
+    id: o_ct_br
+    dmx_id: dmx_bus
+    channel: 50
+  - platform: dmx
+    id: o_fan
+    dmx_id: dmx_bus
+    channel: 51
+
+light:
+  - platform: monochromatic          # Kanal 43, Standard-Gamma
+    id: l_mono
+    name: "T15 Mono"
+    output: o_mono
+    restore_mode: ALWAYS_OFF
+  - platform: rgb                    # Kanal 44-46
+    id: l_rgb
+    name: "T15 RGB"
+    red: o_rgb_r
+    green: o_rgb_g
+    blue: o_rgb_b
+    restore_mode: ALWAYS_OFF
+  - platform: cwww                   # Kanal 47-48
+    id: l_cwww
+    name: "T15 CWWW"
+    cold_white: o_cw
+    warm_white: o_ww
+    cold_white_color_temperature: 153 mireds
+    warm_white_color_temperature: 500 mireds
+    restore_mode: ALWAYS_OFF
+  - platform: color_temperature      # Kanal 49-50
+    id: l_ct
+    name: "T15 Farbtemperatur"
+    color_temperature: o_ct
+    brightness: o_ct_br
+    cold_white_color_temperature: 153 mireds
+    warm_white_color_temperature: 500 mireds
+    restore_mode: ALWAYS_OFF
+
+fan:
+  - platform: speed                  # Kanal 51, 100 Stufen
+    id: f_fan
+    name: "T15 Luefter"
+    output: o_fan
+    speed_count: 100
+
+interval:
+  - interval: 10ms
+    then:
+      - lambda: |-
+          static T15Ctx cx;
+          if (!cx.ready) {
+            cx.out[0] = id(o_fog_t15);
+            cx.out[1] = id(o_a_r_t15);
+            cx.out[2] = id(o_a_g_t15);
+            cx.out[3] = id(o_a_b_t15);
+            cx.out[4] = id(o_a_fx_t15);
+            cx.out[5] = id(o_a_spd_t15);
+            cx.out[6] = id(o_b_r_t15);
+            cx.out[7] = id(o_b_g_t15);
+            cx.out[8] = id(o_b_b_t15);
+            cx.out[9] = id(o_b_fx_t15);
+            cx.out[10] = id(o_b_spd_t15);
+            cx.out[11] = id(o_ab_fx_t15);
+            cx.out[12] = id(o_ab_spd_t15);
+            cx.mark_step = id(o_mark_step);
+            cx.mark_phase = id(o_mark_phase);
+            cx.mark_off = 0.0f;
+            cx.l_mono = id(l_mono);
+            cx.l_rgb = id(l_rgb);
+            cx.l_cwww = id(l_cwww);
+            cx.l_ct = id(l_ct);
+            cx.fan = id(f_fan);
+          }
+          t15_tick(cx);
+  - interval: 1s
+    then:
+      - lambda: |-
+          nt_nebelwache(id(dmx_bus));
+          static uint32_t sek = 0;
+          sek++;
+          ESP_LOGI("dmxtest", "T15TX: sek=%u", (unsigned) sek);

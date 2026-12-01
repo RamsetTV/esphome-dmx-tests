@@ -1,0 +1,39 @@
+===== Stufe t1: Sender t1tx auf Platine 1, Empfaenger 12rx auf Platine 2, 160 s, Start 2026-12-01 14:36:18 =====
+Platine 2 (freier ESP32): ir-rf-dmx-test12rx laeuft schon (uebersetzt 2026-11-28 16:40:54 +0100)
+Platine 1 (Modul des Nebel-Controllers): ir-rf-su-t1tx laeuft schon (uebersetzt 2026-12-01 13:34:31 +0100)
+Empfaenger laeuft, schreibe 160 s mit (bis etwa 14:39:12) ...
+Mitschnitt fertig 14:39:13 | Zeilen Empfaenger 160, Sender 925 | Abrisse der Verbindung: Empfaenger 0, Sender 0
+----- Auswertung t1: Sender ir-rf-su-t1tx, Empfaenger ir-rf-dmx-test12rx, 175 Zeilen Empfaenger, 1011 Zeilen Sender -----
+Sender: 18 PHASE-Zeilen, 171 LOOP-Zeilen, 784 Zeilen der Laufzeitstatistik
+NEBELWACHE: keine Verletzung (35 "ok"-Meldungen im Mitschnitt, je 5. Pruefung); Kanal 1-13 blieben im Sendepuffer 0.
+--- Abstand zwischen zwei Durchlaeufen des Hauptprogramms (eigene Messung nt_loop_probe, eine Zeile je Sekunde) ---
+   Gruppe | Sekunden | Durchlaeufe je s | mittlerer Abstand ms | Maximum je s: Median / 95 % / groesstes ms | Durchlaeufe > 30 ms / > 50 ms / > 100 ms
+   fade   |       72 |             61.2 |                16.48 | 19.3 / 37.2 / 38.3 | 8 / 0 / 0
+   ruhe   |       80 |             62.1 |                16.19 | 19.3 / 31.4 / 40.1 | 10 / 0 / 0
+--- ESPHome runtime_stats (Zeilen "<Komponente>: count, avg, max" je 5-s-Zeitraum) ---
+   Komponenten im Mitschnitt: api, dmx, esphome.coroutine, interval, light, logger, preferences, safe_mode, web_server, wifi
+   dmx                          fade :  16 Zeitraeume,   4857 Aufrufe, mittlere Dauer je Aufruf 0.043 ms, laengster Aufruf 0.41 ms
+   dmx                          ruhe :  18 Zeitraeume,   5566 Aufrufe, mittlere Dauer je Aufruf 0.031 ms, laengster Aufruf 1.44 ms
+   main_loop fade : mittlere aktive Zeit je Durchlauf 0.231 ms, groesste 8.63 ms
+   main_loop ruhe : mittlere aktive Zeit je Durchlauf 0.142 ms, groesste 19.16 ms
+Sender in den Fade-Phasen: Zeilen "Light write" 0 | "TX: dmx_wait_sent returned false" 0 | ESPHome-Warnung "took a long time" 0 (Mindestwerte, Ereignisstrom kann Zeilen auslassen)
+Sender in den ruhigen Phasen: Zeilen "Light write" 0 | "TX: dmx_wait_sent returned false" 0 | ESPHome-Warnung "took a long time" 0 (Mindestwerte, Ereignisstrom kann Zeilen auslassen)
+--- Empfaenger (12rx): Rahmen je Sekunde und Luecken ---
+   fade : 30.5 Rahmen je s im Mittel (1885 Rahmen in 62 s) | kleinste / groesste Einzelsekunde 29.2 / 36.8 | Sekunden ohne Rahmen 0
+   ruhe : 30.9 Rahmen je s im Mittel (2131 Rahmen in 69 s) | kleinste / groesste Einzelsekunde 28.0 / 33.8 | Sekunden ohne Rahmen 0
+   WERTE-Zeilen "kein Signal": 0 von 172
+   Dimmer Kanal 30 beim Hochfahren: 20 verschiedene Werte in 35 Meldungen, 12 -> 255
+BEFUND T1 (Schwellen: Unterschied des mittleren Abstands fade - ruhe >= 5 ms, oder Median des Maximums in den Fade-Phasen >= 30 ms bei ruhigen Phasen darunter = "gebremst"; die Referenzstufe t1_referenz muss ohne Bremsung ausgehen):
+   mittlerer Abstand der Durchlaeufe: fade 16.48 ms, ruhe 16.19 ms, Unterschied 0.29 ms; Median des Maximums fade 19.3 ms (ESPHome warnt erst ab 50 ms)
+   -> Hauptprogramm waehrend der Fade-Phasen NICHT messbar gebremst
+Empfaenger: Warnungen / Fehler im Protokoll: 3
+       1x ][app:N]: Set flash_chip: generic under espN > framework > advanced to save IRAM
+       1x ][app:N]: Chip rev >= N.N detected. Set minimum_chip_revision: "N.N" under espN > framework > advanced to reduce binary size
+       1x ][app:N]: Bootloader supports SRAMN as IRAM (+NKB). Set sramN_as_iram: true under espN > framework > advanced
+Sender: Warnungen / Fehler im Protokoll: 3
+       1x ][app:N]: Set flash_chip: generic under espN > framework > advanced to save IRAM
+       1x ][app:N]: Chip rev >= N.N detected. Set minimum_chip_revision: "N.N" under espN > framework > advanced to reduce binary size
+       1x ][app:N]: Bootloader supports SRAMN as IRAM (+NKB). Set sramN_as_iram: true under espN > framework > advanced
+VERDIKT T1 t1: Hauptprogramm im Fade NICHT gebremst (Abstand fade 16.48 ms, ruhe 16.19 ms, Unterschied 0.29 ms, groesster 38.3 ms)
+Hinweis: der Ereignisstrom des Webservers kann unter Last Zeilen auslassen; gezaehlte Protokollzeilen sind Mindestwerte, die Zaehler IN den Zeilen sind vollstaendig.
+===== Stufe t1 fertig 14:39:13 =====

@@ -1,9 +1,10 @@
 # Test reports for the ESPHome DMX component (pull requests #22528 and #23521)
 
-Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed on 2026-11-29. Its author split it into [#23521](https://github.com/esphome/esphome/pull/23521) (send, receive, light, number, sensor) and [#23522](https://github.com/esphome/esphome/pull/23522) (RDM). I repeated my tests with #23521 the same evening. On 2026-11-30 the author pushed a new head, and I ran follow-up tests on it. In the evening of 2026-11-30 he pushed further commits, and I tested those as well. The test series are listed with the newest first:
+Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed on 2026-11-29. Its author split it into [#23521](https://github.com/esphome/esphome/pull/23521) (send, receive, light, number, sensor) and [#23522](https://github.com/esphome/esphome/pull/23522) (RDM). I repeated my tests with #23521 the same evening. On 2026-11-30 the author pushed a new head, and I ran follow-up tests on it. In the evening of 2026-11-30 he pushed further commits, and I tested those as well. On 2026-12-01 I ran a test suite on the head `c9c49c89`, tested a new output platform of my own, and tested a fix for the crash in `esp_dmx` that the RDM test showed. The test series are listed with the newest first:
 
 | Date | Test series | Component under test |
 |---|---|---|
+| 2026-12-01 | [Suite, output platform, esp_dmx fix](#tests-of-2026-12-01-suite-on-head-c9c49c89-output-platform-esp_dmx-fix) | #23521, head `c9c49c89`, branch `dmx-output`; #23522, head `cacef21a` with an `esp_dmx` patch |
 | 2026-11-30, late evening | [RDM test](#rdm-test-of-pull-request-23522-2026-11-30) | #23522, head `cacef21a` (draft) |
 | 2026-11-30, evening | [Evening follow-up tests](#evening-follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `f77a9662`, `c9f641b7` and `d6dae92e` |
 | 2026-11-30 | [Follow-up tests](#follow-up-tests-of-pull-request-23521-2026-11-30) | #23521, heads `65ab3a4e` and `95ed3eb7` |
@@ -13,6 +14,103 @@ Pull request [#22528](https://github.com/esphome/esphome/pull/22528) was closed 
 Within the evening tests the subsections follow the order of time. Sections 1 to 6 are the report on #22528 from 2026-11-28 and are unchanged.
 
 All numbers come from the logs in [`logs/`](logs/). The firmware that produced each log is listed in [`tests/README.md`](tests/README.md).
+
+## Tests of 2026-12-01: suite on head c9c49c89, output platform, esp_dmx fix
+
+On 2026-12-01 I made three kinds of tests. Part A runs the head `c9c49c89` of #23521 through a test suite that I wrote so that a new head can be checked with one command. Part B tests a new output platform (`output: platform: dmx`) that I propose as an addition to the component. Part C tests a fix for the crash in `esp_dmx` that the RDM test of #23522 showed (`GET QUEUED_MESSAGE`).
+
+All runs use the same two boards as in the tests above (classic ESP32 DevKit, isolated RS-485 transceiver, one DMX cable, terminated at both ends). The first board is normally used for another purpose of mine. During all runs it carried a test sender, and no fixture or other DMX device was connected. The test senders write only slots from 30 upwards, and the receiver adds up slots 1 to 13 every second. The sum was 0 in every log. The state of the first board was saved before the runs and compared with the saved state afterwards, without differences.
+
+### A. Test suite on head c9c49c89 of pull request #23521
+
+**What was tested.** The head `c9c49c89` of branch `dmx-core` of #23521, installed directly from the commit. `esp_dmx` was at `bec2584e`, which is a different commit from the `56a9ba4e` of the earlier tests. This head has no RDM option.
+
+**How.** The suite builds the test firmware from templates (one per stage, [`tests/suite_c9c49c89/`](tests/suite_c9c49c89/)), flashes it to the two boards, runs the stages one after the other, and writes an evaluation per stage. It also runs configuration cases and compile cases, which need no hardware. The step stages (k12, t10, k11, t13a, t13b) send a list of actions to the sender (a channel number or a value) and compare the last measured line of the receiver after each action with an expected value. I have not published the program `suite.py` itself. The templates, the logs and the two reports are published.
+
+**Result: all 10 hardware stages passed.**
+
+| Stage | What is checked | Measured |
+|---|---|---|
+| t1 | A light fade does not slow down the main loop | difference of the loop interval between fade and steady state 0.29 ms (limit 5 ms), no `wait_sent false`, 30.9 frames/s steady and 30.5 frames/s during the fade |
+| t2 | `tx_interval: 1s` is kept during a fade | 0.99 frames/s steady, 0.79 frames/s during the fade |
+| t9 | A hub in mode `tx` without light and number sends by itself | 30.8 frames/s (2,218 frames) |
+| t8 | Signal pause with `timeout: 5s` | sensors show -1 after 5.3 s, the warning `DMX input timeout` twice, value 77 again 0.3 s after the pause |
+| t8_aus | Signal pause without `timeout` | sensor stays 77, no warning |
+| k12 | Channel never received, short frames only | 5 of 5 checks passed (NaN for a channel that was never received, 222 and 111 on channels 24 and 20 in 25-slot frames) |
+| t10 | Number platform and `channel_id` | 18 of 18 checks passed (0 to 255 arrive, 256 and -1 are discarded, 12.5 becomes 12, channels 0, 513 and 1.5 give NaN) |
+| k11 | Short frames after full frames | 5 of 5 checks passed (the last value is kept on channels 30 and 60) |
+| t13a | Receiver on UART 2 | 2 of 2 checks passed |
+| t13b | Sender on UART 2 | 4 of 4 checks passed |
+
+All 34 single checks of the step stages passed. The 9 test firmwares were built at the first attempt. The 21 configuration cases (V1 to V12 with their variants, M1 to M5) and the 6 compile cases (K1 to K6) gave the expected result. The configuration cases are the same files as in [`tests/followup_validation_c9f641b7/`](tests/followup_validation_c9f641b7/). The guard on slots 1 to 13 reported 0 violations in 10 sender logs.
+
+**Frame rate in t9.** `tx_interval` was 25 ms, which would give 40 frames/s. The receiver counted 30.8 frames/s. The main loop of ESPHome ran every 16.1 to 16.8 ms on both boards (measured). My reading of the code, which I did not check with a change, is that the hub tests `tx_interval` only once per pass of this loop. An interval of 25 ms then takes two passes, about 32 ms, which is 31 frames/s and agrees with the measurement. If this reading is right, it concerns the hub in general and not only this test.
+
+**First evaluation and correction.** The first evaluation of the same logs (2026-12-01 14:56, [`tests/suite_c9c49c89_first-evaluation_de.md`](tests/suite_c9c49c89_first-evaluation_de.md)) showed 2 failed stages (k12, k11), 3 incomplete stages (t10, t13a, t13b) and 7 single checks that failed or had no data. The cause was in my suite and not in the component. Five checks found no measured line in their time window. At the start of k12, the evaluation compared the receiver value `-9` with NaN. `-9` is the start value of my receiver for "nothing published yet". The corrected evaluation treats it as "no value", which is what the expectation NaN means for a channel that was never received. At the start of k11, the check compared a value that belonged to the following step (222 instead of 77). I corrected the windows and the comparison and evaluated the same logs again (14:58, [`tests/suite_c9c49c89_report_de.md`](tests/suite_c9c49c89_report_de.md)). No hardware run was repeated. Both reports are kept, and the second one is the result shown above.
+
+The logs are `logs/pr23521_suite_c9c49c89_*`. The files `lauf_<stage>_sender`, `_empfaenger` and `_schritte` are the raw logs, `auswertung_<stage>` is the evaluation per stage, `pruefen.json` holds the result of the configuration and compile cases, and `bau_*_esp_dmx_stand.txt` shows the `esp_dmx` version of each build. In `pruefen.json`, the field `fehlerzeile` of the compile cases contains the line `fatal error: bits/c++config.h: No such file or directory`. It is not an error of these builds: ESPHome prints it as an example in its warning about long paths on Windows, and the suite picked it up. All six compile cases ended with exit code 0 and the expected result. The suite now fills this field only for builds that fail.
+
+### B. New output platform `output: platform: dmx`
+
+**What was tested.** A platform `output: platform: dmx` that writes one slot of the DMX frame from a float output. With it, the standard ESPHome light and fan platforms and the settings `min_power`, `max_power`, `zero_means_zero` and `inverted` can drive DMX slots. The code is in the branch [`dmx-output`](https://github.com/RamsetTV/esphome/tree/dmx-output) of my fork. The difference to the head of the author is [`c9c49c89...dmx-output`](https://github.com/RamsetTV/esphome/compare/c9c49c89a77727ea38431ec2aa49f45fd5ffc888...dmx-output). The sender firmware [`nt15tx.yaml`](tests/output_platform_t15/nt15tx.yaml) uses this component. The receiver [`nt15rx.yaml`](tests/output_platform_t15/nt15rx.yaml) uses the unchanged component of head `c9c49c89`.
+
+**Method.** One cycle of the sender has 301 steps and takes about 58 s: 20 fixed levels, a sweep of the levels k/255 for k = 0 to 255 (0.12 s per step), 20 random levels per output, and a light fade from 0 to 100 % in 5 s with a hold and a fade back. `tx_interval` is 25 ms. 13 outputs on slots 30 to 42 have different settings (for example `min_power: 0.1` with `max_power: 0.9`, `inverted`, `zero_means_zero`). A mono light, an RGB light, a CW/WW light, a light with colour temperature and a fan use slots 43 to 51. Two marker slots (52 and 53) carry the step number and the phase. At every change of the marker, the receiver logs a copy of the whole frame, so that the level written by the sender and the received byte come from the same frame. The expected byte is `lroundf(state * 255)` in `float`, with `state` computed as ESPHome does it (clamp, then `min_power` and `max_power`, then `inverted`). The capture took 200 s, which covers 3 cycles. The program that evaluates the logs is [`t15_auswerten.py`](tests/output_platform_t15/t15_auswerten.py).
+
+**Result.**
+
+| Item | Measured |
+|---|---|
+| Values compared (13 outputs) | 13,455 |
+| Exactly as expected | 13,424 |
+| One step above the model | 31 |
+| Sweep on slot 30 | 256 of 256 byte values seen |
+| Lights and fan, 3 cycles | Full: mono 255, RGB 255/255/255, CW 255 and WW 99, colour temperature brightness 255, fan 255. Off: all 0, except the colour temperature slot 49, which stays at 71. Fan at 40 % gives 102, at 100 % gives 255. All as expected in 3 of 3 cycles |
+| Fades, 6 evaluated (3 up, 3 down) | 0 steps backwards, mono and RGB identical |
+
+The 31 values one step above my model all lie on slot 31 (`min_power: 0.1`, `max_power: 0.9`). With real numbers, each of them would be exactly `n + 0.5`. For example, level 10/255 gives 0.8 · 10 + 25.5 = 33.5. I recomputed all 31 with the exact `float` values. All lie within 6.2e-7 of `n + 0.5`, 27 on or just above and 4 just below. The `float` rounding decides in this range, and the board sent the upper value every time. My model rounds each intermediate step separately and gave the lower value. I suspect, without having checked it, that the ESP computes `state * (max - min) + min` as a fused multiply-add with a single rounding. I therefore count these 31 values as correct within the `float` rounding, and the table shows them separately. My first note on this ([`tests/output_platform_t15_recheck_de.md`](tests/output_platform_t15_recheck_de.md)) said "exactly `n + 0.5`" and "the board rounds mathematically correctly". This was too strong, and the note was corrected in the same session.
+
+**The automatic verdict is FAIL.** The first evaluation ([`logs/pr23521_output_t15_ausgabe_evaluation-first.txt`](logs/pr23521_output_t15_ausgabe_evaluation-first.txt)) ends with `VERDIKT T15 ausgabe: FAIL`. The evaluation that counts the 31 values separately ([`logs/pr23521_output_t15_ausgabe_evaluation.txt`](logs/pr23521_output_t15_ausgabe_evaluation.txt)) has 0 deviations and still ends with FAIL. The remaining reasons all concern the frame rate: a median of 19 frames/s instead of at least 30, a minimum of 11 frames/s instead of at least 20, 71 of 1,106 steps without a snapshot (6 %, limit 2 %), and no complete cycle (at least 299 of 301 steps required). These limits were assumptions of my test design. My receiver cannot reach them with either sender:
+
+| Sender, same receiver | Median frames/s counted | Steps without snapshot |
+|---|---|---|
+| output platform (this test) | 19 | 71 of 1,106 |
+| `dmx512` component (comparison below) | 13 | 51 of 1,421 |
+
+The receiver of the author takes at most one frame per pass of the loop (`dmx_receive_num(..., 1)`), and the loop takes about 17 ms (17.2 ms mean in both runs). It therefore counts far fewer frames than are sent. This cause is my reading and is not verified. The values that were received are correct. The missing snapshots are steps of 0.12 s in the sweep, at about 19 received frames/s. The comparison therefore covers 1,035 of 1,106 steps. The effective send interval of about 32 ms instead of 25 ms is the one explained in part A. It comes from the hub of the author and not from the output platform.
+
+**Comparison with `dmx512`.** [`nt15tx_dmx512.yaml`](tests/output_platform_t15/nt15tx_dmx512.yaml) sends the same steps with the component `andyboeh/esphome-dmx512` (commit `648f03c0`, `periodic_update: true`, `update_interval: 30`), without lights and fan. The output platform rounds and `dmx512` truncates, so they differ by at most one step. I compared the `dmx512` run with its truncation model `(uint16_t)(state * 65535) >> 8`: 0 deviations in 17,810 values, and 256 of 256 byte values in the sweep.
+
+The logs are `logs/pr23521_output_t15_ausgabe_*` and `logs/pr23521_output_t15_dmx512_*`. The suffixes `_sender` and `_empfaenger` mark the raw logs, and `_evaluation` and `_evaluation-first` the evaluations.
+
+### C. Fix for the crash on `GET QUEUED_MESSAGE` (esp_dmx#229)
+
+**Cause and fix.** In the RDM test of #23522 (below), `GET QUEUED_MESSAGE` restarted the responder. My reading of the source is that the handler registers the request format of this parameter as `NULL`, reads one byte of request data with it, and `rdm_format_encode` then reads through the `NULL` pointer. The fix has two changes. The registration gets the format `"b$"` (one byte), and `rdm_read_pd` returns an error when a destination is given and the format is `NULL`, so that the responder answers with a NACK instead of crashing. The patch is [`fix_229.patch`](tests/esp_dmx_229_fix/fix_229.patch). The explanation is [`tests/esp_dmx_229_explanation_de.md`](tests/esp_dmx_229_explanation_de.md). It also lists all other places where a handler reads request data with a registered format, and none has the same problem. I did not confirm the cause with a debugger. The test below shows only that the restart is gone with the patch.
+
+**What was tested.** The responder is the firmware [`nt14rx_fix.yaml`](tests/esp_dmx_229_fix/nt14rx_fix.yaml): head `cacef21a` of #23522 with RDM switched on, as in the RDM test below. `esp_dmx` came from a local copy with the patch, based on `bec2584e`. The controller is the RDM console of the RDM test ([`tests/rdm23522_console.yaml`](tests/rdm23522_console.yaml)). It sends `GET QUEUED_MESSAGE` with status type `0x02` after about 90 s and then every 40 s. Each of the two runs lasted about 5.5 min. The RDM test used `esp_dmx` at `56a9ba4e` and this test uses `bec2584e` with the patch, so the two series differ in this point. I did not run the unpatched `bec2584e` with this firmware.
+
+**Result.**
+
+| Setup | `GET QUEUED_MESSAGE` requests | Answers | Restarts of the responder |
+|---|---|---|---|
+| with the fix, run 1 and run 2 | 4 and 8 (12 in total) | 11 ACK (empty queue), 1 without answer | 0 |
+| `esp_dmx` unchanged, run 3 of the RDM test | 4 | 0 (4 times `KEINE_ANTWORT`) | 4 |
+| `queue_size_max = 0`, run 4 of the RDM test | 4 | 4 NACK `UNKNOWN_PID` | 0 |
+
+Over runs 1 to 3 of the RDM test, the unchanged `esp_dmx` caused 13 restarts in 14 evaluable requests.
+
+With the fix, the uptime counter of the responder rose without a reset in both runs, and the logs contain no `Guru Meditation`, `LoadProhibited` or `Backtrace`. The one request without an answer is the first request of run 1. The console logged it in the same millisecond as the step before it. I assume that the console did not wait for the answer. The responder did not restart. I did not investigate this request further.
+
+Not tested: RDM controllers other than my own console, and status types other than `0x02`. The patch has not been reviewed by the author of `esp_dmx`. The component of the responder (`komponente_fix`, a local copy of the component at `cacef21a`) is not published here.
+
+The logs are `logs/rdm23522_fix229_run1_*` and `logs/rdm23522_fix229_run2_*` with the suffixes `_console` and `_responder`. The RDM UID of the responder is replaced by `<uid>` and an address of the API client by `<ip>`. The logs without the fix are [`logs/rdm23522_run1_responder.txt`](logs/rdm23522_run1_responder.txt) to [`logs/rdm23522_run3_responder.txt`](logs/rdm23522_run3_responder.txt). The run with `queue_size_max = 0` is [`logs/rdm23522_run4_queue0_responder.txt`](logs/rdm23522_run4_queue0_responder.txt).
+
+### Not covered by the tests of 2026-12-01
+
+- The program `suite.py` is not published. The RDM stage of the suite was not run, because the head `c9c49c89` has no RDM option.
+- The output platform was tested on the classic ESP32 with one hub on UART 1, and without the `dmx` light platform on the same hub.
+- The frame loss of the receiver and the send interval of about 32 ms are observations. Their causes are not verified.
+- The longest capture lasted 200 s. There was no long-term run.
+- The comments in the new test files of this section are in German, unlike the comments in the files above.
 
 ## RDM test of pull request #23522 (2026-11-30)
 
@@ -683,10 +781,13 @@ These values show the following:
 - The retest of 2026-11-29 was prepared, run and evaluated with AI assistance as well. The runs were automated. I set up the boards and the wiring beforehand.
 - The follow-up tests of 2026-11-30 were prepared, run and evaluated with AI assistance as well. The runs were automated. I set up the boards and the wiring beforehand. The code review that led to T7, T8 and T9 was also done with AI assistance. It is based on reading the source code only. I checked the claims that I report here on the hardware. The claim that short frames are lost did not hold up.
 
+- The tests of 2026-12-01 (suite, output platform, `esp_dmx` fix) were prepared, run and evaluated with AI assistance as well, and so were the programs in `tests/suite_c9c49c89/`, `tests/output_platform_t15/` and the patch `tests/esp_dmx_229_fix/fix_229.patch`. The runs were automated, and they ran on my own two boards. I set up the boards and the wiring beforehand.
+
 ## 8. Contents of this repository
 
 - [`components/dmx512_rx/`](components/dmx512_rx/) – my receive component
 - [`tests/`](tests/) – all test configurations and check programs (senders, receivers, sample checker). The files ending in `_pr23521` and `ir-rf-dmx-test5_wifi.yaml` belong to the retest. The files starting with `followup_`, `dmx_nachtest.h` and `dmx_nachtest2.h` belong to the follow-up tests, with the two diffs of T4b and T5. The evening tests of 2026-11-30 add the files `followup_*_patched*.yaml`, `followup_t10_*.yaml`, `followup_*.patch`, the report `followup_validation_report.md` and the folder `followup_validation/`. The regression test of head `c9f641b7` adds `followup_c9f641b7_*.yaml`, `followup_c9f641b7_proposal.patch`, `followup_validation_c9f641b7_report.md` and the folder `followup_validation_c9f641b7/`.
+- The tests of 2026-12-01 add the folders [`tests/suite_c9c49c89/`](tests/suite_c9c49c89/) (templates of the suite), [`tests/output_platform_t15/`](tests/output_platform_t15/) (firmware and evaluation program for the output platform) and [`tests/esp_dmx_229_fix/`](tests/esp_dmx_229_fix/) (patch and responder firmware), the German reports `tests/suite_c9c49c89_*_de.md`, `tests/output_platform_t15_recheck_de.md` and `tests/esp_dmx_229_explanation_de.md`, and the logs `logs/pr23521_suite_c9c49c89_*`, `logs/pr23521_output_t15_*` and `logs/rdm23522_fix229_*`.
 - [`pr22528_local_changes/`](pr22528_local_changes/) – the two diagnostic patches (used for #22528 only)
 - [`logs/`](logs/) – the logs of all runs named above. The logs of the retest start with `pr23521_`, those of the follow-up tests with `pr23521_followup_`.
 

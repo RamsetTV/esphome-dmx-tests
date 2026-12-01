@@ -1,0 +1,255 @@
+# =====================================================================
+#  T15 | Empfaenger (Platine 2): Kern-Komponente dmx von Koen (Kopf c9c49c89), mode rx, KEINE lokale Komponente.
+#  Feste Sensoren Kanal 30..53 (internal), on_raw_value -> t15_raw() (Aenderungen, Abbild bei Markerwechsel, Rahmen je Sekunde).
+#  Zeilen: T15RXC (Aenderungen), T15SNAP (Abbild je Schritt), T15RX: (je Sekunde), LOOP: (Schleifenabstand).
+# =====================================================================
+esphome:
+  name: ir-rf-nt15rx
+  friendly_name: T15 Empfaenger
+  includes:
+    - dmx_nachtest.h
+    - t15_rx.h
+  on_loop:
+    then:
+      - lambda: |-
+          nt_loop_probe();
+          t15_rx_flush();
+  on_boot:
+    priority: -100
+    then:
+      - lambda: |-
+          ESP_LOGI("dmxtest", "KONFIG: ir-rf-nt15rx | T15");
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+logger:
+  level: INFO
+  baud_rate: 0
+  logs:
+    sensor: WARN
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  reboot_timeout: 0s
+
+api:
+  reboot_timeout: 0s
+
+ota:
+  - platform: esphome
+  - platform: web_server
+
+web_server:
+  port: 80
+
+dmx:
+  id: dmx_bus
+  mode: rx
+  uart_num: 1
+  tx_pin: 17
+  rx_pin: 16
+  rts_pin: 4
+
+sensor:
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 30
+    name: "K30"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 30, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 31
+    name: "K31"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 31, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 32
+    name: "K32"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 32, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 33
+    name: "K33"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 33, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 34
+    name: "K34"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 34, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 35
+    name: "K35"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 35, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 36
+    name: "K36"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 36, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 37
+    name: "K37"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 37, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 38
+    name: "K38"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 38, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 39
+    name: "K39"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 39, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 40
+    name: "K40"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 40, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 41
+    name: "K41"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 41, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 42
+    name: "K42"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 42, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 43
+    name: "K43"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 43, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 44
+    name: "K44"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 44, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 45
+    name: "K45"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 45, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 46
+    name: "K46"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 46, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 47
+    name: "K47"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 47, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 48
+    name: "K48"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 48, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 49
+    name: "K49"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 49, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 50
+    name: "K50"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 50, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 51
+    name: "K51"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 51, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 52
+    name: "K52"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 52, x);
+  - platform: dmx
+    dmx_id: dmx_bus
+    channel: 53
+    name: "K53"
+    internal: true
+    on_raw_value:
+      then:
+        - lambda: t15_raw(id(dmx_bus), 53, x);
+
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          t15_rx_sekunde(id(dmx_bus));

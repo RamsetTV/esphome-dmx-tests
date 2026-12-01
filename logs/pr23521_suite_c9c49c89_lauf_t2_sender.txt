@@ -1,0 +1,726 @@
+# Stufe t2 | Start 2026-12-01 14:39:33 | Sender: ir-rf-su-t2tx, ESPHome 2026.12.0-dev, uebersetzt 2026-12-01 14:28:33 +0100 | Empfaenger: ir-rf-dmx-test12rx, ESPHome 2026.11.1, uebersetzt 2026-11-28 16:40:54 +0100 | Dauer 130 s
+2026-12-01 14:39:34.491 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=21.24 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.11 ms
+2026-12-01 14:39:35.494 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=27.11 ms
+2026-12-01 14:39:36.293 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   web_server: count=162, avg=0.056ms, max=4.22ms, total=9.1ms
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.021ms, max=2.49ms, total=6.5ms
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   dmx: count=311, avg=0.004ms, max=0.22ms, total=1.2ms
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.08ms, total=1.0ms
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.5ms
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   interval: count=5, avg=0.085ms, max=0.15ms, total=0.4ms
+2026-12-01 14:39:36.294 [I][runtime_stats:056]:   safe_mode: count=311, avg=0.001ms, max=0.02ms, total=0.4ms
+2026-12-01 14:39:36.294 [I][runtime_stats:070]:   main_loop: iters=318, active_avg=0.074ms, active_max=4.52ms, active_total=23.6ms, overhead_total=4.4ms
+2026-12-01 14:39:36.294 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.2ms, inter_component=2.6ms
+2026-12-01 14:39:36.294 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   wifi: count=931, avg=0.018ms, max=9.88ms, total=16.9ms
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   esphome.coroutine: count=931, avg=0.013ms, max=2.49ms, total=12.2ms
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   api: count=931, avg=0.012ms, max=4.19ms, total=10.8ms
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   web_server: count=164, avg=0.056ms, max=4.22ms, total=9.1ms
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   dmx: count=931, avg=0.004ms, max=0.46ms, total=4.0ms
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   interval: count=15, avg=0.117ms, max=0.59ms, total=1.7ms
+2026-12-01 14:39:36.302 [I][runtime_stats:095]:   safe_mode: count=931, avg=0.001ms, max=0.04ms, total=1.2ms
+2026-12-01 14:39:36.302 [I][runtime_stats:105]:   main_loop: iters=950, active_avg=0.082ms, active_max=10.19ms, active_total=77.5ms, overhead_total=14.3ms
+2026-12-01 14:39:36.302 [I][runtime_stats:116]:   main_loop_overhead_section: before=4.8ms, tail=2.1ms, inter_component=7.4ms
+2026-12-01 14:39:36.410 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (16 Pruefungen, Verletzungen 0)
+2026-12-01 14:39:36.508 [I][dmxtest:048]: LOOP: n=62 mittel=16.34 ms max=30.03 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=30.03 ms
+2026-12-01 14:39:37.522 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.03 ms
+2026-12-01 14:39:38.541 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.03 ms
+2026-12-01 14:39:39.564 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.03 ms
+2026-12-01 14:39:39.920 [W][app:191]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+2026-12-01 14:39:39.920 [W][app:203]: Chip rev >= 3.0 detected. Set minimum_chip_revision: "3.1" under esp32 > framework > advanced to reduce binary size
+2026-12-01 14:39:39.920 [W][app:230]: Bootloader supports SRAM1 as IRAM (+40KB). Set sram1_as_iram: true under esp32 > framework > advanced
+2026-12-01 14:39:40.565 [I][dmxtest:048]: LOOP: n=62 mittel=16.35 ms max=27.29 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=30.03 ms
+2026-12-01 14:39:41.312 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:39:41.315 [I][runtime_stats:056]:   esphome.coroutine: count=309, avg=0.044ms, max=3.67ms, total=13.5ms
+2026-12-01 14:39:41.315 [I][runtime_stats:056]:   web_server: count=309, avg=0.029ms, max=1.44ms, total=9.1ms
+2026-12-01 14:39:41.316 [I][runtime_stats:056]:   api: count=309, avg=0.026ms, max=5.90ms, total=7.9ms
+2026-12-01 14:39:41.316 [I][runtime_stats:056]:   interval: count=5, avg=0.398ms, max=1.72ms, total=2.0ms
+2026-12-01 14:39:41.316 [I][runtime_stats:056]:   wifi: count=309, avg=0.005ms, max=0.06ms, total=1.6ms
+2026-12-01 14:39:41.316 [I][runtime_stats:056]:   dmx: count=309, avg=0.005ms, max=0.27ms, total=1.6ms
+2026-12-01 14:39:41.316 [I][runtime_stats:056]:   safe_mode: count=309, avg=0.002ms, max=0.02ms, total=0.6ms
+2026-12-01 14:39:41.316 [I][runtime_stats:070]:   main_loop: iters=312, active_avg=0.134ms, active_max=6.15ms, active_total=41.7ms, overhead_total=5.4ms
+2026-12-01 14:39:41.316 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.4ms, tail=0.2ms, inter_component=2.9ms
+2026-12-01 14:39:41.316 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   esphome.coroutine: count=1240, avg=0.021ms, max=3.67ms, total=25.7ms
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   api: count=1240, avg=0.015ms, max=5.90ms, total=18.7ms
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   wifi: count=1240, avg=0.015ms, max=9.88ms, total=18.5ms
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   web_server: count=473, avg=0.038ms, max=4.22ms, total=18.2ms
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   dmx: count=1240, avg=0.005ms, max=0.46ms, total=5.6ms
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   interval: count=20, avg=0.187ms, max=1.72ms, total=3.7ms
+2026-12-01 14:39:41.335 [I][runtime_stats:095]:   safe_mode: count=1240, avg=0.001ms, max=0.04ms, total=1.8ms
+2026-12-01 14:39:41.335 [I][runtime_stats:105]:   main_loop: iters=1262, active_avg=0.094ms, active_max=10.19ms, active_total=119.2ms, overhead_total=19.8ms
+2026-12-01 14:39:41.335 [I][runtime_stats:116]:   main_loop_overhead_section: before=7.2ms, tail=2.2ms, inter_component=10.4ms
+2026-12-01 14:39:41.409 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (21 Pruefungen, Verletzungen 0)
+2026-12-01 14:39:41.573 [I][dmxtest:048]: LOOP: n=61 mittel=16.54 ms max=38.08 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:42.589 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=20.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:43.604 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=20.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:44.628 [I][dmxtest:048]: LOOP: n=64 mittel=15.81 ms max=20.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+# Messfenster beginnt 2026-12-01 14:39:47.294
+2026-12-01 14:39:47.653 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=20.63 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:48.657 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:49.677 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:50.686 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:51.310 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   web_server: count=243, avg=0.044ms, max=3.54ms, total=10.7ms
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.032ms, max=2.34ms, total=10.1ms
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   dmx: count=311, avg=0.005ms, max=0.29ms, total=1.6ms
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.06ms, total=1.0ms
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.5ms
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   interval: count=5, avg=0.100ms, max=0.23ms, total=0.5ms
+2026-12-01 14:39:51.321 [I][runtime_stats:056]:   safe_mode: count=311, avg=0.001ms, max=0.01ms, total=0.4ms
+2026-12-01 14:39:51.321 [I][runtime_stats:070]:   main_loop: iters=314, active_avg=0.094ms, active_max=4.28ms, active_total=29.4ms, overhead_total=4.5ms
+2026-12-01 14:39:51.321 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.9ms, tail=0.1ms, inter_component=2.6ms
+2026-12-01 14:39:51.322 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   esphome.coroutine: count=1862, avg=0.028ms, max=3.67ms, total=52.1ms
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   web_server: count=987, avg=0.038ms, max=4.22ms, total=37.2ms
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   api: count=1862, avg=0.015ms, max=5.90ms, total=27.4ms
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   wifi: count=1862, avg=0.011ms, max=9.88ms, total=20.9ms
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   dmx: count=1862, avg=0.005ms, max=0.46ms, total=9.0ms
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   interval: count=30, avg=0.251ms, max=3.01ms, total=7.5ms
+2026-12-01 14:39:51.325 [I][runtime_stats:095]:   safe_mode: count=1862, avg=0.001ms, max=0.04ms, total=2.6ms
+2026-12-01 14:39:51.325 [I][runtime_stats:105]:   main_loop: iters=1892, active_avg=0.102ms, active_max=10.19ms, active_total=193.6ms, overhead_total=29.3ms
+2026-12-01 14:39:51.325 [I][runtime_stats:116]:   main_loop_overhead_section: before=11.1ms, tail=2.6ms, inter_component=15.6ms
+2026-12-01 14:39:51.494 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (31 Pruefungen, Verletzungen 0)
+2026-12-01 14:39:51.494 [I][dmxtest:092]: PHASE fade_ab (Uebergang 6s)
+2026-12-01 14:39:51.695 [I][dmxtest:048]: LOOP: n=61 mittel=16.39 ms max=30.09 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:52.698 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:53.714 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:54.727 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:55.743 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:56.334 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:39:56.334 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.041ms, max=2.42ms, total=12.7ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   web_server: count=311, avg=0.034ms, max=1.75ms, total=10.4ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   light: count=305, avg=0.022ms, max=0.19ms, total=6.6ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   interval: count=5, avg=0.665ms, max=3.06ms, total=3.3ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   dmx: count=310, avg=0.005ms, max=0.24ms, total=1.6ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.04ms, total=1.1ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.04ms, total=0.6ms
+2026-12-01 14:39:56.335 [I][runtime_stats:056]:   safe_mode: count=310, avg=0.001ms, max=0.01ms, total=0.4ms
+2026-12-01 14:39:56.335 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.136ms, active_max=3.18ms, active_total=42.9ms, overhead_total=6.2ms
+2026-12-01 14:39:56.335 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=1.3ms, inter_component=3.0ms
+2026-12-01 14:39:56.335 [I][runtime_stats:087]:  Total stats (since boot): 8 active components
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   esphome.coroutine: count=2172, avg=0.030ms, max=3.67ms, total=64.8ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   web_server: count=1298, avg=0.037ms, max=4.22ms, total=47.7ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   api: count=2172, avg=0.013ms, max=5.90ms, total=28.0ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   wifi: count=2172, avg=0.010ms, max=9.88ms, total=22.0ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   light: count=679, avg=0.020ms, max=0.26ms, total=13.8ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   interval: count=35, avg=0.310ms, max=3.06ms, total=10.8ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   dmx: count=2172, avg=0.005ms, max=0.46ms, total=10.6ms
+2026-12-01 14:39:56.335 [I][runtime_stats:095]:   safe_mode: count=2172, avg=0.001ms, max=0.04ms, total=3.0ms
+2026-12-01 14:39:56.335 [I][runtime_stats:105]:   main_loop: iters=2208, active_avg=0.107ms, active_max=10.19ms, active_total=236.4ms, overhead_total=35.4ms
+2026-12-01 14:39:56.404 [I][runtime_stats:116]:   main_loop_overhead_section: before=12.9ms, tail=3.9ms, inter_component=18.6ms
+2026-12-01 14:39:56.515 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (36 Pruefungen, Verletzungen 0)
+2026-12-01 14:39:56.746 [I][dmxtest:048]: LOOP: n=61 mittel=16.46 ms max=32.07 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:57.746 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:58.760 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:39:59.414 [I][dmxtest:095]: PHASE ruhe_tief
+2026-12-01 14:39:59.783 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:00.793 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:01.344 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.041ms, max=2.47ms, total=12.8ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   web_server: count=310, avg=0.033ms, max=2.64ms, total=10.2ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   interval: count=5, avg=0.639ms, max=1.72ms, total=3.2ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   light: count=67, avg=0.027ms, max=0.18ms, total=1.8ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   dmx: count=310, avg=0.005ms, max=0.24ms, total=1.6ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.05ms, total=1.1ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.03ms, total=0.6ms
+2026-12-01 14:40:01.346 [I][runtime_stats:056]:   safe_mode: count=310, avg=0.001ms, max=0.02ms, total=0.4ms
+2026-12-01 14:40:01.346 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.117ms, active_max=2.92ms, active_total=36.7ms, overhead_total=5.0ms
+2026-12-01 14:40:01.346 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.0ms, tail=0.3ms, inter_component=2.7ms
+2026-12-01 14:40:01.346 [I][runtime_stats:087]:  Total stats (since boot): 8 active components
+2026-12-01 14:40:01.346 [I][runtime_stats:095]:   esphome.coroutine: count=2482, avg=0.031ms, max=3.67ms, total=77.6ms
+2026-12-01 14:40:01.346 [I][runtime_stats:095]:   web_server: count=1608, avg=0.036ms, max=4.22ms, total=57.9ms
+2026-12-01 14:40:01.346 [I][runtime_stats:095]:   api: count=2482, avg=0.012ms, max=5.90ms, total=28.6ms
+2026-12-01 14:40:01.346 [I][runtime_stats:095]:   wifi: count=2482, avg=0.009ms, max=9.88ms, total=23.1ms
+2026-12-01 14:40:01.346 [I][runtime_stats:095]:   light: count=746, avg=0.021ms, max=0.26ms, total=15.6ms
+2026-12-01 14:40:01.346 [I][runtime_stats:095]:   interval: count=40, avg=0.351ms, max=3.06ms, total=14.0ms
+2026-12-01 14:40:01.347 [I][runtime_stats:095]:   dmx: count=2482, avg=0.005ms, max=0.46ms, total=12.2ms
+2026-12-01 14:40:01.347 [I][runtime_stats:095]:   safe_mode: count=2482, avg=0.001ms, max=0.04ms, total=3.4ms
+2026-12-01 14:40:01.347 [I][runtime_stats:105]:   main_loop: iters=2523, active_avg=0.108ms, active_max=10.19ms, active_total=273.2ms, overhead_total=40.4ms
+2026-12-01 14:40:01.354 [I][runtime_stats:116]:   main_loop_overhead_section: before=14.9ms, tail=4.2ms, inter_component=21.3ms
+2026-12-01 14:40:01.422 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (41 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:01.804 [I][dmxtest:048]: LOOP: n=62 mittel=16.37 ms max=31.09 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:02.860 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.22 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:03.832 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=18.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:04.842 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:05.860 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:06.350 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.037ms, max=2.36ms, total=11.4ms
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   web_server: count=311, avg=0.034ms, max=1.64ms, total=10.6ms
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   interval: count=5, avg=0.398ms, max=1.74ms, total=2.0ms
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   dmx: count=310, avg=0.005ms, max=0.21ms, total=1.5ms
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.04ms, total=1.1ms
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.03ms, total=0.7ms
+2026-12-01 14:40:06.447 [I][runtime_stats:056]:   safe_mode: count=310, avg=0.001ms, max=0.01ms, total=0.4ms
+2026-12-01 14:40:06.447 [I][runtime_stats:070]:   main_loop: iters=314, active_avg=0.103ms, active_max=2.51ms, active_total=32.4ms, overhead_total=4.6ms
+2026-12-01 14:40:06.447 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.1ms, inter_component=2.7ms
+2026-12-01 14:40:06.447 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   esphome.coroutine: count=2792, avg=0.032ms, max=3.67ms, total=89.0ms
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   web_server: count=1919, avg=0.036ms, max=4.22ms, total=68.5ms
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   api: count=2792, avg=0.010ms, max=5.90ms, total=29.3ms
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   wifi: count=2792, avg=0.009ms, max=9.88ms, total=24.2ms
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   interval: count=45, avg=0.356ms, max=3.06ms, total=16.0ms
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   dmx: count=2792, avg=0.005ms, max=0.46ms, total=13.7ms
+2026-12-01 14:40:06.447 [I][runtime_stats:095]:   safe_mode: count=2792, avg=0.001ms, max=0.04ms, total=3.8ms
+2026-12-01 14:40:06.447 [I][runtime_stats:105]:   main_loop: iters=2837, active_avg=0.108ms, active_max=10.19ms, active_total=305.5ms, overhead_total=45.0ms
+2026-12-01 14:40:06.447 [I][runtime_stats:116]:   main_loop_overhead_section: before=16.7ms, tail=4.3ms, inter_component=24.0ms
+2026-12-01 14:40:06.465 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (46 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:06.866 [I][dmxtest:048]: LOOP: n=62 mittel=16.29 ms max=29.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:07.897 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:08.897 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:09.906 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:10.920 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:11.340 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.039ms, max=2.37ms, total=12.2ms
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   web_server: count=310, avg=0.028ms, max=1.50ms, total=8.8ms
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   interval: count=5, avg=0.420ms, max=1.84ms, total=2.1ms
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   dmx: count=310, avg=0.005ms, max=0.21ms, total=1.5ms
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.04ms, total=1.2ms
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.04ms, total=0.7ms
+2026-12-01 14:40:11.356 [I][runtime_stats:056]:   safe_mode: count=310, avg=0.001ms, max=0.01ms, total=0.4ms
+2026-12-01 14:40:11.356 [I][runtime_stats:070]:   main_loop: iters=314, active_avg=0.100ms, active_max=2.52ms, active_total=31.4ms, overhead_total=4.5ms
+2026-12-01 14:40:11.356 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.1ms, inter_component=2.7ms
+2026-12-01 14:40:11.356 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   esphome.coroutine: count=3102, avg=0.033ms, max=3.67ms, total=101.2ms
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   web_server: count=2229, avg=0.035ms, max=4.22ms, total=77.3ms
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   api: count=3102, avg=0.010ms, max=5.90ms, total=30.0ms
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   wifi: count=3102, avg=0.008ms, max=9.88ms, total=25.4ms
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   interval: count=50, avg=0.363ms, max=3.06ms, total=18.1ms
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   dmx: count=3102, avg=0.005ms, max=0.46ms, total=15.2ms
+2026-12-01 14:40:11.361 [I][runtime_stats:095]:   safe_mode: count=3102, avg=0.001ms, max=0.04ms, total=4.2ms
+2026-12-01 14:40:11.361 [I][runtime_stats:105]:   main_loop: iters=3151, active_avg=0.107ms, active_max=10.19ms, active_total=336.9ms, overhead_total=49.5ms
+2026-12-01 14:40:11.361 [I][runtime_stats:116]:   main_loop_overhead_section: before=18.5ms, tail=4.4ms, inter_component=26.6ms
+2026-12-01 14:40:11.463 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (51 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:12.108 [I][dmxtest:048]: LOOP: n=62 mittel=16.37 ms max=31.09 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:12.946 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.02 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:13.971 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:14.974 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:15.990 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:16.350 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.039ms, max=2.32ms, total=12.0ms
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   web_server: count=311, avg=0.034ms, max=1.64ms, total=10.7ms
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   dmx: count=310, avg=0.005ms, max=0.22ms, total=1.5ms
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   interval: count=5, avg=0.285ms, max=1.16ms, total=1.4ms
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.04ms, total=1.1ms
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.03ms, total=0.6ms
+2026-12-01 14:40:16.374 [I][runtime_stats:056]:   safe_mode: count=310, avg=0.001ms, max=0.01ms, total=0.4ms
+2026-12-01 14:40:16.374 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.102ms, active_max=2.48ms, active_total=32.3ms, overhead_total=4.5ms
+2026-12-01 14:40:16.374 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.1ms, inter_component=2.6ms
+2026-12-01 14:40:16.374 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   esphome.coroutine: count=3412, avg=0.033ms, max=3.67ms, total=113.2ms
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   web_server: count=2540, avg=0.035ms, max=4.22ms, total=88.0ms
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   api: count=3412, avg=0.009ms, max=5.90ms, total=30.6ms
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   wifi: count=3412, avg=0.008ms, max=9.88ms, total=26.5ms
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   interval: count=55, avg=0.356ms, max=3.06ms, total=19.6ms
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   dmx: count=3412, avg=0.005ms, max=0.46ms, total=16.7ms
+2026-12-01 14:40:16.409 [I][runtime_stats:095]:   safe_mode: count=3412, avg=0.001ms, max=0.04ms, total=4.6ms
+2026-12-01 14:40:16.409 [I][runtime_stats:105]:   main_loop: iters=3467, active_avg=0.106ms, active_max=10.19ms, active_total=369.2ms, overhead_total=54.0ms
+2026-12-01 14:40:16.409 [I][runtime_stats:116]:   main_loop_overhead_section: before=20.3ms, tail=4.4ms, inter_component=29.3ms
+2026-12-01 14:40:16.584 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (56 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:17.001 [I][dmxtest:048]: LOOP: n=62 mittel=16.31 ms max=30.05 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:18.011 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=18.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:19.034 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:20.059 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:21.053 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.03 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:21.350 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   safe_mode: count=305, avg=0.063ms, max=18.89ms, total=19.3ms
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   esphome.coroutine: count=309, avg=0.041ms, max=2.82ms, total=12.7ms
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   web_server: count=309, avg=0.031ms, max=2.06ms, total=9.7ms
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   dmx: count=309, avg=0.005ms, max=0.21ms, total=1.5ms
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   interval: count=5, avg=0.282ms, max=1.15ms, total=1.4ms
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   wifi: count=309, avg=0.004ms, max=0.13ms, total=1.2ms
+2026-12-01 14:40:21.364 [I][runtime_stats:056]:   api: count=309, avg=0.002ms, max=0.05ms, total=0.7ms
+2026-12-01 14:40:21.364 [I][runtime_stats:070]:   main_loop: iters=314, active_avg=0.162ms, active_max=19.38ms, active_total=51.0ms, overhead_total=4.5ms
+2026-12-01 14:40:21.364 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.1ms, inter_component=2.7ms
+2026-12-01 14:40:21.364 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   esphome.coroutine: count=3721, avg=0.034ms, max=3.67ms, total=125.9ms
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   web_server: count=2849, avg=0.034ms, max=4.22ms, total=97.6ms
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   api: count=3721, avg=0.008ms, max=5.90ms, total=31.3ms
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   wifi: count=3721, avg=0.007ms, max=9.88ms, total=27.8ms
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   safe_mode: count=3717, avg=0.006ms, max=18.89ms, total=23.9ms
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   interval: count=60, avg=0.349ms, max=3.06ms, total=21.0ms
+2026-12-01 14:40:21.406 [I][runtime_stats:095]:   dmx: count=3721, avg=0.005ms, max=0.46ms, total=18.2ms
+2026-12-01 14:40:21.406 [I][runtime_stats:105]:   main_loop: iters=3781, active_avg=0.111ms, active_max=19.38ms, active_total=420.2ms, overhead_total=58.5ms
+2026-12-01 14:40:21.406 [I][runtime_stats:116]:   main_loop_overhead_section: before=22.1ms, tail=4.5ms, inter_component=32.0ms
+2026-12-01 14:40:21.497 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (61 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:21.497 [I][dmxtest:087]: PHASE fade_auf (Uebergang 6s)
+2026-12-01 14:40:22.070 [I][dmxtest:048]: LOOP: n=60 mittel=16.82 ms max=35.15 ms ueber30=2 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:23.067 [I][dmxtest:048]: LOOP: n=62 mittel=16.16 ms max=20.04 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:24.081 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:25.080 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:26.100 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:26.366 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   esphome.coroutine: count=309, avg=0.042ms, max=2.53ms, total=12.9ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   web_server: count=310, avg=0.038ms, max=3.05ms, total=11.8ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   preferences: count=1, avg=8.444ms, max=8.44ms, total=8.4ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   light: count=307, avg=0.023ms, max=0.25ms, total=7.0ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   interval: count=5, avg=0.694ms, max=3.19ms, total=3.5ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   dmx: count=309, avg=0.008ms, max=0.48ms, total=2.6ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   wifi: count=309, avg=0.004ms, max=0.05ms, total=1.3ms
+2026-12-01 14:40:26.367 [I][runtime_stats:056]:   api: count=309, avg=0.002ms, max=0.03ms, total=0.7ms
+2026-12-01 14:40:26.367 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.173ms, active_max=8.66ms, active_total=54.6ms, overhead_total=6.4ms
+2026-12-01 14:40:26.367 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.0ms, tail=1.6ms, inter_component=2.8ms
+2026-12-01 14:40:26.367 [I][runtime_stats:087]:  Total stats (since boot): 8 active components
+2026-12-01 14:40:26.367 [I][runtime_stats:095]:   esphome.coroutine: count=4030, avg=0.034ms, max=3.67ms, total=138.8ms
+2026-12-01 14:40:26.367 [I][runtime_stats:095]:   web_server: count=3159, avg=0.035ms, max=4.22ms, total=109.4ms
+2026-12-01 14:40:26.367 [I][runtime_stats:095]:   api: count=4030, avg=0.008ms, max=5.90ms, total=32.0ms
+2026-12-01 14:40:26.367 [I][runtime_stats:095]:   wifi: count=4030, avg=0.007ms, max=9.88ms, total=29.0ms
+2026-12-01 14:40:26.367 [I][runtime_stats:095]:   interval: count=65, avg=0.376ms, max=3.19ms, total=24.4ms
+2026-12-01 14:40:26.368 [I][runtime_stats:095]:   light: count=1053, avg=0.021ms, max=0.26ms, total=22.6ms
+2026-12-01 14:40:26.368 [I][runtime_stats:095]:   dmx: count=4030, avg=0.005ms, max=0.48ms, total=20.9ms
+2026-12-01 14:40:26.368 [I][runtime_stats:095]:   preferences: count=2, avg=4.236ms, max=8.44ms, total=8.5ms
+2026-12-01 14:40:26.368 [I][runtime_stats:105]:   main_loop: iters=4096, active_avg=0.116ms, active_max=19.38ms, active_total=474.8ms, overhead_total=64.9ms
+2026-12-01 14:40:26.444 [I][runtime_stats:116]:   main_loop_overhead_section: before=24.1ms, tail=6.1ms, inter_component=34.8ms
+2026-12-01 14:40:26.444 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (66 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:27.095 [I][dmxtest:048]: LOOP: n=61 mittel=16.41 ms max=31.15 ms ueber30=1 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:28.117 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:29.125 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:29.412 [I][dmxtest:090]: PHASE ruhe_hoch
+2026-12-01 14:40:30.149 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:31.151 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:31.378 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.040ms, max=2.38ms, total=12.3ms
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   web_server: count=310, avg=0.027ms, max=1.48ms, total=8.3ms
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   interval: count=5, avg=0.529ms, max=1.66ms, total=2.6ms
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   dmx: count=310, avg=0.008ms, max=0.39ms, total=2.3ms
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   light: count=65, avg=0.027ms, max=0.20ms, total=1.8ms
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.03ms, total=1.1ms
+2026-12-01 14:40:31.380 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.04ms, total=0.6ms
+2026-12-01 14:40:31.380 [I][runtime_stats:070]:   main_loop: iters=314, active_avg=0.108ms, active_max=2.65ms, active_total=33.8ms, overhead_total=4.7ms
+2026-12-01 14:40:31.380 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.5ms, inter_component=2.4ms
+2026-12-01 14:40:31.380 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   esphome.coroutine: count=4340, avg=0.035ms, max=3.67ms, total=151.1ms
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   web_server: count=3469, avg=0.034ms, max=4.22ms, total=117.8ms
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   api: count=4340, avg=0.008ms, max=5.90ms, total=32.7ms
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   wifi: count=4340, avg=0.007ms, max=9.88ms, total=30.1ms
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   interval: count=70, avg=0.387ms, max=3.19ms, total=27.1ms
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   light: count=1118, avg=0.022ms, max=0.26ms, total=24.4ms
+2026-12-01 14:40:31.383 [I][runtime_stats:095]:   dmx: count=4340, avg=0.005ms, max=0.48ms, total=23.2ms
+2026-12-01 14:40:31.383 [I][runtime_stats:105]:   main_loop: iters=4410, active_avg=0.115ms, active_max=19.38ms, active_total=508.7ms, overhead_total=69.7ms
+2026-12-01 14:40:31.383 [I][runtime_stats:116]:   main_loop_overhead_section: before=25.9ms, tail=6.6ms, inter_component=37.1ms
+2026-12-01 14:40:31.534 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (71 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:32.166 [I][dmxtest:048]: LOOP: n=62 mittel=16.35 ms max=29.14 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:33.166 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:34.189 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:35.191 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.10 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:36.204 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:36.375 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:36.376 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.042ms, max=2.99ms, total=13.1ms
+2026-12-01 14:40:36.376 [I][runtime_stats:056]:   web_server: count=311, avg=0.032ms, max=1.67ms, total=10.0ms
+2026-12-01 14:40:36.376 [I][runtime_stats:056]:   dmx: count=310, avg=0.008ms, max=0.38ms, total=2.3ms
+2026-12-01 14:40:36.376 [I][runtime_stats:056]:   interval: count=5, avg=0.284ms, max=1.15ms, total=1.4ms
+2026-12-01 14:40:36.376 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.06ms, total=1.1ms
+2026-12-01 14:40:36.376 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.04ms, total=0.6ms
+2026-12-01 14:40:36.376 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.105ms, active_max=3.04ms, active_total=33.1ms, overhead_total=4.5ms
+2026-12-01 14:40:36.376 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.3ms, inter_component=2.4ms
+2026-12-01 14:40:36.376 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:40:36.379 [I][runtime_stats:095]:   esphome.coroutine: count=4650, avg=0.035ms, max=3.67ms, total=164.1ms
+2026-12-01 14:40:36.379 [I][runtime_stats:095]:   web_server: count=3780, avg=0.034ms, max=4.22ms, total=127.8ms
+2026-12-01 14:40:36.380 [I][runtime_stats:095]:   api: count=4650, avg=0.007ms, max=5.90ms, total=33.2ms
+2026-12-01 14:40:36.380 [I][runtime_stats:095]:   wifi: count=4650, avg=0.007ms, max=9.88ms, total=31.3ms
+2026-12-01 14:40:36.380 [I][runtime_stats:095]:   interval: count=75, avg=0.380ms, max=3.19ms, total=28.5ms
+2026-12-01 14:40:36.380 [I][runtime_stats:095]:   dmx: count=4650, avg=0.005ms, max=0.48ms, total=25.5ms
+2026-12-01 14:40:36.380 [I][runtime_stats:105]:   main_loop: iters=4725, active_avg=0.115ms, active_max=19.38ms, active_total=541.8ms, overhead_total=74.2ms
+2026-12-01 14:40:36.380 [I][runtime_stats:116]:   main_loop_overhead_section: before=27.7ms, tail=6.9ms, inter_component=39.6ms
+2026-12-01 14:40:36.443 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (76 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:37.215 [I][dmxtest:048]: LOOP: n=62 mittel=16.31 ms max=28.15 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:38.239 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:39.242 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=18.50 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:40.258 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:41.269 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.08 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:41.379 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:41.381 [I][runtime_stats:056]:   esphome.coroutine: count=310, avg=0.039ms, max=2.39ms, total=12.2ms
+2026-12-01 14:40:41.381 [I][runtime_stats:056]:   web_server: count=310, avg=0.026ms, max=1.40ms, total=8.1ms
+2026-12-01 14:40:41.381 [I][runtime_stats:056]:   dmx: count=310, avg=0.008ms, max=0.35ms, total=2.4ms
+2026-12-01 14:40:41.381 [I][runtime_stats:056]:   interval: count=5, avg=0.287ms, max=1.17ms, total=1.4ms
+2026-12-01 14:40:41.381 [I][runtime_stats:056]:   wifi: count=310, avg=0.004ms, max=0.06ms, total=1.2ms
+2026-12-01 14:40:41.381 [I][runtime_stats:056]:   api: count=310, avg=0.002ms, max=0.04ms, total=0.7ms
+2026-12-01 14:40:41.381 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.096ms, active_max=2.45ms, active_total=30.4ms, overhead_total=4.4ms
+2026-12-01 14:40:41.381 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.3ms, inter_component=2.4ms
+2026-12-01 14:40:41.381 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:40:41.384 [I][runtime_stats:095]:   esphome.coroutine: count=4960, avg=0.036ms, max=3.67ms, total=176.4ms
+2026-12-01 14:40:41.384 [I][runtime_stats:095]:   web_server: count=4090, avg=0.033ms, max=4.22ms, total=135.9ms
+2026-12-01 14:40:41.385 [I][runtime_stats:095]:   api: count=4960, avg=0.007ms, max=5.90ms, total=33.9ms
+2026-12-01 14:40:41.385 [I][runtime_stats:095]:   wifi: count=4960, avg=0.007ms, max=9.88ms, total=32.5ms
+2026-12-01 14:40:41.385 [I][runtime_stats:095]:   interval: count=80, avg=0.374ms, max=3.19ms, total=29.9ms
+2026-12-01 14:40:41.385 [I][runtime_stats:095]:   dmx: count=4960, avg=0.006ms, max=0.48ms, total=27.9ms
+2026-12-01 14:40:41.385 [I][runtime_stats:105]:   main_loop: iters=5040, active_avg=0.114ms, active_max=19.38ms, active_total=572.1ms, overhead_total=78.6ms
+2026-12-01 14:40:41.385 [I][runtime_stats:116]:   main_loop_overhead_section: before=29.5ms, tail=7.2ms, inter_component=41.9ms
+2026-12-01 14:40:41.430 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (81 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:42.284 [I][dmxtest:048]: LOOP: n=62 mittel=16.31 ms max=28.16 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:43.303 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:44.307 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:45.319 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:46.333 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:46.391 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:46.391 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.039ms, max=2.38ms, total=12.3ms
+2026-12-01 14:40:46.391 [I][runtime_stats:056]:   web_server: count=312, avg=0.031ms, max=1.43ms, total=9.6ms
+2026-12-01 14:40:46.391 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.36ms, total=2.3ms
+2026-12-01 14:40:46.391 [I][runtime_stats:056]:   interval: count=5, avg=0.286ms, max=1.16ms, total=1.4ms
+2026-12-01 14:40:46.392 [I][runtime_stats:056]:   wifi: count=311, avg=0.004ms, max=0.06ms, total=1.1ms
+2026-12-01 14:40:46.392 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.04ms, total=0.6ms
+2026-12-01 14:40:46.392 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.101ms, active_max=2.44ms, active_total=31.8ms, overhead_total=4.5ms
+2026-12-01 14:40:46.392 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.9ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:40:46.443 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:40:46.443 [I][runtime_stats:095]:   esphome.coroutine: count=5271, avg=0.036ms, max=3.67ms, total=188.6ms
+2026-12-01 14:40:46.443 [I][runtime_stats:095]:   web_server: count=4402, avg=0.033ms, max=4.22ms, total=145.5ms
+2026-12-01 14:40:46.443 [I][runtime_stats:095]:   api: count=5271, avg=0.007ms, max=5.90ms, total=34.5ms
+2026-12-01 14:40:46.444 [I][runtime_stats:095]:   wifi: count=5271, avg=0.006ms, max=9.88ms, total=33.6ms
+2026-12-01 14:40:46.444 [I][runtime_stats:095]:   interval: count=85, avg=0.369ms, max=3.19ms, total=31.4ms
+2026-12-01 14:40:46.444 [I][runtime_stats:095]:   dmx: count=5271, avg=0.006ms, max=0.48ms, total=30.2ms
+2026-12-01 14:40:46.444 [I][runtime_stats:105]:   main_loop: iters=5356, active_avg=0.113ms, active_max=19.38ms, active_total=603.9ms, overhead_total=83.1ms
+2026-12-01 14:40:46.444 [I][runtime_stats:116]:   main_loop_overhead_section: before=31.4ms, tail=7.4ms, inter_component=44.2ms
+2026-12-01 14:40:46.444 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (86 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:47.352 [I][dmxtest:048]: LOOP: n=62 mittel=16.32 ms max=29.13 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:48.357 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:49.370 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:50.382 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:51.407 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:51.409 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:51.409 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.040ms, max=2.43ms, total=12.3ms
+2026-12-01 14:40:51.409 [I][runtime_stats:056]:   web_server: count=311, avg=0.026ms, max=1.45ms, total=7.9ms
+2026-12-01 14:40:51.409 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.34ms, total=2.2ms
+2026-12-01 14:40:51.409 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.05ms, total=1.1ms
+2026-12-01 14:40:51.409 [I][runtime_stats:056]:   interval: count=5, avg=0.167ms, max=0.57ms, total=0.8ms
+2026-12-01 14:40:51.409 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.6ms
+2026-12-01 14:40:51.409 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.092ms, active_max=2.48ms, active_total=29.2ms, overhead_total=4.3ms
+2026-12-01 14:40:51.409 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:40:51.418 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:40:51.418 [I][runtime_stats:095]:   esphome.coroutine: count=5582, avg=0.036ms, max=3.67ms, total=201.0ms
+2026-12-01 14:40:51.418 [I][runtime_stats:095]:   web_server: count=4713, avg=0.033ms, max=4.22ms, total=153.4ms
+2026-12-01 14:40:51.418 [I][runtime_stats:095]:   api: count=5582, avg=0.006ms, max=5.90ms, total=35.1ms
+2026-12-01 14:40:51.418 [I][runtime_stats:095]:   wifi: count=5582, avg=0.006ms, max=9.88ms, total=34.6ms
+2026-12-01 14:40:51.418 [I][runtime_stats:095]:   dmx: count=5582, avg=0.006ms, max=0.48ms, total=32.4ms
+2026-12-01 14:40:51.418 [I][runtime_stats:095]:   interval: count=90, avg=0.358ms, max=3.19ms, total=32.2ms
+2026-12-01 14:40:51.418 [I][runtime_stats:105]:   main_loop: iters=5672, active_avg=0.112ms, active_max=19.38ms, active_total=633.1ms, overhead_total=87.3ms
+2026-12-01 14:40:51.418 [I][runtime_stats:116]:   main_loop_overhead_section: before=33.1ms, tail=7.7ms, inter_component=46.5ms
+2026-12-01 14:40:51.418 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (91 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:51.479 [I][dmxtest:092]: PHASE fade_ab (Uebergang 6s)
+2026-12-01 14:40:52.402 [I][dmxtest:048]: LOOP: n=62 mittel=16.21 ms max=23.16 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:53.421 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:54.430 [I][dmxtest:048]: LOOP: n=63 mittel=16.09 ms max=18.94 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:55.444 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:56.422 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.033ms, max=2.62ms, total=10.4ms
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   web_server: count=312, avg=0.031ms, max=1.48ms, total=9.8ms
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   light: count=311, avg=0.021ms, max=0.21ms, total=6.5ms
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   interval: count=5, avg=1.043ms, max=4.88ms, total=5.2ms
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   dmx: count=311, avg=0.008ms, max=0.42ms, total=2.5ms
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.04ms, total=1.0ms
+2026-12-01 14:40:56.425 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.5ms
+2026-12-01 14:40:56.425 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.134ms, active_max=5.41ms, active_total=42.1ms, overhead_total=6.2ms
+2026-12-01 14:40:56.425 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.1ms, tail=1.6ms, inter_component=2.6ms
+2026-12-01 14:40:56.425 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:40:56.425 [I][runtime_stats:095]:   esphome.coroutine: count=5893, avg=0.036ms, max=3.67ms, total=211.3ms
+2026-12-01 14:40:56.425 [I][runtime_stats:095]:   web_server: count=5025, avg=0.032ms, max=4.22ms, total=163.2ms
+2026-12-01 14:40:56.426 [I][runtime_stats:095]:   interval: count=95, avg=0.394ms, max=4.88ms, total=37.4ms
+2026-12-01 14:40:56.426 [I][runtime_stats:095]:   wifi: count=5893, avg=0.006ms, max=9.88ms, total=35.6ms
+2026-12-01 14:40:56.426 [I][runtime_stats:095]:   api: count=5893, avg=0.006ms, max=5.90ms, total=35.6ms
+2026-12-01 14:40:56.426 [I][runtime_stats:095]:   dmx: count=5893, avg=0.006ms, max=0.48ms, total=34.8ms
+2026-12-01 14:40:56.426 [I][runtime_stats:095]:   light: count=1429, avg=0.022ms, max=0.26ms, total=30.9ms
+2026-12-01 14:40:56.426 [I][runtime_stats:105]:   main_loop: iters=5987, active_avg=0.113ms, active_max=19.38ms, active_total=675.2ms, overhead_total=93.6ms
+2026-12-01 14:40:56.426 [I][runtime_stats:116]:   main_loop_overhead_section: before=35.1ms, tail=9.3ms, inter_component=49.1ms
+2026-12-01 14:40:56.430 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (96 Pruefungen, Verletzungen 0)
+2026-12-01 14:40:56.444 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:57.461 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.95 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:58.477 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:40:59.424 [I][dmxtest:095]: PHASE ruhe_tief
+2026-12-01 14:40:59.486 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:00.507 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=18.96 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:01.429 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.038ms, max=2.54ms, total=11.9ms
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   web_server: count=311, avg=0.027ms, max=1.48ms, total=8.3ms
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   interval: count=5, avg=0.790ms, max=2.29ms, total=3.9ms
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   dmx: count=311, avg=0.008ms, max=0.37ms, total=2.4ms
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   light: count=63, avg=0.024ms, max=0.23ms, total=1.5ms
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.06ms, total=1.1ms
+2026-12-01 14:41:01.430 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.02ms, total=0.5ms
+2026-12-01 14:41:01.430 [I][runtime_stats:070]:   main_loop: iters=314, active_avg=0.110ms, active_max=2.58ms, active_total=34.5ms, overhead_total=4.8ms
+2026-12-01 14:41:01.430 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.0ms, tail=0.5ms, inter_component=2.3ms
+2026-12-01 14:41:01.430 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   esphome.coroutine: count=6204, avg=0.036ms, max=3.67ms, total=223.3ms
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   web_server: count=5336, avg=0.032ms, max=4.22ms, total=171.5ms
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   interval: count=100, avg=0.414ms, max=4.88ms, total=41.4ms
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   dmx: count=6204, avg=0.006ms, max=0.48ms, total=37.2ms
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   wifi: count=6204, avg=0.006ms, max=9.88ms, total=36.7ms
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   api: count=6204, avg=0.006ms, max=5.90ms, total=36.2ms
+2026-12-01 14:41:01.430 [I][runtime_stats:095]:   light: count=1492, avg=0.022ms, max=0.26ms, total=32.4ms
+2026-12-01 14:41:01.430 [I][runtime_stats:105]:   main_loop: iters=6301, active_avg=0.113ms, active_max=19.38ms, active_total=709.7ms, overhead_total=98.4ms
+2026-12-01 14:41:01.430 [I][runtime_stats:116]:   main_loop_overhead_section: before=37.1ms, tail=9.9ms, inter_component=51.4ms
+2026-12-01 14:41:01.436 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (101 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:01.512 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:02.527 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=18.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:03.547 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:04.568 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.10 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:05.580 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:06.427 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:06.430 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.039ms, max=2.38ms, total=12.0ms
+2026-12-01 14:41:06.430 [I][runtime_stats:056]:   web_server: count=312, avg=0.031ms, max=1.42ms, total=9.5ms
+2026-12-01 14:41:06.430 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.35ms, total=2.2ms
+2026-12-01 14:41:06.430 [I][runtime_stats:056]:   interval: count=5, avg=0.342ms, max=1.46ms, total=1.7ms
+2026-12-01 14:41:06.430 [I][runtime_stats:056]:   wifi: count=311, avg=0.004ms, max=0.06ms, total=1.1ms
+2026-12-01 14:41:06.430 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.02ms, total=0.6ms
+2026-12-01 14:41:06.430 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.100ms, active_max=2.43ms, active_total=31.7ms, overhead_total=4.5ms
+2026-12-01 14:41:06.430 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.9ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:06.430 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:06.447 [I][runtime_stats:095]:   esphome.coroutine: count=6515, avg=0.036ms, max=3.67ms, total=235.3ms
+2026-12-01 14:41:06.447 [I][runtime_stats:095]:   web_server: count=5648, avg=0.032ms, max=4.22ms, total=181.1ms
+2026-12-01 14:41:06.447 [I][runtime_stats:095]:   interval: count=105, avg=0.410ms, max=4.88ms, total=43.1ms
+2026-12-01 14:41:06.447 [I][runtime_stats:095]:   dmx: count=6515, avg=0.006ms, max=0.48ms, total=39.4ms
+2026-12-01 14:41:06.447 [I][runtime_stats:095]:   wifi: count=6515, avg=0.006ms, max=9.88ms, total=37.8ms
+2026-12-01 14:41:06.447 [I][runtime_stats:095]:   api: count=6515, avg=0.006ms, max=5.90ms, total=36.8ms
+2026-12-01 14:41:06.447 [I][runtime_stats:105]:   main_loop: iters=6617, active_avg=0.112ms, active_max=19.38ms, active_total=741.4ms, overhead_total=102.9ms
+2026-12-01 14:41:06.447 [I][runtime_stats:116]:   main_loop_overhead_section: before=39.0ms, tail=10.1ms, inter_component=53.7ms
+2026-12-01 14:41:06.447 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (106 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:06.580 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:07.592 [I][dmxtest:048]: LOOP: n=63 mittel=16.06 ms max=18.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:08.605 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:09.621 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:10.644 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:11.433 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:11.439 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.039ms, max=2.39ms, total=12.1ms
+2026-12-01 14:41:11.439 [I][runtime_stats:056]:   web_server: count=311, avg=0.027ms, max=1.52ms, total=8.3ms
+2026-12-01 14:41:11.439 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.32ms, total=2.2ms
+2026-12-01 14:41:11.439 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.03ms, total=1.1ms
+2026-12-01 14:41:11.439 [I][runtime_stats:056]:   interval: count=5, avg=0.135ms, max=0.42ms, total=0.7ms
+2026-12-01 14:41:11.439 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.04ms, total=0.7ms
+2026-12-01 14:41:11.439 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.093ms, active_max=2.44ms, active_total=29.4ms, overhead_total=4.4ms
+2026-12-01 14:41:11.439 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:11.439 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:11.442 [I][runtime_stats:095]:   esphome.coroutine: count=6826, avg=0.036ms, max=3.67ms, total=247.3ms
+2026-12-01 14:41:11.442 [I][runtime_stats:095]:   web_server: count=5959, avg=0.032ms, max=4.22ms, total=189.4ms
+2026-12-01 14:41:11.442 [I][runtime_stats:095]:   interval: count=110, avg=0.398ms, max=4.88ms, total=43.8ms
+2026-12-01 14:41:11.442 [I][runtime_stats:095]:   dmx: count=6826, avg=0.006ms, max=0.48ms, total=41.6ms
+2026-12-01 14:41:11.442 [I][runtime_stats:095]:   wifi: count=6826, avg=0.006ms, max=9.88ms, total=38.9ms
+2026-12-01 14:41:11.442 [I][runtime_stats:095]:   api: count=6826, avg=0.005ms, max=5.90ms, total=37.4ms
+2026-12-01 14:41:11.442 [I][runtime_stats:105]:   main_loop: iters=6932, active_avg=0.111ms, active_max=19.38ms, active_total=770.7ms, overhead_total=107.3ms
+2026-12-01 14:41:11.442 [I][runtime_stats:116]:   main_loop_overhead_section: before=40.8ms, tail=10.4ms, inter_component=56.1ms
+2026-12-01 14:41:11.442 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (111 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:11.647 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.21 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:12.665 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=18.20 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:13.675 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:14.693 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:15.702 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:16.437 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:16.439 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.039ms, max=2.43ms, total=12.1ms
+2026-12-01 14:41:16.439 [I][runtime_stats:056]:   web_server: count=312, avg=0.026ms, max=1.39ms, total=8.1ms
+2026-12-01 14:41:16.439 [I][runtime_stats:056]:   dmx: count=311, avg=0.006ms, max=0.33ms, total=1.9ms
+2026-12-01 14:41:16.439 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.04ms, total=1.1ms
+2026-12-01 14:41:16.439 [I][runtime_stats:056]:   interval: count=5, avg=0.135ms, max=0.43ms, total=0.7ms
+2026-12-01 14:41:16.439 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.04ms, total=0.6ms
+2026-12-01 14:41:16.439 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.091ms, active_max=2.47ms, active_total=28.8ms, overhead_total=4.3ms
+2026-12-01 14:41:16.439 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:16.439 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:16.447 [I][runtime_stats:095]:   esphome.coroutine: count=7137, avg=0.036ms, max=3.67ms, total=259.4ms
+2026-12-01 14:41:16.447 [I][runtime_stats:095]:   web_server: count=6271, avg=0.031ms, max=4.22ms, total=197.5ms
+2026-12-01 14:41:16.447 [I][runtime_stats:095]:   interval: count=115, avg=0.386ms, max=4.88ms, total=44.4ms
+2026-12-01 14:41:16.447 [I][runtime_stats:095]:   dmx: count=7137, avg=0.006ms, max=0.48ms, total=43.6ms
+2026-12-01 14:41:16.447 [I][runtime_stats:095]:   wifi: count=7137, avg=0.006ms, max=9.88ms, total=40.0ms
+2026-12-01 14:41:16.447 [I][runtime_stats:095]:   api: count=7137, avg=0.005ms, max=5.90ms, total=38.0ms
+2026-12-01 14:41:16.447 [I][runtime_stats:105]:   main_loop: iters=7247, active_avg=0.110ms, active_max=19.38ms, active_total=799.5ms, overhead_total=111.6ms
+2026-12-01 14:41:16.447 [I][runtime_stats:116]:   main_loop_overhead_section: before=42.6ms, tail=10.7ms, inter_component=58.3ms
+2026-12-01 14:41:16.447 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (116 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:16.722 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:17.730 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:18.744 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:19.761 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.10 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:20.782 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:21.451 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:21.452 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.040ms, max=2.45ms, total=12.5ms
+2026-12-01 14:41:21.452 [I][runtime_stats:056]:   web_server: count=311, avg=0.026ms, max=1.43ms, total=8.0ms
+2026-12-01 14:41:21.452 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.32ms, total=2.2ms
+2026-12-01 14:41:21.452 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.04ms, total=1.0ms
+2026-12-01 14:41:21.452 [I][runtime_stats:056]:   interval: count=5, avg=0.138ms, max=0.44ms, total=0.7ms
+2026-12-01 14:41:21.452 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.02ms, total=0.6ms
+2026-12-01 14:41:21.452 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.093ms, active_max=2.50ms, active_total=29.3ms, overhead_total=4.2ms
+2026-12-01 14:41:21.452 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:21.452 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:21.452 [I][runtime_stats:095]:   esphome.coroutine: count=7448, avg=0.037ms, max=3.67ms, total=271.9ms
+2026-12-01 14:41:21.452 [I][runtime_stats:095]:   web_server: count=6582, avg=0.031ms, max=4.22ms, total=205.5ms
+2026-12-01 14:41:21.452 [I][runtime_stats:095]:   dmx: count=7448, avg=0.006ms, max=0.48ms, total=45.8ms
+2026-12-01 14:41:21.452 [I][runtime_stats:095]:   interval: count=120, avg=0.376ms, max=4.88ms, total=45.1ms
+2026-12-01 14:41:21.452 [I][runtime_stats:095]:   wifi: count=7448, avg=0.006ms, max=9.88ms, total=41.0ms
+2026-12-01 14:41:21.452 [I][runtime_stats:095]:   api: count=7448, avg=0.005ms, max=5.90ms, total=38.6ms
+2026-12-01 14:41:21.452 [I][runtime_stats:105]:   main_loop: iters=7563, active_avg=0.110ms, active_max=19.38ms, active_total=828.8ms, overhead_total=115.9ms
+2026-12-01 14:41:21.452 [I][runtime_stats:116]:   main_loop_overhead_section: before=44.3ms, tail=11.0ms, inter_component=60.6ms
+2026-12-01 14:41:21.452 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (121 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:21.452 [I][dmxtest:087]: PHASE fade_auf (Uebergang 6s)
+2026-12-01 14:41:21.769 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:22.853 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:23.806 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=18.05 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:24.815 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:25.828 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:26.450 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.038ms, max=2.60ms, total=11.8ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   web_server: count=312, avg=0.033ms, max=1.75ms, total=10.2ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   light: count=311, avg=0.021ms, max=0.23ms, total=6.6ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   interval: count=5, avg=0.718ms, max=3.27ms, total=3.6ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   dmx: count=311, avg=0.008ms, max=0.40ms, total=2.6ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.03ms, total=1.0ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.02ms, total=0.5ms
+2026-12-01 14:41:26.451 [I][runtime_stats:056]:   preferences: count=1, avg=0.029ms, max=0.03ms, total=0.0ms
+2026-12-01 14:41:26.451 [I][runtime_stats:070]:   main_loop: iters=317, active_avg=0.134ms, active_max=3.74ms, active_total=42.5ms, overhead_total=6.1ms
+2026-12-01 14:41:26.451 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.0ms, tail=1.6ms, inter_component=2.6ms
+2026-12-01 14:41:26.451 [I][runtime_stats:087]:  Total stats (since boot): 8 active components
+2026-12-01 14:41:26.451 [I][runtime_stats:095]:   esphome.coroutine: count=7759, avg=0.037ms, max=3.67ms, total=283.7ms
+2026-12-01 14:41:26.451 [I][runtime_stats:095]:   web_server: count=6894, avg=0.031ms, max=4.22ms, total=215.7ms
+2026-12-01 14:41:26.451 [I][runtime_stats:095]:   interval: count=125, avg=0.390ms, max=4.88ms, total=48.7ms
+2026-12-01 14:41:26.451 [I][runtime_stats:095]:   dmx: count=7759, avg=0.006ms, max=0.48ms, total=48.4ms
+2026-12-01 14:41:26.451 [I][runtime_stats:095]:   wifi: count=7759, avg=0.005ms, max=9.88ms, total=42.0ms
+2026-12-01 14:41:26.451 [I][runtime_stats:095]:   api: count=7759, avg=0.005ms, max=5.90ms, total=39.0ms
+2026-12-01 14:41:26.452 [I][runtime_stats:095]:   light: count=1803, avg=0.022ms, max=0.26ms, total=39.0ms
+2026-12-01 14:41:26.452 [I][runtime_stats:095]:   preferences: count=3, avg=2.834ms, max=8.44ms, total=8.5ms
+2026-12-01 14:41:26.469 [I][runtime_stats:105]:   main_loop: iters=7880, active_avg=0.111ms, active_max=19.38ms, active_total=871.3ms, overhead_total=122.0ms
+2026-12-01 14:41:26.469 [I][runtime_stats:116]:   main_loop_overhead_section: before=46.3ms, tail=12.5ms, inter_component=63.1ms
+2026-12-01 14:41:26.469 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (126 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:26.826 [I][dmxtest:048]: LOOP: n=62 mittel=16.13 ms max=19.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:27.866 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:28.843 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:29.453 [I][dmxtest:090]: PHASE ruhe_hoch
+2026-12-01 14:41:29.853 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:30.872 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:31.459 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.040ms, max=2.46ms, total=12.6ms
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   web_server: count=311, avg=0.027ms, max=1.43ms, total=8.3ms
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   dmx: count=311, avg=0.008ms, max=0.43ms, total=2.5ms
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   interval: count=5, avg=0.491ms, max=1.73ms, total=2.5ms
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   light: count=63, avg=0.027ms, max=0.22ms, total=1.7ms
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   wifi: count=311, avg=0.004ms, max=0.04ms, total=1.2ms
+2026-12-01 14:41:31.461 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.02ms, total=0.7ms
+2026-12-01 14:41:31.461 [I][runtime_stats:070]:   main_loop: iters=315, active_avg=0.109ms, active_max=2.70ms, active_total=34.3ms, overhead_total=4.9ms
+2026-12-01 14:41:31.461 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.5ms, inter_component=2.6ms
+2026-12-01 14:41:31.461 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   esphome.coroutine: count=8070, avg=0.037ms, max=3.67ms, total=296.3ms
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   web_server: count=7205, avg=0.031ms, max=4.22ms, total=224.0ms
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   interval: count=130, avg=0.394ms, max=4.88ms, total=51.2ms
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   dmx: count=8070, avg=0.006ms, max=0.48ms, total=50.9ms
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   wifi: count=8070, avg=0.005ms, max=9.88ms, total=43.2ms
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   light: count=1866, avg=0.022ms, max=0.26ms, total=40.7ms
+2026-12-01 14:41:31.461 [I][runtime_stats:095]:   api: count=8070, avg=0.005ms, max=5.90ms, total=39.8ms
+2026-12-01 14:41:31.461 [I][runtime_stats:105]:   main_loop: iters=8195, active_avg=0.111ms, active_max=19.38ms, active_total=905.6ms, overhead_total=126.9ms
+2026-12-01 14:41:31.461 [I][runtime_stats:116]:   main_loop_overhead_section: before=48.0ms, tail=13.1ms, inter_component=65.8ms
+2026-12-01 14:41:31.465 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (131 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:31.900 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:32.899 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:33.909 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:34.921 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:35.941 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:36.450 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:36.461 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.043ms, max=3.54ms, total=13.4ms
+2026-12-01 14:41:36.461 [I][runtime_stats:056]:   web_server: count=312, avg=0.031ms, max=1.64ms, total=9.6ms
+2026-12-01 14:41:36.461 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.33ms, total=2.2ms
+2026-12-01 14:41:36.461 [I][runtime_stats:056]:   interval: count=5, avg=0.311ms, max=1.29ms, total=1.6ms
+2026-12-01 14:41:36.461 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.03ms, total=1.0ms
+2026-12-01 14:41:36.461 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.02ms, total=0.5ms
+2026-12-01 14:41:36.461 [I][runtime_stats:070]:   main_loop: iters=317, active_avg=0.103ms, active_max=3.59ms, active_total=32.5ms, overhead_total=4.3ms
+2026-12-01 14:41:36.461 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.3ms, inter_component=2.2ms
+2026-12-01 14:41:36.461 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:36.468 [I][runtime_stats:095]:   esphome.coroutine: count=8381, avg=0.037ms, max=3.67ms, total=309.7ms
+2026-12-01 14:41:36.468 [I][runtime_stats:095]:   web_server: count=7517, avg=0.031ms, max=4.22ms, total=233.6ms
+2026-12-01 14:41:36.468 [I][runtime_stats:095]:   dmx: count=8381, avg=0.006ms, max=0.48ms, total=53.1ms
+2026-12-01 14:41:36.468 [I][runtime_stats:095]:   interval: count=135, avg=0.391ms, max=4.88ms, total=52.7ms
+2026-12-01 14:41:36.468 [I][runtime_stats:095]:   wifi: count=8381, avg=0.005ms, max=9.88ms, total=44.2ms
+2026-12-01 14:41:36.468 [I][runtime_stats:095]:   api: count=8381, avg=0.005ms, max=5.90ms, total=40.3ms
+2026-12-01 14:41:36.468 [I][runtime_stats:105]:   main_loop: iters=8512, active_avg=0.110ms, active_max=19.38ms, active_total=938.2ms, overhead_total=131.2ms
+2026-12-01 14:41:36.468 [I][runtime_stats:116]:   main_loop_overhead_section: before=49.8ms, tail=13.4ms, inter_component=68.0ms
+2026-12-01 14:41:36.468 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (136 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:36.961 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=20.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:37.961 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:38.977 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:39.993 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:41.009 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:41.468 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:41.469 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.041ms, max=2.63ms, total=12.8ms
+2026-12-01 14:41:41.469 [I][runtime_stats:056]:   web_server: count=311, avg=0.026ms, max=1.41ms, total=8.1ms
+2026-12-01 14:41:41.469 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.37ms, total=2.3ms
+2026-12-01 14:41:41.469 [I][runtime_stats:056]:   wifi: count=311, avg=0.004ms, max=0.03ms, total=1.1ms
+2026-12-01 14:41:41.469 [I][runtime_stats:056]:   interval: count=5, avg=0.143ms, max=0.44ms, total=0.7ms
+2026-12-01 14:41:41.469 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.6ms
+2026-12-01 14:41:41.469 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.095ms, active_max=2.69ms, active_total=29.9ms, overhead_total=4.3ms
+2026-12-01 14:41:41.469 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:41.469 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:41.475 [I][runtime_stats:095]:   esphome.coroutine: count=8692, avg=0.037ms, max=3.67ms, total=322.5ms
+2026-12-01 14:41:41.475 [I][runtime_stats:095]:   web_server: count=7828, avg=0.031ms, max=4.22ms, total=241.7ms
+2026-12-01 14:41:41.475 [I][runtime_stats:095]:   dmx: count=8692, avg=0.006ms, max=0.48ms, total=55.4ms
+2026-12-01 14:41:41.475 [I][runtime_stats:095]:   interval: count=140, avg=0.382ms, max=4.88ms, total=53.4ms
+2026-12-01 14:41:41.475 [I][runtime_stats:095]:   wifi: count=8692, avg=0.005ms, max=9.88ms, total=45.4ms
+2026-12-01 14:41:41.475 [I][runtime_stats:095]:   api: count=8692, avg=0.005ms, max=5.90ms, total=40.9ms
+2026-12-01 14:41:41.475 [I][runtime_stats:105]:   main_loop: iters=8828, active_avg=0.110ms, active_max=19.38ms, active_total=968.1ms, overhead_total=135.5ms
+2026-12-01 14:41:41.475 [I][runtime_stats:116]:   main_loop_overhead_section: before=51.5ms, tail=13.6ms, inter_component=70.3ms
+2026-12-01 14:41:41.475 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (141 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:42.051 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:43.036 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:44.043 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:45.056 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:46.079 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:46.457 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:46.484 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.040ms, max=2.37ms, total=12.3ms
+2026-12-01 14:41:46.484 [I][runtime_stats:056]:   web_server: count=312, avg=0.031ms, max=1.51ms, total=9.7ms
+2026-12-01 14:41:46.484 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.33ms, total=2.3ms
+2026-12-01 14:41:46.484 [I][runtime_stats:056]:   wifi: count=311, avg=0.004ms, max=0.05ms, total=1.1ms
+2026-12-01 14:41:46.484 [I][runtime_stats:056]:   interval: count=5, avg=0.141ms, max=0.44ms, total=0.7ms
+2026-12-01 14:41:46.484 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.6ms
+2026-12-01 14:41:46.484 [I][runtime_stats:070]:   main_loop: iters=317, active_avg=0.098ms, active_max=2.42ms, active_total=31.2ms, overhead_total=4.4ms
+2026-12-01 14:41:46.484 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.8ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:46.484 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:46.489 [I][runtime_stats:095]:   esphome.coroutine: count=9003, avg=0.037ms, max=3.67ms, total=334.8ms
+2026-12-01 14:41:46.489 [I][runtime_stats:095]:   web_server: count=8140, avg=0.031ms, max=4.22ms, total=251.4ms
+2026-12-01 14:41:46.489 [I][runtime_stats:095]:   dmx: count=9003, avg=0.006ms, max=0.48ms, total=57.7ms
+2026-12-01 14:41:46.489 [I][runtime_stats:095]:   interval: count=145, avg=0.373ms, max=4.88ms, total=54.1ms
+2026-12-01 14:41:46.489 [I][runtime_stats:095]:   wifi: count=9003, avg=0.005ms, max=9.88ms, total=46.5ms
+2026-12-01 14:41:46.489 [I][runtime_stats:095]:   api: count=9003, avg=0.005ms, max=5.90ms, total=41.5ms
+2026-12-01 14:41:46.490 [I][runtime_stats:105]:   main_loop: iters=9145, active_avg=0.109ms, active_max=19.38ms, active_total=999.2ms, overhead_total=139.9ms
+2026-12-01 14:41:46.490 [I][runtime_stats:116]:   main_loop_overhead_section: before=53.3ms, tail=13.9ms, inter_component=72.6ms
+2026-12-01 14:41:46.490 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (146 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:47.087 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.12 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:48.096 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:49.112 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:50.123 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:51.147 [I][dmxtest:048]: LOOP: n=63 mittel=16.08 ms max=19.06 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:51.465 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:51.471 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.040ms, max=2.52ms, total=12.5ms
+2026-12-01 14:41:51.471 [I][runtime_stats:056]:   web_server: count=311, avg=0.026ms, max=1.39ms, total=8.0ms
+2026-12-01 14:41:51.471 [I][runtime_stats:056]:   dmx: count=311, avg=0.007ms, max=0.32ms, total=2.2ms
+2026-12-01 14:41:51.471 [I][runtime_stats:056]:   wifi: count=311, avg=0.003ms, max=0.03ms, total=1.1ms
+2026-12-01 14:41:51.471 [I][runtime_stats:056]:   interval: count=5, avg=0.142ms, max=0.44ms, total=0.7ms
+2026-12-01 14:41:51.471 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.03ms, total=0.6ms
+2026-12-01 14:41:51.471 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.093ms, active_max=2.57ms, active_total=29.4ms, overhead_total=4.3ms
+2026-12-01 14:41:51.471 [I][runtime_stats:081]:   main_loop_overhead_section: before=1.7ms, tail=0.3ms, inter_component=2.3ms
+2026-12-01 14:41:51.471 [I][runtime_stats:087]:  Total stats (since boot): 6 active components
+2026-12-01 14:41:51.478 [I][runtime_stats:095]:   esphome.coroutine: count=9314, avg=0.037ms, max=3.67ms, total=347.3ms
+2026-12-01 14:41:51.478 [I][runtime_stats:095]:   web_server: count=8451, avg=0.031ms, max=4.22ms, total=259.4ms
+2026-12-01 14:41:51.478 [I][runtime_stats:095]:   dmx: count=9314, avg=0.006ms, max=0.48ms, total=59.8ms
+2026-12-01 14:41:51.478 [I][runtime_stats:095]:   interval: count=150, avg=0.366ms, max=4.88ms, total=54.8ms
+2026-12-01 14:41:51.478 [I][runtime_stats:095]:   wifi: count=9314, avg=0.005ms, max=9.88ms, total=47.6ms
+2026-12-01 14:41:51.478 [I][runtime_stats:095]:   api: count=9314, avg=0.005ms, max=5.90ms, total=42.1ms
+2026-12-01 14:41:51.478 [I][runtime_stats:105]:   main_loop: iters=9461, active_avg=0.109ms, active_max=19.38ms, active_total=1028.6ms, overhead_total=144.1ms
+2026-12-01 14:41:51.478 [I][runtime_stats:116]:   main_loop_overhead_section: before=55.1ms, tail=14.2ms, inter_component=74.9ms
+2026-12-01 14:41:51.478 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (151 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:51.478 [I][dmxtest:092]: PHASE fade_ab (Uebergang 6s)
+2026-12-01 14:41:52.140 [I][dmxtest:048]: LOOP: n=62 mittel=16.15 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:53.151 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:54.167 [I][dmxtest:048]: LOOP: n=63 mittel=16.11 ms max=19.11 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:55.188 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:56.195 [I][dmxtest:048]: LOOP: n=63 mittel=16.10 ms max=19.07 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms
+2026-12-01 14:41:56.484 [I][dmxtest:069]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (156 Pruefungen, Verletzungen 0)
+2026-12-01 14:41:56.486 [I][runtime_stats:030]: Component Runtime Statistics
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   esphome.coroutine: count=311, avg=0.042ms, max=2.64ms, total=13.0ms
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   web_server: count=312, avg=0.032ms, max=1.50ms, total=10.0ms
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   light: count=311, avg=0.022ms, max=0.22ms, total=6.9ms
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   interval: count=6, avg=0.946ms, max=3.56ms, total=5.7ms
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   dmx: count=311, avg=0.008ms, max=0.40ms, total=2.5ms
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   wifi: count=311, avg=0.004ms, max=0.03ms, total=1.1ms
+2026-12-01 14:41:56.486 [I][runtime_stats:056]:   api: count=311, avg=0.002ms, max=0.04ms, total=0.6ms
+2026-12-01 14:41:56.486 [I][runtime_stats:070]:   main_loop: iters=316, active_avg=0.146ms, active_max=4.03ms, active_total=46.1ms, overhead_total=6.3ms
+2026-12-01 14:41:56.486 [I][runtime_stats:081]:   main_loop_overhead_section: before=2.1ms, tail=1.6ms, inter_component=2.6ms
+2026-12-01 14:41:56.486 [I][runtime_stats:087]:  Total stats (since boot): 7 active components
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   esphome.coroutine: count=9625, avg=0.037ms, max=3.67ms, total=360.3ms
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   web_server: count=8763, avg=0.031ms, max=4.22ms, total=269.4ms
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   dmx: count=9625, avg=0.006ms, max=0.48ms, total=62.3ms
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   interval: count=156, avg=0.388ms, max=4.88ms, total=60.5ms
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   wifi: count=9625, avg=0.005ms, max=9.88ms, total=48.7ms
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   light: count=2177, avg=0.022ms, max=0.26ms, total=47.6ms
+2026-12-01 14:41:56.486 [I][runtime_stats:095]:   api: count=9625, avg=0.004ms, max=5.90ms, total=42.7ms
+2026-12-01 14:41:56.486 [I][runtime_stats:105]:   main_loop: iters=9777, active_avg=0.110ms, active_max=19.38ms, active_total=1074.7ms, overhead_total=150.5ms
+2026-12-01 14:41:56.491 [I][runtime_stats:116]:   main_loop_overhead_section: before=57.1ms, tail=15.8ms, inter_component=77.5ms
+2026-12-01 14:41:57.210 [I][dmxtest:048]: LOOP: n=62 mittel=16.37 ms max=29.99 ms ueber30=0 ueber50=0 ueber100=0 gesamtmax=38.08 ms

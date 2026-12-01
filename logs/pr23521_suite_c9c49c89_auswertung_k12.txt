@@ -1,0 +1,8 @@
+===== Stufe k12: Sender t7tx_s25 auf Platine 1, Empfaenger t10rx auf Platine 2, 45 s, Start 2026-12-01 14:49:27 =====
+Platine 1 (Modul des Nebel-Controllers): ir-rf-nt8tx (uebersetzt 2026-11-30 13:54:30 +0100)  <-  nt7tx_s25_2026-11-30.ota.bin (776608 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-nt7tx-s25 | ESPHome 2026.12.0-dev | uebersetzt 2026-11-30 13:46:35 +0100
+Platine 2 (freier ESP32): ir-rf-su-t8rxaus (uebersetzt 2026-12-01 14:32:06 +0100)  <-  t10rx.ota.bin (788480 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-su-t10rx | ESPHome 2026.12.0-dev | uebersetzt 2026-12-01 13:37:45 +0100
+Stufe k12: 5 Pruefungen, davon bestanden 3, nicht bestanden 1, ohne Daten 1 | NEBELWACHE VERLETZT: 0

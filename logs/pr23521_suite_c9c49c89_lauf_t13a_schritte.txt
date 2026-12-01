@@ -1,0 +1,5 @@
+# Stufe t13a | Start 2026-12-01 14:54:06 | Sender ir-rf-su-t10tx | Empfaenger ir-rf-su-t13rx | Dauer 32 s
+2026-12-01 14:54:16.741 SCHRITT p1: N30 = 77 -> HTTP 200 (N30)
+2026-12-01 14:54:21.756 SCHRITT p1: N60 = 120 -> HTTP 200 (N60)
+2026-12-01 14:54:26.813 SCHRITT p1: N30 = 33 -> HTTP 200 (N30)
+2026-12-01 14:54:26.814 SCHRITT Ende der Aktionen

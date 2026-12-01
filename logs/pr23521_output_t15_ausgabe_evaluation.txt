@@ -1,0 +1,41 @@
+=== T15 Auswertung, Variante ausgabe: 1106 Sender-Schritte, 1036 Abbilder (SNAP), 2651 Ereigniszeilen am Empfaenger ===
+NEBELWACHE (Sender): 0 Verletzungen, 40 ok-Meldungen
+Empfaenger: Summe der Kanaele 1-13 im Empfang, groesster Wert: 0
+Zuordnung: 1035 Schritte mit Abbild, 71 Schritte ohne Abbild (nach dem ersten Treffer), 0 Schritte vor dem ersten Treffer, 1 Abbilder ohne Schritt
+vollstaendig ausgewertete Zyklen (>= 299 von 301 Schritten): 0 []
+--- Ausgaenge Kanal 30..42: 13455 Werte verglichen (Modell: lroundf(state*255)), Abweichungen: 0 ---
+Grenzfaelle x,5: 31 (Geraet = exakte Rundung half-away-from-zero: 27)
+   Schritt 30 (sweep) Kanal 31: Pegel 0.0392156877 float32-Modell 33, exakt 34, erhalten 34
+   Schritt 35 (sweep) Kanal 31: Pegel 0.0588235296 float32-Modell 37, exakt 38, erhalten 38
+   Schritt 40 (sweep) Kanal 31: Pegel 0.0784313753 float32-Modell 41, exakt 42, erhalten 42
+   Schritt 45 (sweep) Kanal 31: Pegel 0.0980392173 float32-Modell 45, exakt 46, erhalten 46
+   Schritt 50 (sweep) Kanal 31: Pegel 0.117647059 float32-Modell 49, exakt 49, erhalten 50
+Sweep Kanal 30: 256 von 256 verschiedenen Byte-Werten gesehen
+--- Rampen (5 s, Licht 0 -> 100 % und zurueck), 6 ausgewertet ---
+   Zyklus 0 auf: Rueckschritte 0 | verschiedene Werte Mono 63, R 63, G 63, B 63, Luefter 2 | groesster Sprung Mono 28, R 27
+   Zyklus 0 ab : Rueckschritte 0 | verschiedene Werte Mono 73, R 73, G 73, B 73, Luefter 1 | groesster Sprung Mono 27, R 27
+   Zyklus 1 auf: Rueckschritte 0 | verschiedene Werte Mono 60, R 60, G 60, B 60, Luefter 2 | groesster Sprung Mono 44, R 44
+   Zyklus 1 ab : Rueckschritte 0 | verschiedene Werte Mono 66, R 66, G 66, B 66, Luefter 1 | groesster Sprung Mono 18, R 18
+   Zyklus 2 auf: Rueckschritte 0 | verschiedene Werte Mono 58, R 59, G 59, B 59, Luefter 2 | groesster Sprung Mono 37, R 37
+   Zyklus 2 ab : Rueckschritte 0 | verschiedene Werte Mono 65, R 65, G 65, B 65, Luefter 1 | groesster Sprung Mono 27, R 27
+--- Rahmen je Sekunde am Empfaenger (198 Sekunden gewertet) ---
+   Rampen (ph 4/6) : Median 23.0 | kleinster 15 | groesster 29 | Sekunden < 80 % des Medians 1
+   uebrige Phasen  : Median 18.0 | kleinster 11 | groesster 25 | Sekunden < 80 % des Medians 17
+   alle            : Median 19.0 | kleinster 11 | groesster 29 | Sekunden < 80 % des Medians 18
+   Luecken > 50 ms zwischen Rahmen: 639, groesste Luecke 326 ms
+Schleifenabstand Empfaenger: mittlerer Abstand 17.17 ms, groesster 29.0 ms
+HINWEIS: 71 Schritte ohne Abbild (Marker nicht gesehen: Rahmenverlust oder Empfaenger zu langsam)
+HINWEIS: Rampe auf Zyklus 0: Mono nur 63 verschiedene Werte (Schwelle 100 = Annahme)
+HINWEIS: Rampe auf Zyklus 0: groesster Sprung Mono 28 (> 8 = Annahme)
+HINWEIS: Rampe ab Zyklus 0: groesster Sprung Mono 27 (> 8 = Annahme)
+HINWEIS: Rampe auf Zyklus 1: Mono nur 60 verschiedene Werte (Schwelle 100 = Annahme)
+HINWEIS: Rampe auf Zyklus 1: groesster Sprung Mono 44 (> 8 = Annahme)
+HINWEIS: Rampe ab Zyklus 1: groesster Sprung Mono 18 (> 8 = Annahme)
+HINWEIS: Rampe auf Zyklus 2: Mono nur 58 verschiedene Werte (Schwelle 100 = Annahme)
+HINWEIS: Rampe auf Zyklus 2: groesster Sprung Mono 37 (> 8 = Annahme)
+HINWEIS: Rampe ab Zyklus 2: groesster Sprung Mono 27 (> 8 = Annahme)
+FEHLER: 71 Schritte ohne Abbild (> 2 %)
+FEHLER: weniger als 2 vollstaendige Zyklen (0)
+FEHLER: Rahmen/s Median 19.0 < 30 (tx_interval 25 ms = 40/s erwartet; Schwelle = Annahme)
+FEHLER: Rahmen/s kleinster Wert 11 < 20
+VERDIKT T15 ausgabe: FAIL (71 Schritte ohne Abbild (> 2 %); weniger als 2 vollstaendige Zyklen (0); Rahmen/s Median 19.0 < 30 (tx_interval 25 ms = 40/s erwartet; Schwelle = Annahme); Rahmen/s kleinster Wert 11 < 20)

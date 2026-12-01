@@ -1,0 +1,25 @@
+===== Stufe t8_aus: Sender t8tx auf Platine 1, Empfaenger t8rxaus auf Platine 2, 110 s, Start 2026-12-01 14:47:08 =====
+Platine 2 (freier ESP32): ir-rf-su-t8rx (uebersetzt 2026-12-01 14:30:25 +0100)  <-  t8rxaus.ota.bin (782944 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-su-t8rxaus | ESPHome 2026.12.0-dev | uebersetzt 2026-12-01 14:32:06 +0100
+Platine 1 (Modul des Nebel-Controllers): ir-rf-nt8tx laeuft schon (uebersetzt 2026-11-30 13:54:30 +0100)
+Empfaenger laeuft, schreibe 110 s mit (bis etwa 14:49:27) ...
+Mitschnitt fertig 14:49:27 | Zeilen Empfaenger 219, Sender 245 | Abrisse der Verbindung: Empfaenger 0, Sender 0
+----- Auswertung t8_aus: Sender ir-rf-nt8tx, Empfaenger ir-rf-su-t8rxaus, 253 Zeilen Empfaenger, 281 Zeilen Sender -----
+NEBELWACHE: keine Verletzung (24 "ok"-Meldungen im Mitschnitt, je 5. Pruefung); Kanal 1-13 blieben im Sendepuffer 0.
+Sender: 4 PHASE-Zeilen | Empfaenger: 122 T8-Zeilen
+   vor der Pause: letzter Wert K30 77, K31 20
+   Timeout-Wert: None
+   Pause ab 2026-12-01 14:48:23.600: K30 wird NaN/-1 nach None s | Ende der Pause: K30 77, K31 20 (-2 = NaN)
+   Warnzeilen "No DMX input": 0 (erste nach None s) | "DMX input restored": 0 (nach None s ab Wiederbeginn)
+   nach der Pause: K30 wieder 77 nach 0.4 s | letzter Wert K30 77 | Proben je s K30 15.7
+Empfaenger: Warnungen / Fehler im Protokoll: 3
+       1x ][app:N]: Set flash_chip: generic under espN > framework > advanced to save IRAM
+       1x ][app:N]: Chip rev >= N.N detected. Set minimum_chip_revision: "N.N" under espN > framework > advanced to reduce binary size
+       1x ][app:N]: Bootloader supports SRAMN as IRAM (+NKB). Set sramN_as_iram: true under espN > framework > advanced
+Sender: Warnungen / Fehler im Protokoll: 3
+       1x ][app:N]: Set flash_chip: generic under espN > framework > advanced to save IRAM
+       1x ][app:N]: Chip rev >= N.N detected. Set minimum_chip_revision: "N.N" under espN > framework > advanced to reduce binary size
+       1x ][app:N]: Bootloader supports SRAMN as IRAM (+NKB). Set sramN_as_iram: true under espN > framework > advanced
+Hinweis: der Ereignisstrom des Webservers kann unter Last Zeilen auslassen; gezaehlte Protokollzeilen sind Mindestwerte, die Zaehler IN den Zeilen sind vollstaendig.
+===== Stufe t8_aus fertig 14:49:27 =====

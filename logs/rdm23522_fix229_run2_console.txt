@@ -1,0 +1,948 @@
+2026-12-01 13:52:20.272 [W][rdmtest:294]: RDMTEST: sek=369 rahmen=11350 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:20.272 [I][dmxtest:057]: TX: sek=369 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:21.274 [W][rdmtest:294]: RDMTEST: sek=370 rahmen=11383 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:21.327 [I][dmxtest:057]: TX: sek=370 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:22.287 [W][rdmtest:294]: RDMTEST: sek=371 rahmen=11416 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:22.343 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (371 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:22.343 [I][dmxtest:057]: TX: sek=371 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:23.269 [W][rdmtest:294]: RDMTEST: sek=372 rahmen=11450 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:23.340 [I][dmxtest:057]: TX: sek=372 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:24.269 [W][rdmtest:294]: RDMTEST: sek=373 rahmen=11483 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:24.367 [I][dmxtest:057]: TX: sek=373 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:25.283 [W][rdmtest:294]: RDMTEST: sek=374 rahmen=11516 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:25.355 [I][dmxtest:057]: TX: sek=374 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:26.281 [W][rdmtest:294]: RDMTEST: sek=375 rahmen=11550 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:26.331 [I][dmxtest:057]: TX: sek=375 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:27.274 [W][rdmtest:294]: RDMTEST: sek=376 rahmen=11583 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:27.444 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (376 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:27.444 [I][dmxtest:057]: TX: sek=376 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:28.270 [W][rdmtest:294]: RDMTEST: sek=377 rahmen=11616 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:28.332 [I][dmxtest:057]: TX: sek=377 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:29.276 [W][rdmtest:294]: RDMTEST: sek=378 rahmen=11650 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:29.387 [I][dmxtest:057]: TX: sek=378 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:30.270 [W][rdmtest:294]: RDMTEST: sek=379 rahmen=11683 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:30.324 [I][dmxtest:057]: TX: sek=379 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:31.274 [W][rdmtest:294]: RDMTEST: sek=380 rahmen=11716 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:31.327 [I][dmxtest:057]: TX: sek=380 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:32.272 [W][rdmtest:294]: RDMTEST: sek=381 rahmen=11750 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:32.329 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (381 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:32.329 [I][dmxtest:057]: TX: sek=381 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:33.270 [W][rdmtest:294]: RDMTEST: sek=382 rahmen=11783 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:33.377 [I][dmxtest:057]: TX: sek=382 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:34.270 [W][rdmtest:294]: RDMTEST: sek=383 rahmen=11816 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:34.402 [I][dmxtest:057]: TX: sek=383 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:35.269 [W][rdmtest:294]: RDMTEST: sek=384 rahmen=11843 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:52:35.321 [I][dmxtest:057]: TX: sek=384 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:52:36.272 [W][rdmtest:294]: RDMTEST: sek=385 rahmen=11843 rdm_ok=141 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:52:36.451 [I][dmxtest:057]: TX: sek=385 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:52:36.548 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:52:36.663 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:52:36.663 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:52:36.663 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:52:36.663 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:52:36.663 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:52:36.727 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:52:36.727 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:52:36.727 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:52:36.727 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:52:36.775 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:52:37.270 [W][rdmtest:294]: RDMTEST: sek=386 rahmen=11868 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=25 q_aktiv=1
+2026-12-01 13:52:37.321 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (386 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:37.321 [I][dmxtest:057]: TX: sek=386 gesendet=25 fehler=0 pause=0 slots=512
+2026-12-01 13:52:38.272 [W][rdmtest:294]: RDMTEST: sek=387 rahmen=11901 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:38.326 [I][dmxtest:057]: TX: sek=387 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:39.282 [W][rdmtest:294]: RDMTEST: sek=388 rahmen=11934 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:39.332 [I][dmxtest:057]: TX: sek=388 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:40.270 [W][rdmtest:294]: RDMTEST: sek=389 rahmen=11968 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:40.335 [I][dmxtest:057]: TX: sek=389 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:41.272 [W][rdmtest:294]: RDMTEST: sek=390 rahmen=12001 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:41.376 [I][dmxtest:057]: TX: sek=390 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:42.281 [W][rdmtest:294]: RDMTEST: sek=391 rahmen=12034 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:42.330 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (391 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:42.330 [I][dmxtest:057]: TX: sek=391 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:43.278 [W][rdmtest:294]: RDMTEST: sek=392 rahmen=12068 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:43.330 [I][dmxtest:057]: TX: sek=392 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:44.270 [W][rdmtest:294]: RDMTEST: sek=393 rahmen=12101 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:44.439 [I][dmxtest:057]: TX: sek=393 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:45.270 [W][rdmtest:294]: RDMTEST: sek=394 rahmen=12134 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:45.332 [I][dmxtest:057]: TX: sek=394 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:46.274 [W][rdmtest:294]: RDMTEST: sek=395 rahmen=12168 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:46.348 [I][dmxtest:057]: TX: sek=395 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:47.272 [W][rdmtest:294]: RDMTEST: sek=396 rahmen=12201 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:47.411 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (396 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:47.411 [I][dmxtest:057]: TX: sek=396 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:48.270 [W][rdmtest:294]: RDMTEST: sek=397 rahmen=12234 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:48.433 [I][dmxtest:057]: TX: sek=397 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:49.271 [W][rdmtest:294]: RDMTEST: sek=398 rahmen=12268 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:49.321 [I][dmxtest:057]: TX: sek=398 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:50.270 [W][rdmtest:294]: RDMTEST: sek=399 rahmen=12301 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:50.317 [I][dmxtest:057]: TX: sek=399 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:51.270 [W][rdmtest:294]: RDMTEST: sek=400 rahmen=12334 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:51.315 [I][dmxtest:057]: TX: sek=400 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:52.271 [W][rdmtest:294]: RDMTEST: sek=401 rahmen=12368 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:52.425 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (401 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:52.426 [I][dmxtest:057]: TX: sek=401 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:52:53.272 [W][rdmtest:294]: RDMTEST: sek=402 rahmen=12401 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:53.340 [I][dmxtest:057]: TX: sek=402 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:54.270 [W][rdmtest:294]: RDMTEST: sek=403 rahmen=12434 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:54.369 [I][dmxtest:057]: TX: sek=403 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:55.287 [W][rdmtest:294]: RDMTEST: sek=404 rahmen=12461 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:52:55.363 [I][dmxtest:057]: TX: sek=404 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:52:56.280 [W][rdmtest:294]: RDMTEST: sek=405 rahmen=12461 rdm_ok=148 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:52:56.331 [I][dmxtest:057]: TX: sek=405 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:52:56.551 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:52:56.602 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:52:56.602 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:52:56.727 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:52:56.727 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:52:56.727 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:52:56.727 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:52:56.727 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:52:56.727 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:52:56.727 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:52:56.830 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:52:56.830 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:52:56.830 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:52:57.271 [W][rdmtest:294]: RDMTEST: sek=406 rahmen=12485 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-12-01 13:52:57.444 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (406 Pruefungen, Verletzungen 0)
+2026-12-01 13:52:57.444 [I][dmxtest:057]: TX: sek=406 gesendet=25 fehler=0 pause=0 slots=512
+2026-12-01 13:52:58.270 [W][rdmtest:294]: RDMTEST: sek=407 rahmen=12519 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:52:58.363 [I][dmxtest:057]: TX: sek=407 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:52:59.279 [W][rdmtest:294]: RDMTEST: sek=408 rahmen=12552 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:52:59.331 [I][dmxtest:057]: TX: sek=408 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:00.273 [W][rdmtest:294]: RDMTEST: sek=409 rahmen=12585 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:00.324 [I][dmxtest:057]: TX: sek=409 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:01.271 [W][rdmtest:294]: RDMTEST: sek=410 rahmen=12619 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:01.437 [I][dmxtest:057]: TX: sek=410 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:02.270 [W][rdmtest:294]: RDMTEST: sek=411 rahmen=12652 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:02.329 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (411 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:02.329 [I][dmxtest:057]: TX: sek=411 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:03.277 [W][rdmtest:294]: RDMTEST: sek=412 rahmen=12685 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:03.395 [I][dmxtest:057]: TX: sek=412 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:04.274 [W][rdmtest:294]: RDMTEST: sek=413 rahmen=12719 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:04.330 [I][dmxtest:057]: TX: sek=413 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:05.270 [W][rdmtest:294]: RDMTEST: sek=414 rahmen=12752 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:05.432 [I][dmxtest:057]: TX: sek=414 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:06.274 [W][rdmtest:294]: RDMTEST: sek=415 rahmen=12785 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:06.454 [I][dmxtest:057]: TX: sek=415 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:07.270 [W][rdmtest:294]: RDMTEST: sek=416 rahmen=12819 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:07.340 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (416 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:07.340 [I][dmxtest:057]: TX: sek=416 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:08.270 [W][rdmtest:294]: RDMTEST: sek=417 rahmen=12852 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:08.321 [I][dmxtest:057]: TX: sek=417 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:09.269 [W][rdmtest:294]: RDMTEST: sek=418 rahmen=12885 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:09.424 [I][dmxtest:057]: TX: sek=418 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:10.272 [W][rdmtest:294]: RDMTEST: sek=419 rahmen=12919 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:10.345 [I][dmxtest:057]: TX: sek=419 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:11.270 [W][rdmtest:294]: RDMTEST: sek=420 rahmen=12952 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:11.369 [I][dmxtest:057]: TX: sek=420 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:12.288 [W][rdmtest:294]: RDMTEST: sek=421 rahmen=12985 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:12.342 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (421 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:12.342 [I][dmxtest:057]: TX: sek=421 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:13.284 [W][rdmtest:294]: RDMTEST: sek=422 rahmen=13019 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:13.333 [I][dmxtest:057]: TX: sek=422 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:14.270 [W][rdmtest:294]: RDMTEST: sek=423 rahmen=13052 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:14.336 [I][dmxtest:057]: TX: sek=423 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:15.273 [W][rdmtest:294]: RDMTEST: sek=424 rahmen=13079 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:53:15.331 [I][dmxtest:057]: TX: sek=424 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:53:16.277 [W][rdmtest:294]: RDMTEST: sek=425 rahmen=13079 rdm_ok=156 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:53:16.330 [I][dmxtest:057]: TX: sek=425 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:53:16.555 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:53:16.612 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:53:16.612 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-12-01 13:53:16.712 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:53:16.713 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:16.713 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:53:16.713 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:16.713 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:53:16.713 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:16.713 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:53:16.929 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:53:16.929 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-12-01 13:53:16.929 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:16.929 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-12-01 13:53:17.271 [W][rdmtest:294]: RDMTEST: sek=426 rahmen=13103 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-12-01 13:53:17.324 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (426 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:17.324 [I][dmxtest:057]: TX: sek=426 gesendet=24 fehler=0 pause=0 slots=512
+2026-12-01 13:53:18.271 [W][rdmtest:294]: RDMTEST: sek=427 rahmen=13137 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:18.331 [I][dmxtest:057]: TX: sek=427 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:19.270 [W][rdmtest:294]: RDMTEST: sek=428 rahmen=13170 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:19.359 [I][dmxtest:057]: TX: sek=428 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:20.271 [W][rdmtest:294]: RDMTEST: sek=429 rahmen=13203 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:20.320 [I][dmxtest:057]: TX: sek=429 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:21.273 [W][rdmtest:294]: RDMTEST: sek=430 rahmen=13237 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:21.323 [I][dmxtest:057]: TX: sek=430 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:22.272 [W][rdmtest:294]: RDMTEST: sek=431 rahmen=13270 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:22.325 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (431 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:22.326 [I][dmxtest:057]: TX: sek=431 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:23.274 [W][rdmtest:294]: RDMTEST: sek=432 rahmen=13303 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:23.344 [I][dmxtest:057]: TX: sek=432 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:24.271 [W][rdmtest:294]: RDMTEST: sek=433 rahmen=13337 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:24.337 [I][dmxtest:057]: TX: sek=433 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:25.274 [W][rdmtest:294]: RDMTEST: sek=434 rahmen=13370 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:25.321 [I][dmxtest:057]: TX: sek=434 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:26.283 [W][rdmtest:294]: RDMTEST: sek=435 rahmen=13403 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:26.338 [I][dmxtest:057]: TX: sek=435 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:27.271 [W][rdmtest:294]: RDMTEST: sek=436 rahmen=13437 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:27.337 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (436 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:27.337 [I][dmxtest:057]: TX: sek=436 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:28.272 [W][rdmtest:294]: RDMTEST: sek=437 rahmen=13470 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:28.365 [I][dmxtest:057]: TX: sek=437 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:29.282 [W][rdmtest:294]: RDMTEST: sek=438 rahmen=13503 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:29.330 [I][dmxtest:057]: TX: sek=438 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:30.276 [W][rdmtest:294]: RDMTEST: sek=439 rahmen=13537 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:30.338 [I][dmxtest:057]: TX: sek=439 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:31.273 [W][rdmtest:294]: RDMTEST: sek=440 rahmen=13570 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:31.330 [I][dmxtest:057]: TX: sek=440 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:32.271 [W][rdmtest:294]: RDMTEST: sek=441 rahmen=13603 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:32.330 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (441 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:32.330 [I][dmxtest:057]: TX: sek=441 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:33.276 [W][rdmtest:294]: RDMTEST: sek=442 rahmen=13637 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:33.349 [I][dmxtest:057]: TX: sek=442 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:34.273 [W][rdmtest:294]: RDMTEST: sek=443 rahmen=13670 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:34.332 [I][dmxtest:057]: TX: sek=443 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:35.273 [W][rdmtest:294]: RDMTEST: sek=444 rahmen=13697 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:53:35.327 [I][dmxtest:057]: TX: sek=444 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:53:36.277 [W][rdmtest:294]: RDMTEST: sek=445 rahmen=13697 rdm_ok=164 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:53:36.327 [I][dmxtest:057]: TX: sek=445 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:53:36.557 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:53:36.662 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:53:36.662 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-12-01 13:53:36.662 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-12-01 13:53:36.662 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:36.662 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-12-01 13:53:36.736 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:36.736 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:53:36.736 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:36.736 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:53:36.736 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:53:36.736 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=41
+2026-12-01 13:53:36.795 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:36.795 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:53:36.795 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:53:36.990 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:53:37.274 [W][rdmtest:294]: RDMTEST: sek=446 rahmen=13721 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-12-01 13:53:37.326 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (446 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:37.326 [I][dmxtest:057]: TX: sek=446 gesendet=24 fehler=0 pause=0 slots=512
+2026-12-01 13:53:38.277 [W][rdmtest:294]: RDMTEST: sek=447 rahmen=13755 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:38.401 [I][dmxtest:057]: TX: sek=447 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:39.273 [W][rdmtest:294]: RDMTEST: sek=448 rahmen=13788 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:39.324 [I][dmxtest:057]: TX: sek=448 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:40.272 [W][rdmtest:294]: RDMTEST: sek=449 rahmen=13821 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:40.343 [I][dmxtest:057]: TX: sek=449 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:41.272 [W][rdmtest:294]: RDMTEST: sek=450 rahmen=13855 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:41.371 [I][dmxtest:057]: TX: sek=450 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:42.287 [W][rdmtest:294]: RDMTEST: sek=451 rahmen=13888 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:42.359 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (451 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:42.359 [I][dmxtest:057]: TX: sek=451 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:43.281 [W][rdmtest:294]: RDMTEST: sek=452 rahmen=13921 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:43.337 [I][dmxtest:057]: TX: sek=452 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:44.273 [W][rdmtest:294]: RDMTEST: sek=453 rahmen=13955 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:44.339 [I][dmxtest:057]: TX: sek=453 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:45.272 [W][rdmtest:294]: RDMTEST: sek=454 rahmen=13988 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:45.332 [I][dmxtest:057]: TX: sek=454 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:46.282 [W][rdmtest:294]: RDMTEST: sek=455 rahmen=14021 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:46.338 [I][dmxtest:057]: TX: sek=455 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:47.274 [W][rdmtest:294]: RDMTEST: sek=456 rahmen=14055 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:47.415 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (456 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:47.415 [I][dmxtest:057]: TX: sek=456 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:48.275 [W][rdmtest:294]: RDMTEST: sek=457 rahmen=14088 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:48.439 [I][dmxtest:057]: TX: sek=457 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:49.274 [W][rdmtest:294]: RDMTEST: sek=458 rahmen=14121 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:49.358 [I][dmxtest:057]: TX: sek=458 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:50.274 [W][rdmtest:294]: RDMTEST: sek=459 rahmen=14155 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:50.397 [I][dmxtest:057]: TX: sek=459 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:51.273 [W][rdmtest:294]: RDMTEST: sek=460 rahmen=14188 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:51.406 [I][dmxtest:057]: TX: sek=460 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:52.273 [W][rdmtest:294]: RDMTEST: sek=461 rahmen=14221 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:52.437 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (461 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:52.437 [I][dmxtest:057]: TX: sek=461 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:53.272 [W][rdmtest:294]: RDMTEST: sek=462 rahmen=14255 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:53.355 [I][dmxtest:057]: TX: sek=462 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:54.282 [W][rdmtest:294]: RDMTEST: sek=463 rahmen=14288 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:54.376 [I][dmxtest:057]: TX: sek=463 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:53:55.292 [W][rdmtest:294]: RDMTEST: sek=464 rahmen=14315 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:53:55.349 [I][dmxtest:057]: TX: sek=464 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:53:56.286 [W][rdmtest:294]: RDMTEST: sek=465 rahmen=14315 rdm_ok=173 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:53:56.339 [I][dmxtest:057]: TX: sek=465 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:53:56.560 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:53:56.728 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:53:56.729 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:53:56.729 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:53:56.729 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:56.729 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:53:56.729 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:56.729 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:53:56.729 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:56.798 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:53:56.798 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:53:56.798 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:53:56.798 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:53:57.278 [W][rdmtest:294]: RDMTEST: sek=466 rahmen=14339 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-12-01 13:53:57.451 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (466 Pruefungen, Verletzungen 0)
+2026-12-01 13:53:57.451 [I][dmxtest:057]: TX: sek=466 gesendet=24 fehler=0 pause=0 slots=512
+2026-12-01 13:53:58.273 [W][rdmtest:294]: RDMTEST: sek=467 rahmen=14373 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:53:58.333 [I][dmxtest:057]: TX: sek=467 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:53:59.285 [W][rdmtest:294]: RDMTEST: sek=468 rahmen=14406 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:53:59.394 [I][dmxtest:057]: TX: sek=468 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:00.280 [W][rdmtest:294]: RDMTEST: sek=469 rahmen=14439 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:00.417 [I][dmxtest:057]: TX: sek=469 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:01.273 [W][rdmtest:294]: RDMTEST: sek=470 rahmen=14473 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:01.444 [I][dmxtest:057]: TX: sek=470 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:02.274 [W][rdmtest:294]: RDMTEST: sek=471 rahmen=14506 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:02.330 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (471 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:02.330 [I][dmxtest:057]: TX: sek=471 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:03.279 [W][rdmtest:294]: RDMTEST: sek=472 rahmen=14539 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:03.325 [I][dmxtest:057]: TX: sek=472 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:04.273 [W][rdmtest:294]: RDMTEST: sek=473 rahmen=14573 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:04.319 [I][dmxtest:057]: TX: sek=473 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:05.273 [W][rdmtest:294]: RDMTEST: sek=474 rahmen=14606 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:05.333 [I][dmxtest:057]: TX: sek=474 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:06.273 [W][rdmtest:294]: RDMTEST: sek=475 rahmen=14639 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:06.355 [I][dmxtest:057]: TX: sek=475 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:07.276 [W][rdmtest:294]: RDMTEST: sek=476 rahmen=14673 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:07.327 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (476 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:07.328 [I][dmxtest:057]: TX: sek=476 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:08.274 [W][rdmtest:294]: RDMTEST: sek=477 rahmen=14706 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:08.319 [I][dmxtest:057]: TX: sek=477 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:09.272 [W][rdmtest:294]: RDMTEST: sek=478 rahmen=14739 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:09.327 [I][dmxtest:057]: TX: sek=478 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:10.275 [W][rdmtest:294]: RDMTEST: sek=479 rahmen=14773 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:10.323 [I][dmxtest:057]: TX: sek=479 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:11.276 [W][rdmtest:294]: RDMTEST: sek=480 rahmen=14806 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:11.369 [I][dmxtest:057]: TX: sek=480 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:12.276 [W][rdmtest:294]: RDMTEST: sek=481 rahmen=14839 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:12.329 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (481 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:12.329 [I][dmxtest:057]: TX: sek=481 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:13.284 [W][rdmtest:294]: RDMTEST: sek=482 rahmen=14873 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:13.424 [I][dmxtest:057]: TX: sek=482 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:14.275 [W][rdmtest:294]: RDMTEST: sek=483 rahmen=14906 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:14.341 [I][dmxtest:057]: TX: sek=483 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:15.277 [W][rdmtest:294]: RDMTEST: sek=484 rahmen=14933 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:54:15.336 [I][dmxtest:057]: TX: sek=484 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:54:16.285 [W][rdmtest:294]: RDMTEST: sek=485 rahmen=14933 rdm_ok=180 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:54:16.340 [I][dmxtest:057]: TX: sek=485 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:54:16.565 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:54:16.615 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:54:16.615 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-12-01 13:54:16.670 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:54:16.670 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:16.670 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:54:16.721 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:16.721 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:54:16.721 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:16.721 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:54:16.773 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:54:16.773 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-12-01 13:54:16.903 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:16.903 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-12-01 13:54:16.903 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:54:16.903 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:54:17.279 [W][rdmtest:294]: RDMTEST: sek=486 rahmen=14957 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-12-01 13:54:17.331 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (486 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:17.331 [I][dmxtest:057]: TX: sek=486 gesendet=24 fehler=0 pause=0 slots=512
+2026-12-01 13:54:18.279 [W][rdmtest:294]: RDMTEST: sek=487 rahmen=14990 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:18.339 [I][dmxtest:057]: TX: sek=487 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:19.274 [W][rdmtest:294]: RDMTEST: sek=488 rahmen=15024 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:19.332 [I][dmxtest:057]: TX: sek=488 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:20.278 [W][rdmtest:294]: RDMTEST: sek=489 rahmen=15057 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:20.356 [I][dmxtest:057]: TX: sek=489 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:21.274 [W][rdmtest:294]: RDMTEST: sek=490 rahmen=15090 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:21.411 [I][dmxtest:057]: TX: sek=490 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:22.274 [W][rdmtest:294]: RDMTEST: sek=491 rahmen=15124 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:22.641 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (491 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:22.641 [I][dmxtest:057]: TX: sek=491 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:23.275 [W][rdmtest:294]: RDMTEST: sek=492 rahmen=15157 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:23.467 [I][dmxtest:057]: TX: sek=492 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:24.279 [W][rdmtest:294]: RDMTEST: sek=493 rahmen=15190 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:24.379 [I][dmxtest:057]: TX: sek=493 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:25.276 [W][rdmtest:294]: RDMTEST: sek=494 rahmen=15224 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:25.339 [I][dmxtest:057]: TX: sek=494 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:26.289 [W][rdmtest:294]: RDMTEST: sek=495 rahmen=15257 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:26.430 [I][dmxtest:057]: TX: sek=495 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:27.274 [W][rdmtest:294]: RDMTEST: sek=496 rahmen=15290 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:27.481 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (496 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:27.481 [I][dmxtest:057]: TX: sek=496 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:28.276 [W][rdmtest:294]: RDMTEST: sek=497 rahmen=15324 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:28.374 [I][dmxtest:057]: TX: sek=497 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:29.274 [W][rdmtest:294]: RDMTEST: sek=498 rahmen=15357 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:29.327 [I][dmxtest:057]: TX: sek=498 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:30.282 [W][rdmtest:294]: RDMTEST: sek=499 rahmen=15390 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:30.334 [I][dmxtest:057]: TX: sek=499 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:31.275 [W][rdmtest:294]: RDMTEST: sek=500 rahmen=15424 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:31.446 [I][dmxtest:057]: TX: sek=500 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:32.274 [W][rdmtest:294]: RDMTEST: sek=501 rahmen=15457 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:32.369 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (501 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:32.369 [I][dmxtest:057]: TX: sek=501 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:33.282 [W][rdmtest:294]: RDMTEST: sek=502 rahmen=15490 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:33.391 [I][dmxtest:057]: TX: sek=502 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:34.276 [W][rdmtest:294]: RDMTEST: sek=503 rahmen=15524 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:34.325 [I][dmxtest:057]: TX: sek=503 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:35.275 [W][rdmtest:294]: RDMTEST: sek=504 rahmen=15551 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=27 q_aktiv=1
+2026-12-01 13:54:35.335 [I][dmxtest:057]: TX: sek=504 gesendet=27 fehler=0 pause=0 slots=512
+2026-12-01 13:54:36.277 [W][rdmtest:294]: RDMTEST: sek=505 rahmen=15551 rdm_ok=189 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:54:36.373 [I][dmxtest:057]: TX: sek=505 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:54:36.587 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-12-01 13:54:36.642 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:54:36.642 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:54:36.791 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:54:36.791 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:36.791 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-12-01 13:54:36.791 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:36.791 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:54:36.791 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:54:36.791 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:54:36.791 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:36.849 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-12-01 13:54:37.276 [W][rdmtest:294]: RDMTEST: sek=506 rahmen=15575 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=24 q_aktiv=1
+2026-12-01 13:54:37.321 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (506 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:37.321 [I][dmxtest:057]: TX: sek=506 gesendet=24 fehler=0 pause=0 slots=512
+2026-12-01 13:54:38.278 [W][rdmtest:294]: RDMTEST: sek=507 rahmen=15608 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:38.334 [I][dmxtest:057]: TX: sek=507 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:39.299 [W][rdmtest:294]: RDMTEST: sek=508 rahmen=15641 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:39.358 [I][dmxtest:057]: TX: sek=508 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:40.276 [W][rdmtest:294]: RDMTEST: sek=509 rahmen=15675 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:40.366 [I][dmxtest:057]: TX: sek=509 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:41.278 [W][rdmtest:294]: RDMTEST: sek=510 rahmen=15708 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:41.344 [I][dmxtest:057]: TX: sek=510 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:42.277 [W][rdmtest:294]: RDMTEST: sek=511 rahmen=15741 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:42.401 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (511 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:42.401 [I][dmxtest:057]: TX: sek=511 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:43.287 [W][rdmtest:294]: RDMTEST: sek=512 rahmen=15775 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:43.332 [I][dmxtest:057]: TX: sek=512 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:44.278 [W][rdmtest:294]: RDMTEST: sek=513 rahmen=15808 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:44.342 [I][dmxtest:057]: TX: sek=513 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:45.276 [W][rdmtest:294]: RDMTEST: sek=514 rahmen=15841 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:45.339 [I][dmxtest:057]: TX: sek=514 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:46.287 [W][rdmtest:294]: RDMTEST: sek=515 rahmen=15875 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:46.499 [I][dmxtest:057]: TX: sek=515 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:47.280 [W][rdmtest:294]: RDMTEST: sek=516 rahmen=15908 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:47.335 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (516 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:47.335 [I][dmxtest:057]: TX: sek=516 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:48.280 [W][rdmtest:294]: RDMTEST: sek=517 rahmen=15941 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:48.444 [I][dmxtest:057]: TX: sek=517 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:49.280 [W][rdmtest:294]: RDMTEST: sek=518 rahmen=15975 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:49.366 [I][dmxtest:057]: TX: sek=518 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:50.281 [W][rdmtest:294]: RDMTEST: sek=519 rahmen=16008 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:50.337 [I][dmxtest:057]: TX: sek=519 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:51.278 [W][rdmtest:294]: RDMTEST: sek=520 rahmen=16041 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:51.326 [I][dmxtest:057]: TX: sek=520 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:52.279 [W][rdmtest:294]: RDMTEST: sek=521 rahmen=16075 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:52.438 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (521 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:52.438 [I][dmxtest:057]: TX: sek=521 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:54:53.564 [W][rdmtest:294]: RDMTEST: sek=522 rahmen=16108 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:53.630 [I][dmxtest:057]: TX: sek=522 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:54.277 [W][rdmtest:294]: RDMTEST: sek=523 rahmen=16141 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:54.346 [I][dmxtest:057]: TX: sek=523 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:55.279 [W][rdmtest:294]: RDMTEST: sek=524 rahmen=16169 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-12-01 13:54:55.335 [I][dmxtest:057]: TX: sek=524 gesendet=28 fehler=0 pause=0 slots=512
+2026-12-01 13:54:56.291 [W][rdmtest:294]: RDMTEST: sek=525 rahmen=16169 rdm_ok=196 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:54:56.349 [I][dmxtest:057]: TX: sek=525 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:54:56.599 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1493
+2026-12-01 13:54:56.647 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:54:56.647 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-12-01 13:54:56.648 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:54:56.738 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:56.738 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-12-01 13:54:56.738 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:56.738 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:54:56.738 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:56.738 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:54:56.840 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:54:56.840 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=41
+2026-12-01 13:54:56.840 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:54:56.840 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:54:56.840 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:54:56.840 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:54:57.277 [W][rdmtest:294]: RDMTEST: sek=526 rahmen=16192 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-12-01 13:54:57.455 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (526 Pruefungen, Verletzungen 0)
+2026-12-01 13:54:57.455 [I][dmxtest:057]: TX: sek=526 gesendet=24 fehler=0 pause=0 slots=512
+2026-12-01 13:54:58.279 [W][rdmtest:294]: RDMTEST: sek=527 rahmen=16226 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:54:58.400 [I][dmxtest:057]: TX: sek=527 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:54:59.292 [W][rdmtest:294]: RDMTEST: sek=528 rahmen=16259 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:54:59.505 [I][dmxtest:057]: TX: sek=528 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:00.285 [W][rdmtest:294]: RDMTEST: sek=529 rahmen=16292 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:00.336 [I][dmxtest:057]: TX: sek=529 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:01.277 [W][rdmtest:294]: RDMTEST: sek=530 rahmen=16326 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:01.447 [I][dmxtest:057]: TX: sek=530 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:02.277 [W][rdmtest:294]: RDMTEST: sek=531 rahmen=16359 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:02.369 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (531 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:02.369 [I][dmxtest:057]: TX: sek=531 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:03.285 [W][rdmtest:294]: RDMTEST: sek=532 rahmen=16392 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:03.341 [I][dmxtest:057]: TX: sek=532 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:04.278 [W][rdmtest:294]: RDMTEST: sek=533 rahmen=16426 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:04.333 [I][dmxtest:057]: TX: sek=533 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:05.276 [W][rdmtest:294]: RDMTEST: sek=534 rahmen=16459 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:05.440 [I][dmxtest:057]: TX: sek=534 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:06.278 [W][rdmtest:294]: RDMTEST: sek=535 rahmen=16492 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:06.332 [I][dmxtest:057]: TX: sek=535 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:07.279 [W][rdmtest:294]: RDMTEST: sek=536 rahmen=16526 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:07.351 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (536 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:07.351 [I][dmxtest:057]: TX: sek=536 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:08.279 [W][rdmtest:294]: RDMTEST: sek=537 rahmen=16559 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:08.334 [I][dmxtest:057]: TX: sek=537 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:09.276 [W][rdmtest:294]: RDMTEST: sek=538 rahmen=16592 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:09.336 [I][dmxtest:057]: TX: sek=538 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:10.281 [W][rdmtest:294]: RDMTEST: sek=539 rahmen=16626 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:10.332 [I][dmxtest:057]: TX: sek=539 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:11.279 [W][rdmtest:294]: RDMTEST: sek=540 rahmen=16659 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:11.380 [I][dmxtest:057]: TX: sek=540 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:12.277 [W][rdmtest:294]: RDMTEST: sek=541 rahmen=16692 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:12.333 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (541 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:12.333 [I][dmxtest:057]: TX: sek=541 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:13.290 [W][rdmtest:294]: RDMTEST: sek=542 rahmen=16726 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:13.349 [I][dmxtest:057]: TX: sek=542 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:14.276 [W][rdmtest:294]: RDMTEST: sek=543 rahmen=16759 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:14.330 [I][dmxtest:057]: TX: sek=543 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:15.316 [W][rdmtest:294]: RDMTEST: sek=544 rahmen=16787 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-12-01 13:55:15.378 [I][dmxtest:057]: TX: sek=544 gesendet=28 fehler=0 pause=0 slots=512
+2026-12-01 13:55:16.293 [W][rdmtest:294]: RDMTEST: sek=545 rahmen=16787 rdm_ok=205 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:55:16.406 [I][dmxtest:057]: TX: sek=545 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:55:16.597 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:55:16.709 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:55:16.710 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:55:16.710 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:55:16.710 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:16.710 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:55:16.710 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:16.710 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:55:16.771 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:55:16.772 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:55:16.823 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:16.823 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:55:17.283 [W][rdmtest:294]: RDMTEST: sek=546 rahmen=16810 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-12-01 13:55:17.334 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (546 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:17.334 [I][dmxtest:057]: TX: sek=546 gesendet=23 fehler=0 pause=0 slots=512
+2026-12-01 13:55:18.277 [W][rdmtest:294]: RDMTEST: sek=547 rahmen=16844 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:18.445 [I][dmxtest:057]: TX: sek=547 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:19.278 [W][rdmtest:294]: RDMTEST: sek=548 rahmen=16877 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:19.368 [I][dmxtest:057]: TX: sek=548 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:20.284 [W][rdmtest:294]: RDMTEST: sek=549 rahmen=16910 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:20.334 [I][dmxtest:057]: TX: sek=549 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:21.277 [W][rdmtest:294]: RDMTEST: sek=550 rahmen=16944 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:21.327 [I][dmxtest:057]: TX: sek=550 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:22.277 [W][rdmtest:294]: RDMTEST: sek=551 rahmen=16977 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:22.438 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (551 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:22.438 [I][dmxtest:057]: TX: sek=551 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:23.280 [W][rdmtest:294]: RDMTEST: sek=552 rahmen=17010 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:23.329 [I][dmxtest:057]: TX: sek=552 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:24.280 [W][rdmtest:294]: RDMTEST: sek=553 rahmen=17044 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:24.350 [I][dmxtest:057]: TX: sek=553 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:25.276 [W][rdmtest:294]: RDMTEST: sek=554 rahmen=17077 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:25.523 [I][dmxtest:057]: TX: sek=554 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:26.278 [W][rdmtest:294]: RDMTEST: sek=555 rahmen=17110 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:26.328 [I][dmxtest:057]: TX: sek=555 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:27.281 [W][rdmtest:294]: RDMTEST: sek=556 rahmen=17144 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:27.361 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (556 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:27.361 [I][dmxtest:057]: TX: sek=556 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:28.278 [W][rdmtest:294]: RDMTEST: sek=557 rahmen=17177 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:28.326 [I][dmxtest:057]: TX: sek=557 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:29.278 [W][rdmtest:294]: RDMTEST: sek=558 rahmen=17210 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:29.338 [I][dmxtest:057]: TX: sek=558 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:30.288 [W][rdmtest:294]: RDMTEST: sek=559 rahmen=17244 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:30.429 [I][dmxtest:057]: TX: sek=559 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:31.278 [W][rdmtest:294]: RDMTEST: sek=560 rahmen=17277 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:31.454 [I][dmxtest:057]: TX: sek=560 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:32.277 [W][rdmtest:294]: RDMTEST: sek=561 rahmen=17310 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:32.376 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (561 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:32.377 [I][dmxtest:057]: TX: sek=561 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:33.291 [W][rdmtest:294]: RDMTEST: sek=562 rahmen=17344 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:33.396 [I][dmxtest:057]: TX: sek=562 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:34.281 [W][rdmtest:294]: RDMTEST: sek=563 rahmen=17377 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:34.426 [I][dmxtest:057]: TX: sek=563 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:35.278 [W][rdmtest:294]: RDMTEST: sek=564 rahmen=17405 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-12-01 13:55:35.446 [I][dmxtest:057]: TX: sek=564 gesendet=28 fehler=0 pause=0 slots=512
+2026-12-01 13:55:36.281 [W][rdmtest:294]: RDMTEST: sek=565 rahmen=17405 rdm_ok=212 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:55:36.333 [I][dmxtest:057]: TX: sek=565 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:55:36.596 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:55:36.643 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:55:36.643 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:55:36.705 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-12-01 13:55:36.705 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:55:36.749 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:36.750 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:55:36.750 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:36.750 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:55:36.750 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:55:36.804 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:36.887 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:55:36.887 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:55:36.887 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:55:37.282 [W][rdmtest:294]: RDMTEST: sek=566 rahmen=17428 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-12-01 13:55:37.391 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (566 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:37.391 [I][dmxtest:057]: TX: sek=566 gesendet=23 fehler=0 pause=0 slots=512
+2026-12-01 13:55:38.281 [W][rdmtest:294]: RDMTEST: sek=567 rahmen=17462 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:38.411 [I][dmxtest:057]: TX: sek=567 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:39.301 [W][rdmtest:294]: RDMTEST: sek=568 rahmen=17495 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:39.505 [I][dmxtest:057]: TX: sek=568 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:40.289 [W][rdmtest:294]: RDMTEST: sek=569 rahmen=17528 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:40.479 [I][dmxtest:057]: TX: sek=569 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:41.280 [W][rdmtest:294]: RDMTEST: sek=570 rahmen=17562 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:41.416 [I][dmxtest:057]: TX: sek=570 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:42.304 [W][rdmtest:294]: RDMTEST: sek=571 rahmen=17595 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:42.514 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (571 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:42.514 [I][dmxtest:057]: TX: sek=571 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:43.294 [W][rdmtest:294]: RDMTEST: sek=572 rahmen=17628 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:43.401 [I][dmxtest:057]: TX: sek=572 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:44.280 [W][rdmtest:294]: RDMTEST: sek=573 rahmen=17662 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:44.350 [I][dmxtest:057]: TX: sek=573 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:45.280 [W][rdmtest:294]: RDMTEST: sek=574 rahmen=17695 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:45.382 [I][dmxtest:057]: TX: sek=574 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:46.293 [W][rdmtest:294]: RDMTEST: sek=575 rahmen=17728 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:46.340 [I][dmxtest:057]: TX: sek=575 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:47.287 [W][rdmtest:294]: RDMTEST: sek=576 rahmen=17762 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:47.334 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (576 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:47.334 [I][dmxtest:057]: TX: sek=576 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:48.278 [W][rdmtest:294]: RDMTEST: sek=577 rahmen=17795 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:48.452 [I][dmxtest:057]: TX: sek=577 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:49.278 [W][rdmtest:294]: RDMTEST: sek=578 rahmen=17828 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:49.370 [I][dmxtest:057]: TX: sek=578 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:50.287 [W][rdmtest:294]: RDMTEST: sek=579 rahmen=17862 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:50.340 [I][dmxtest:057]: TX: sek=579 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:51.281 [W][rdmtest:294]: RDMTEST: sek=580 rahmen=17895 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:51.339 [I][dmxtest:057]: TX: sek=580 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:52.280 [W][rdmtest:294]: RDMTEST: sek=581 rahmen=17928 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:52.443 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (581 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:52.443 [I][dmxtest:057]: TX: sek=581 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:53.280 [W][rdmtest:294]: RDMTEST: sek=582 rahmen=17962 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:55:53.367 [I][dmxtest:057]: TX: sek=582 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:55:54.283 [W][rdmtest:294]: RDMTEST: sek=583 rahmen=17995 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:54.494 [I][dmxtest:057]: TX: sek=583 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:55.289 [W][rdmtest:294]: RDMTEST: sek=584 rahmen=18023 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=28 q_aktiv=1
+2026-12-01 13:55:55.360 [I][dmxtest:057]: TX: sek=584 gesendet=28 fehler=0 pause=0 slots=512
+2026-12-01 13:55:56.302 [W][rdmtest:294]: RDMTEST: sek=585 rahmen=18023 rdm_ok=220 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:55:56.468 [I][dmxtest:057]: TX: sek=585 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:55:56.644 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1507
+2026-12-01 13:55:56.644 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:55:56.644 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:55:56.689 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-12-01 13:55:56.845 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=0 typ=ACK(0x00) dmxerr=0 groesse=0 pdl=0
+2026-12-01 13:55:56.845 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:56.845 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:55:56.845 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:56.845 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:55:56.845 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:55:56.846 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:55:56.846 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:55:57.280 [W][rdmtest:294]: RDMTEST: sek=586 rahmen=18046 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-12-01 13:55:57.459 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (586 Pruefungen, Verletzungen 0)
+2026-12-01 13:55:57.459 [I][dmxtest:057]: TX: sek=586 gesendet=23 fehler=0 pause=0 slots=512
+2026-12-01 13:55:58.281 [W][rdmtest:294]: RDMTEST: sek=587 rahmen=18079 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:58.383 [I][dmxtest:057]: TX: sek=587 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:55:59.279 [W][rdmtest:294]: RDMTEST: sek=588 rahmen=18112 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:55:59.344 [I][dmxtest:057]: TX: sek=588 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:00.298 [W][rdmtest:294]: RDMTEST: sek=589 rahmen=18146 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:00.354 [I][dmxtest:057]: TX: sek=589 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:01.279 [W][rdmtest:294]: RDMTEST: sek=590 rahmen=18179 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:01.453 [I][dmxtest:057]: TX: sek=590 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:02.280 [W][rdmtest:294]: RDMTEST: sek=591 rahmen=18212 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:02.348 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (591 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:02.348 [I][dmxtest:057]: TX: sek=591 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:03.292 [W][rdmtest:294]: RDMTEST: sek=592 rahmen=18246 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:03.363 [I][dmxtest:057]: TX: sek=592 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:04.285 [W][rdmtest:294]: RDMTEST: sek=593 rahmen=18279 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:04.424 [I][dmxtest:057]: TX: sek=593 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:05.279 [W][rdmtest:294]: RDMTEST: sek=594 rahmen=18312 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:05.450 [I][dmxtest:057]: TX: sek=594 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:06.281 [W][rdmtest:294]: RDMTEST: sek=595 rahmen=18346 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:06.364 [I][dmxtest:057]: TX: sek=595 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:07.286 [W][rdmtest:294]: RDMTEST: sek=596 rahmen=18379 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:07.368 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (596 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:07.368 [I][dmxtest:057]: TX: sek=596 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:08.280 [W][rdmtest:294]: RDMTEST: sek=597 rahmen=18412 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:08.330 [I][dmxtest:057]: TX: sek=597 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:09.280 [W][rdmtest:294]: RDMTEST: sek=598 rahmen=18446 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:09.454 [I][dmxtest:057]: TX: sek=598 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:10.281 [W][rdmtest:294]: RDMTEST: sek=599 rahmen=18479 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:10.369 [I][dmxtest:057]: TX: sek=599 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:11.314 [W][rdmtest:294]: RDMTEST: sek=600 rahmen=18512 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:11.384 [I][dmxtest:057]: TX: sek=600 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:12.284 [W][rdmtest:294]: RDMTEST: sek=601 rahmen=18546 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:12.338 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (601 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:12.338 [I][dmxtest:057]: TX: sek=601 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:13.281 [W][rdmtest:294]: RDMTEST: sek=602 rahmen=18579 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:13.334 [I][dmxtest:057]: TX: sek=602 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:14.280 [W][rdmtest:294]: RDMTEST: sek=603 rahmen=18612 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:14.326 [I][dmxtest:057]: TX: sek=603 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:15.282 [W][rdmtest:294]: RDMTEST: sek=604 rahmen=18641 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-12-01 13:56:15.346 [I][dmxtest:057]: TX: sek=604 gesendet=29 fehler=0 pause=0 slots=512
+2026-12-01 13:56:16.605 [W][rdmtest:294]: RDMTEST: sek=605 rahmen=18641 rdm_ok=227 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:56:16.941 [I][dmxtest:057]: TX: sek=605 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:56:16.941 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:56:16.941 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:56:16.941 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:56:16.941 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:56:16.941 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:16.941 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:56:16.941 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:17.539 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:56:17.539 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:17.539 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:56:17.539 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:56:17.539 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:17.539 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:56:17.539 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:56:17.539 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:56:17.678 [W][rdmtest:294]: RDMTEST: sek=606 rahmen=18664 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=23 q_aktiv=1
+2026-12-01 13:56:17.678 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (606 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:17.678 [I][dmxtest:057]: TX: sek=606 gesendet=23 fehler=0 pause=0 slots=512
+2026-12-01 13:56:18.553 [W][rdmtest:294]: RDMTEST: sek=607 rahmen=18697 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:18.692 [I][dmxtest:057]: TX: sek=607 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:19.283 [W][rdmtest:294]: RDMTEST: sek=608 rahmen=18730 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:19.380 [I][dmxtest:057]: TX: sek=608 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:20.291 [W][rdmtest:294]: RDMTEST: sek=609 rahmen=18764 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:20.342 [I][dmxtest:057]: TX: sek=609 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:21.284 [W][rdmtest:294]: RDMTEST: sek=610 rahmen=18797 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:21.335 [I][dmxtest:057]: TX: sek=610 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:22.289 [W][rdmtest:294]: RDMTEST: sek=611 rahmen=18830 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:22.446 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (611 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:22.446 [I][dmxtest:057]: TX: sek=611 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:23.285 [W][rdmtest:294]: RDMTEST: sek=612 rahmen=18864 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:23.335 [I][dmxtest:057]: TX: sek=612 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:24.286 [W][rdmtest:294]: RDMTEST: sek=613 rahmen=18897 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:24.337 [I][dmxtest:057]: TX: sek=613 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:25.282 [W][rdmtest:294]: RDMTEST: sek=614 rahmen=18930 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:25.332 [I][dmxtest:057]: TX: sek=614 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:26.282 [W][rdmtest:294]: RDMTEST: sek=615 rahmen=18964 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:26.335 [I][dmxtest:057]: TX: sek=615 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:27.283 [W][rdmtest:294]: RDMTEST: sek=616 rahmen=18997 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:27.372 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (616 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:27.372 [I][dmxtest:057]: TX: sek=616 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:28.283 [W][rdmtest:294]: RDMTEST: sek=617 rahmen=19030 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:28.351 [I][dmxtest:057]: TX: sek=617 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:29.282 [W][rdmtest:294]: RDMTEST: sek=618 rahmen=19064 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:29.339 [I][dmxtest:057]: TX: sek=618 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:30.294 [W][rdmtest:294]: RDMTEST: sek=619 rahmen=19097 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:30.356 [I][dmxtest:057]: TX: sek=619 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:31.283 [W][rdmtest:294]: RDMTEST: sek=620 rahmen=19130 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:31.357 [I][dmxtest:057]: TX: sek=620 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:32.283 [W][rdmtest:294]: RDMTEST: sek=621 rahmen=19164 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:32.379 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (621 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:32.379 [I][dmxtest:057]: TX: sek=621 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:33.295 [W][rdmtest:294]: RDMTEST: sek=622 rahmen=19197 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:33.366 [I][dmxtest:057]: TX: sek=622 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:34.289 [W][rdmtest:294]: RDMTEST: sek=623 rahmen=19230 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:34.335 [I][dmxtest:057]: TX: sek=623 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:35.283 [W][rdmtest:294]: RDMTEST: sek=624 rahmen=19259 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-12-01 13:56:35.349 [I][dmxtest:057]: TX: sek=624 gesendet=29 fehler=0 pause=0 slots=512
+2026-12-01 13:56:36.284 [W][rdmtest:294]: RDMTEST: sek=625 rahmen=19259 rdm_ok=235 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:56:36.376 [I][dmxtest:057]: TX: sek=625 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:56:36.643 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1508
+2026-12-01 13:56:36.687 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:56:36.687 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-12-01 13:56:36.746 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:56:36.746 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:36.746 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:56:36.798 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:36.798 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:56:36.798 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:36.798 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:56:36.852 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:56:36.852 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=40
+2026-12-01 13:56:36.852 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:36.852 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=40
+2026-12-01 13:56:37.290 [W][rdmtest:294]: RDMTEST: sek=626 rahmen=19281 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-12-01 13:56:37.359 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (626 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:37.359 [I][dmxtest:057]: TX: sek=626 gesendet=22 fehler=0 pause=0 slots=512
+2026-12-01 13:56:38.282 [W][rdmtest:294]: RDMTEST: sek=627 rahmen=19314 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:38.328 [I][dmxtest:057]: TX: sek=627 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:39.282 [W][rdmtest:294]: RDMTEST: sek=628 rahmen=19348 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:39.341 [I][dmxtest:057]: TX: sek=628 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:40.284 [W][rdmtest:294]: RDMTEST: sek=629 rahmen=19381 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:40.365 [I][dmxtest:057]: TX: sek=629 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:41.282 [W][rdmtest:294]: RDMTEST: sek=630 rahmen=19414 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:41.388 [I][dmxtest:057]: TX: sek=630 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:42.286 [W][rdmtest:294]: RDMTEST: sek=631 rahmen=19448 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:42.337 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (631 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:42.338 [I][dmxtest:057]: TX: sek=631 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:43.282 [W][rdmtest:294]: RDMTEST: sek=632 rahmen=19481 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:43.442 [I][dmxtest:057]: TX: sek=632 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:44.281 [W][rdmtest:294]: RDMTEST: sek=633 rahmen=19514 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:44.333 [I][dmxtest:057]: TX: sek=633 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:45.282 [W][rdmtest:294]: RDMTEST: sek=634 rahmen=19548 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:45.332 [I][dmxtest:057]: TX: sek=634 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:46.283 [W][rdmtest:294]: RDMTEST: sek=635 rahmen=19581 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:46.342 [I][dmxtest:057]: TX: sek=635 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:47.292 [W][rdmtest:294]: RDMTEST: sek=636 rahmen=19614 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:47.349 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (636 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:47.349 [I][dmxtest:057]: TX: sek=636 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:48.283 [W][rdmtest:294]: RDMTEST: sek=637 rahmen=19648 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:48.457 [I][dmxtest:057]: TX: sek=637 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:49.284 [W][rdmtest:294]: RDMTEST: sek=638 rahmen=19681 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:49.345 [I][dmxtest:057]: TX: sek=638 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:50.293 [W][rdmtest:294]: RDMTEST: sek=639 rahmen=19714 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:50.401 [I][dmxtest:057]: TX: sek=639 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:51.298 [W][rdmtest:294]: RDMTEST: sek=640 rahmen=19748 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:51.351 [I][dmxtest:057]: TX: sek=640 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:52.283 [W][rdmtest:294]: RDMTEST: sek=641 rahmen=19781 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:52.346 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (641 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:52.346 [I][dmxtest:057]: TX: sek=641 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:53.285 [W][rdmtest:294]: RDMTEST: sek=642 rahmen=19814 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:53.336 [I][dmxtest:057]: TX: sek=642 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:54.287 [W][rdmtest:294]: RDMTEST: sek=643 rahmen=19848 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:54.342 [I][dmxtest:057]: TX: sek=643 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:56:55.284 [W][rdmtest:294]: RDMTEST: sek=644 rahmen=19877 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-12-01 13:56:55.333 [I][dmxtest:057]: TX: sek=644 gesendet=29 fehler=0 pause=0 slots=512
+2026-12-01 13:56:56.289 [W][rdmtest:294]: RDMTEST: sek=645 rahmen=19877 rdm_ok=243 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:56:56.349 [I][dmxtest:057]: TX: sek=645 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:56:56.642 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:56:56.693 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:56:56.693 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=19 typ=ACK modell=0x0000 kategorie=0x0800 sw_id=0x00040100 footprint=0 persona=0/0 dmx_start=65535 subdevices=0 sensoren=0
+2026-12-01 13:56:56.858 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=0 typ=ACK(0x00) text=''
+2026-12-01 13:56:56.858 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:56.859 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=40
+2026-12-01 13:56:56.859 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:56.859 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:56:56.859 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:56.859 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:56:56.859 [W][rdmtest:103][nt14]: RDMTEST: SET_0x8001 uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:56:56.859 [W][rdmtest:237][nt14]: RDMTEST: SET_0x8001 gesendet wert=41
+2026-12-01 13:56:56.918 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:56:56.918 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:56:56.918 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:56:56.918 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:56:57.284 [W][rdmtest:294]: RDMTEST: sek=646 rahmen=19899 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-12-01 13:56:57.344 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (646 Pruefungen, Verletzungen 0)
+2026-12-01 13:56:57.344 [I][dmxtest:057]: TX: sek=646 gesendet=22 fehler=0 pause=0 slots=512
+2026-12-01 13:56:58.284 [W][rdmtest:294]: RDMTEST: sek=647 rahmen=19932 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:56:58.334 [I][dmxtest:057]: TX: sek=647 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:56:59.285 [W][rdmtest:294]: RDMTEST: sek=648 rahmen=19966 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:56:59.348 [I][dmxtest:057]: TX: sek=648 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:00.297 [W][rdmtest:294]: RDMTEST: sek=649 rahmen=19999 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:00.347 [I][dmxtest:057]: TX: sek=649 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:01.285 [W][rdmtest:294]: RDMTEST: sek=650 rahmen=20032 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:01.354 [I][dmxtest:057]: TX: sek=650 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:02.287 [W][rdmtest:294]: RDMTEST: sek=651 rahmen=20066 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:02.382 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (651 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:02.382 [I][dmxtest:057]: TX: sek=651 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:03.298 [W][rdmtest:294]: RDMTEST: sek=652 rahmen=20099 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:03.354 [I][dmxtest:057]: TX: sek=652 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:04.291 [W][rdmtest:294]: RDMTEST: sek=653 rahmen=20132 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:04.344 [I][dmxtest:057]: TX: sek=653 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:05.285 [W][rdmtest:294]: RDMTEST: sek=654 rahmen=20166 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:05.356 [I][dmxtest:057]: TX: sek=654 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:06.284 [W][rdmtest:294]: RDMTEST: sek=655 rahmen=20199 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:06.341 [I][dmxtest:057]: TX: sek=655 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:07.302 [W][rdmtest:294]: RDMTEST: sek=656 rahmen=20232 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:07.412 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (656 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:07.412 [I][dmxtest:057]: TX: sek=656 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:08.294 [W][rdmtest:294]: RDMTEST: sek=657 rahmen=20266 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:08.391 [I][dmxtest:057]: TX: sek=657 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:09.284 [W][rdmtest:294]: RDMTEST: sek=658 rahmen=20299 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:09.344 [I][dmxtest:057]: TX: sek=658 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:10.301 [W][rdmtest:294]: RDMTEST: sek=659 rahmen=20332 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:10.349 [I][dmxtest:057]: TX: sek=659 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:11.287 [W][rdmtest:294]: RDMTEST: sek=660 rahmen=20366 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:11.337 [I][dmxtest:057]: TX: sek=660 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:12.285 [W][rdmtest:294]: RDMTEST: sek=661 rahmen=20399 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:12.356 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (661 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:12.356 [I][dmxtest:057]: TX: sek=661 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:13.286 [W][rdmtest:294]: RDMTEST: sek=662 rahmen=20432 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:13.338 [I][dmxtest:057]: TX: sek=662 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:14.286 [W][rdmtest:294]: RDMTEST: sek=663 rahmen=20466 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:14.340 [I][dmxtest:057]: TX: sek=663 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:15.286 [W][rdmtest:294]: RDMTEST: sek=664 rahmen=20495 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=29 q_aktiv=1
+2026-12-01 13:57:15.350 [I][dmxtest:057]: TX: sek=664 gesendet=29 fehler=0 pause=0 slots=512
+2026-12-01 13:57:16.288 [W][rdmtest:294]: RDMTEST: sek=665 rahmen=20495 rdm_ok=252 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:57:16.337 [I][dmxtest:057]: TX: sek=665 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:57:16.646 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:57:16.796 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:57:16.796 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:57:16.796 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:57:16.796 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:16.796 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:57:16.796 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:16.796 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:57:16.796 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:16.872 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:57:16.872 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:57:16.872 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:16.872 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:57:17.299 [W][rdmtest:294]: RDMTEST: sek=666 rahmen=20517 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-12-01 13:57:17.357 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (666 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:17.357 [I][dmxtest:057]: TX: sek=666 gesendet=22 fehler=0 pause=0 slots=512
+2026-12-01 13:57:18.287 [W][rdmtest:294]: RDMTEST: sek=667 rahmen=20550 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:18.353 [I][dmxtest:057]: TX: sek=667 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:19.287 [W][rdmtest:294]: RDMTEST: sek=668 rahmen=20583 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:19.459 [I][dmxtest:057]: TX: sek=668 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:20.296 [W][rdmtest:294]: RDMTEST: sek=669 rahmen=20617 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:20.341 [I][dmxtest:057]: TX: sek=669 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:21.289 [W][rdmtest:294]: RDMTEST: sek=670 rahmen=20650 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:21.339 [I][dmxtest:057]: TX: sek=670 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:22.284 [W][rdmtest:294]: RDMTEST: sek=671 rahmen=20683 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:22.455 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (671 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:22.455 [I][dmxtest:057]: TX: sek=671 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:23.288 [W][rdmtest:294]: RDMTEST: sek=672 rahmen=20717 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:23.350 [I][dmxtest:057]: TX: sek=672 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:24.290 [W][rdmtest:294]: RDMTEST: sek=673 rahmen=20750 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:24.361 [I][dmxtest:057]: TX: sek=673 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:25.284 [W][rdmtest:294]: RDMTEST: sek=674 rahmen=20783 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:25.423 [I][dmxtest:057]: TX: sek=674 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:26.284 [W][rdmtest:294]: RDMTEST: sek=675 rahmen=20817 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:26.349 [I][dmxtest:057]: TX: sek=675 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:27.284 [W][rdmtest:294]: RDMTEST: sek=676 rahmen=20850 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:27.377 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (676 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:27.377 [I][dmxtest:057]: TX: sek=676 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:28.287 [W][rdmtest:294]: RDMTEST: sek=677 rahmen=20883 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:28.394 [I][dmxtest:057]: TX: sek=677 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:29.287 [W][rdmtest:294]: RDMTEST: sek=678 rahmen=20917 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:29.346 [I][dmxtest:057]: TX: sek=678 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:30.284 [W][rdmtest:294]: RDMTEST: sek=679 rahmen=20950 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:30.340 [I][dmxtest:057]: TX: sek=679 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:31.288 [W][rdmtest:294]: RDMTEST: sek=680 rahmen=20983 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:31.358 [I][dmxtest:057]: TX: sek=680 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:32.285 [W][rdmtest:294]: RDMTEST: sek=681 rahmen=21017 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:32.356 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (681 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:32.356 [I][dmxtest:057]: TX: sek=681 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:33.301 [W][rdmtest:294]: RDMTEST: sek=682 rahmen=21050 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:33.356 [I][dmxtest:057]: TX: sek=682 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:34.295 [W][rdmtest:294]: RDMTEST: sek=683 rahmen=21083 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:34.432 [I][dmxtest:057]: TX: sek=683 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:35.290 [W][rdmtest:294]: RDMTEST: sek=684 rahmen=21113 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=30 q_aktiv=1
+2026-12-01 13:57:35.355 [I][dmxtest:057]: TX: sek=684 gesendet=29 fehler=0 pause=0 slots=512
+2026-12-01 13:57:36.292 [W][rdmtest:294]: RDMTEST: sek=685 rahmen=21113 rdm_ok=259 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=0 q_aktiv=1
+2026-12-01 13:57:36.344 [I][dmxtest:057]: TX: sek=685 gesendet=0 fehler=0 pause=0 slots=512
+2026-12-01 13:57:36.653 [W][rdmtest:202][nt14]: RDMTEST: DISCOVERY gefunden=1 dauer_ms=1492
+2026-12-01 13:57:36.813 [W][rdmtest:206][nt14]: RDMTEST: UID 0 <uid>
+2026-12-01 13:57:36.813 [W][rdmtest:140][nt14]: RDMTEST: DEVICE_INFO uid=<uid> ret=0 typ=ACK modell=0x0000 kategorie=0x0000 sw_id=0x00000000 footprint=0 persona=0/0 dmx_start=0 subdevices=0 sensoren=0
+2026-12-01 13:57:36.813 [W][rdmtest:158][nt14]: RDMTEST: SW_LABEL uid=<uid> ret=17 typ=ACK(0x00) text='4.1.0 Dec  1 2026'
+2026-12-01 13:57:36.813 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:36.813 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001 wert=41
+2026-12-01 13:57:36.813 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8002 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:36.813 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8002 wert=60
+2026-12-01 13:57:36.813 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8003 uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:36.865 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8003 wert=30
+2026-12-01 13:57:36.865 [W][rdmtest:232][nt14]: RDMTEST: SET_0x8001 uid=<uid> uebersprungen (Kategorie 0x0000, nur 0x0800 erlaubt)
+2026-12-01 13:57:36.865 [W][rdmtest:103][nt14]: RDMTEST: GET_0x8001_nach_SET uid=<uid> ret=2 typ=ACK(0x00) dmxerr=0 groesse=28 pdl=2
+2026-12-01 13:57:36.865 [W][rdmtest:171][nt14]: RDMTEST: GET_0x8001_nach_SET wert=41
+2026-12-01 13:57:36.865 [W][rdmtest:244][nt14]: RDMTEST: QUEUED_MESSAGE wird gesendet (Status-Typ 0x02) an <uid> - Responder koennte abstuerzen (esp_dmx#229)
+2026-12-01 13:57:36.993 [W][rdmtest:103][nt14]: RDMTEST: GET_QUEUED_MESSAGE uid=<uid> ret=1 typ=ACK(0x00) dmxerr=0 groesse=26 pdl=0
+2026-12-01 13:57:37.296 [W][rdmtest:294]: RDMTEST: sek=686 rahmen=21135 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=22 q_aktiv=1
+2026-12-01 13:57:37.349 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (686 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:37.349 [I][dmxtest:057]: TX: sek=686 gesendet=22 fehler=0 pause=0 slots=512
+2026-12-01 13:57:38.287 [W][rdmtest:294]: RDMTEST: sek=687 rahmen=21168 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:38.345 [I][dmxtest:057]: TX: sek=687 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:39.286 [W][rdmtest:294]: RDMTEST: sek=688 rahmen=21201 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:39.454 [I][dmxtest:057]: TX: sek=688 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:40.285 [W][rdmtest:294]: RDMTEST: sek=689 rahmen=21235 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:40.339 [I][dmxtest:057]: TX: sek=689 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:41.288 [W][rdmtest:294]: RDMTEST: sek=690 rahmen=21268 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:41.342 [I][dmxtest:057]: TX: sek=690 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:42.285 [W][rdmtest:294]: RDMTEST: sek=691 rahmen=21301 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:42.342 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (691 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:42.342 [I][dmxtest:057]: TX: sek=691 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:43.285 [W][rdmtest:294]: RDMTEST: sek=692 rahmen=21335 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:43.343 [I][dmxtest:057]: TX: sek=692 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:44.288 [W][rdmtest:294]: RDMTEST: sek=693 rahmen=21368 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:44.370 [I][dmxtest:057]: TX: sek=693 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:45.289 [W][rdmtest:294]: RDMTEST: sek=694 rahmen=21401 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:45.337 [I][dmxtest:057]: TX: sek=694 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:46.285 [W][rdmtest:294]: RDMTEST: sek=695 rahmen=21435 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:46.333 [I][dmxtest:057]: TX: sek=695 gesendet=34 fehler=0 pause=0 slots=512
+2026-12-01 13:57:47.299 [W][rdmtest:294]: RDMTEST: sek=696 rahmen=21468 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:47.347 [I][dmxtest:054]: NEBELWACHE: ok, Kanaele 1-13 sind 0 (696 Pruefungen, Verletzungen 0)
+2026-12-01 13:57:47.347 [I][dmxtest:057]: TX: sek=696 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:48.285 [W][rdmtest:294]: RDMTEST: sek=697 rahmen=21501 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=33 q_aktiv=1
+2026-12-01 13:57:48.461 [I][dmxtest:057]: TX: sek=697 gesendet=33 fehler=0 pause=0 slots=512
+2026-12-01 13:57:49.290 [W][rdmtest:294]: RDMTEST: sek=698 rahmen=21535 rdm_ok=267 rdm_fehler=3 uids=1 nack=0 rahmen_je_s=34 q_aktiv=1
+2026-12-01 13:57:49.383 [I][dmxtest:057]: TX: sek=698 gesendet=34 fehler=0 pause=0 slots=512

@@ -1,0 +1,6 @@
+===== Stufe t10: Sender t10tx auf Platine 1, Empfaenger t10rx auf Platine 2, 100 s, Start 2026-12-01 14:50:43 =====
+Platine 2 (freier ESP32): ir-rf-su-t10rx laeuft schon (uebersetzt 2026-12-01 13:37:45 +0100)
+Platine 1 (Modul des Nebel-Controllers): ir-rf-nt7tx-s25 (uebersetzt 2026-11-30 13:46:35 +0100)  <-  t10tx.ota.bin (785136 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-su-t10tx | ESPHome 2026.12.0-dev | uebersetzt 2026-12-01 14:23:08 +0100
+Stufe t10: 18 Pruefungen, davon bestanden 17, nicht bestanden 0, ohne Daten 1 | NEBELWACHE VERLETZT: 0

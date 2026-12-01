@@ -1,0 +1,31 @@
+===== Stufe t8: Sender t8tx auf Platine 1, Empfaenger t8rx auf Platine 2, 170 s, Start 2026-12-01 14:43:31 =====
+Platine 2 (freier ESP32): ir-rf-dmx-test12rx (uebersetzt 2026-11-28 16:40:54 +0100)  <-  t8rx.ota.bin (782928 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-su-t8rx | ESPHome 2026.12.0-dev | uebersetzt 2026-12-01 14:30:25 +0100
+Platine 1 (Modul des Nebel-Controllers): ir-rf-su-t9tx (uebersetzt 2026-12-01 14:33:46 +0100)  <-  nt8tx_2026-11-30.ota.bin (776928 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-nt8tx | ESPHome 2026.12.0-dev | uebersetzt 2026-11-30 13:54:30 +0100
+Empfaenger laeuft, schreibe 170 s mit (bis etwa 14:47:07) ...
+Mitschnitt fertig 14:47:08 | Zeilen Empfaenger 342, Sender 380 | Abrisse der Verbindung: Empfaenger 0, Sender 0
+----- Auswertung t8: Sender ir-rf-nt8tx, Empfaenger ir-rf-su-t8rx, 376 Zeilen Empfaenger, 416 Zeilen Sender -----
+NEBELWACHE: keine Verletzung (36 "ok"-Meldungen im Mitschnitt, je 5. Pruefung); Kanal 1-13 blieben im Sendepuffer 0.
+Sender: 7 PHASE-Zeilen | Empfaenger: 182 T8-Zeilen
+   vor der Pause: letzter Wert K30 77, K31 20
+   Timeout-Wert: -1
+   Pause ab 2026-12-01 14:44:23.481: K30 wird NaN/-1 nach 5.3 s | Ende der Pause: K30 -1, K31 -1 (-2 = NaN)
+   Warnzeilen "No DMX input": 2 (erste nach 5.1 s) | "DMX input restored": 0 (nach None s ab Wiederbeginn)
+      2026-12-01 14:44:28.589 [W][dmx:220]: DMX input timeout
+      2026-12-01 14:45:48.517 [W][dmx:220]: DMX input timeout
+   nach der Pause: K30 wieder 77 nach 0.3 s | letzter Wert K30 77 | Proben je s K30 13.3
+Empfaenger: Warnungen / Fehler im Protokoll: 6
+       2x ][dmx:N]: DMX input timeout
+       1x ][app:N]: Set flash_chip: generic under espN > framework > advanced to save IRAM
+       1x ][app:N]: Chip rev >= N.N detected. Set minimum_chip_revision: "N.N" under espN > framework > advanced to reduce binary size
+       1x ][app:N]: Bootloader supports SRAMN as IRAM (+NKB). Set sramN_as_iram: true under espN > framework > advanced
+       1x ][dmx:N]: Ignoring invalid DMX packet size (N bytes)
+Sender: Warnungen / Fehler im Protokoll: 3
+       1x ][app:N]: Set flash_chip: generic under espN > framework > advanced to save IRAM
+       1x ][app:N]: Chip rev >= N.N detected. Set minimum_chip_revision: "N.N" under espN > framework > advanced to reduce binary size
+       1x ][app:N]: Bootloader supports SRAMN as IRAM (+NKB). Set sramN_as_iram: true under espN > framework > advanced
+Hinweis: der Ereignisstrom des Webservers kann unter Last Zeilen auslassen; gezaehlte Protokollzeilen sind Mindestwerte, die Zaehler IN den Zeilen sind vollstaendig.
+===== Stufe t8 fertig 14:47:08 =====

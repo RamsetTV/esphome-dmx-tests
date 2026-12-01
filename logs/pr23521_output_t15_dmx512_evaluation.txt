@@ -1,0 +1,15 @@
+=== T15 Auswertung, Variante dmx512: 1421 Sender-Schritte, 1374 Abbilder (SNAP), 3159 Ereigniszeilen am Empfaenger ===
+Empfaenger: Summe der Kanaele 1-13 im Empfang, groesster Wert: 0
+Zuordnung: 1370 Schritte mit Abbild, 51 Schritte ohne Abbild (nach dem ersten Treffer), 0 Schritte vor dem ersten Treffer, 4 Abbilder ohne Schritt
+vollstaendig ausgewertete Zyklen (>= 294 von 296 Schritten): 0 []
+--- Ausgaenge Kanal 30..42: 17810 Werte verglichen (Modell: (uint16)(state*65535) >> 8), Abweichungen: 0 ---
+Sweep Kanal 30: 256 von 256 verschiedenen Byte-Werten gesehen
+--- Rahmen je Sekunde am Empfaenger (197 Sekunden gewertet) ---
+   uebrige Phasen  : Median 13.0 | kleinster 9 | groesster 16 | Sekunden < 80 % des Medians 7
+   alle            : Median 13.0 | kleinster 9 | groesster 16 | Sekunden < 80 % des Medians 7
+   Luecken > 50 ms zwischen Rahmen: 2531, groesste Luecke 322 ms
+Schleifenabstand Empfaenger: mittlerer Abstand 17.24 ms, groesster 22.1 ms
+HINWEIS: 51 Schritte ohne Abbild (Marker nicht gesehen: Rahmenverlust oder Empfaenger zu langsam)
+FEHLER: 51 Schritte ohne Abbild (> 2 %)
+FEHLER: weniger als 2 vollstaendige Zyklen (0)
+VERDIKT T15 dmx512 (Vergleichsmessung): FEHLER: 51 Schritte ohne Abbild (> 2 %); weniger als 2 vollstaendige Zyklen (0) | Abweichungen vom Modell (uint16 >> 8): 0 von 17810 | Rahmen/s Median 13 | vollstaendige Zyklen 0

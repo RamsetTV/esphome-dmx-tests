@@ -1,0 +1,3 @@
+Platine 2 (freier ESP32): ir-rf-su-t10rx (uebersetzt 2026-12-01 13:37:45 +0100)  <-  ir-rf-dmx-test12rx_2026-11-28.ota.bin (1186560 Bytes)
+   Antwort: Update Successful!
+   laeuft: ir-rf-dmx-test12rx | ESPHome 2026.11.1 | uebersetzt 2026-11-28 16:40:54 +0100

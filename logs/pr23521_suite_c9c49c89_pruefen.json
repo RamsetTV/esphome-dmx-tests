@@ -1,0 +1,249 @@
+{
+ "config": {
+  "V1": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.7
+  },
+  "V2": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.6
+  },
+  "V3": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.6
+  },
+  "V4": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.6
+  },
+  "V5": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.7
+  },
+  "V6": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.7
+  },
+  "V6b": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.6
+  },
+  "V6c": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.5
+  },
+  "V6d": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.5
+  },
+  "V7": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.5
+  },
+  "V8": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.4
+  },
+  "V9": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.3
+  },
+  "V9b": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.4
+  },
+  "V10": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.4
+  },
+  "V11": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.3
+  },
+  "V12": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.3
+  },
+  "M1": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.4
+  },
+  "M2": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.8
+  },
+  "M3": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.9
+  },
+  "M4": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.9
+  },
+  "M5": {
+   "erwartet": "fehler",
+   "ist": "fehler",
+   "code": 2,
+   "meldung_ok": true,
+   "traceback": false,
+   "ok": true,
+   "s": 0.3
+  }
+ },
+ "compile": {
+  "K1": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "ok": true,
+   "s": 85,
+   "fehlerzeile": "  fatal error: bits/c++config.h: No such file or directory",
+   "beschreibung": "esp32-s3, esp-idf, RX + sensor"
+  },
+  "K2": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "ok": true,
+   "s": 82,
+   "fehlerzeile": "  fatal error: bits/c++config.h: No such file or directory",
+   "beschreibung": "esp32-c3, esp-idf, RX, uart 1"
+  },
+  "K3": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "ok": true,
+   "s": 116,
+   "fehlerzeile": "  fatal error: bits/c++config.h: No such file or directory",
+   "beschreibung": "esp32dev arduino, RX"
+  },
+  "K4": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "ok": true,
+   "s": 120,
+   "fehlerzeile": "  fatal error: bits/c++config.h: No such file or directory",
+   "beschreibung": "esp32dev arduino, TX light + number"
+  },
+  "K5": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "ok": true,
+   "s": 86,
+   "fehlerzeile": "  fatal error: bits/c++config.h: No such file or directory",
+   "beschreibung": "esp32dev esp-idf, zwei Hubs (uart 1 / 2)"
+  },
+  "K6": {
+   "erwartet": "ok",
+   "ist": "ok",
+   "code": 0,
+   "ok": true,
+   "s": 87,
+   "fehlerzeile": "  fatal error: bits/c++config.h: No such file or directory",
+   "beschreibung": "esp32dev esp-idf, TX mit 3 Lichtern (dimmer / rgb / rgbw)"
+  }
+ }
+}

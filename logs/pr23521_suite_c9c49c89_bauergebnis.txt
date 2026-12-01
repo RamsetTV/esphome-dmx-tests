@@ -1,0 +1,9 @@
+13:37:43 t1tx: ERFOLG | 195 s | 799616 Bytes | Versuche 1
+13:40:25 t10rx: ERFOLG | 162 s | 788480 Bytes | Versuche 1
+14:24:54 t10tx: ERFOLG | 106 s | 785136 Bytes | Versuche 1
+14:26:45 t13rx: ERFOLG | 112 s | 788480 Bytes | Versuche 1
+14:28:32 t13tx: ERFOLG | 107 s | 785136 Bytes | Versuche 1
+14:30:24 t2tx: ERFOLG | 112 s | 799152 Bytes | Versuche 1
+14:32:05 t8rx: ERFOLG | 100 s | 782928 Bytes | Versuche 1
+14:33:45 t8rxaus: ERFOLG | 100 s | 782944 Bytes | Versuche 1
+14:35:24 t9tx: ERFOLG | 99 s | 776752 Bytes | Versuche 1
