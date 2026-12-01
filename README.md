@@ -112,6 +112,16 @@ The logs are `logs/rdm23522_fix229_run1_*` and `logs/rdm23522_fix229_run2_*` wit
 - The longest capture lasted 200 s. There was no long-term run.
 - The comments in the new test files of this section are in German, unlike the comments in the files above.
 
+### Where the results of 2026-12-01 were submitted
+
+- Comment in #23521 with the split proposal, the output platform and the test of `c9c49c89`: https://github.com/esphome/esphome/pull/23521#issuecomment-7314006604
+- Comment in #23522 with the cause of the crash on `GET QUEUED_MESSAGE` and the fix: https://github.com/esphome/esphome/pull/23522#issuecomment-7314544069
+- Output platform as a pull request into the branch `dmx-core` of the author: https://github.com/KoenBreeman/ESPHome_fork/pull/1
+- Documentation of the output platform as a pull request into the docs branch of the author: https://github.com/KoenBreeman/ESPHome_doc_fork/pull/1
+- `esp_dmx` fix as a pull request into the fork of the author that the component uses: https://github.com/KoenBreeman/esp_dmx/pull/2
+
+The author decides whether he takes any of it. As of 2026-12-01 none of these pull requests has been reviewed.
+
 ## RDM test of pull request #23522 (2026-11-30)
 
 Pull request [#23522](https://github.com/esphome/esphome/pull/23522) adds RDM to the component `dmx`. At the time of the test it was a draft. I tested it on hardware with an RDM controller of my own on one board and the component as an RDM responder on the other board.
