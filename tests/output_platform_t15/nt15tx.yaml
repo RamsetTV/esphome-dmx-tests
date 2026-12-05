@@ -1,7 +1,7 @@
 # =====================================================================
 #  T15 | Sender fuer die Ausgabe-Plattform `output: platform: dmx` (Antrag #23521, Kopf c9c49c89 + neue Plattform aus Zweig dmx-output)
-#  Platine 1 = Sender, Platine 2 = Empfaenger nt15rx. NUR die beiden Platinen am DMX-Kabel, KEINE Nebelmaschine.
-#  Beschreibt NUR Kanaele ab 30 (13 Ausgaenge 30..42 = Nachbildung des Nebel-Controllers, Lichter 43..51, Marker 52/53).
+#  Platine 1 = Sender, Platine 2 = Empfaenger nt15rx. NUR die beiden Platinen am DMX-Kabel, KEIN weiteres Geraet.
+#  Beschreibt NUR Kanaele ab 30 (13 Ausgaenge 30..42 = Nachbildung eines vorhandenen Controllers, Lichter 43..51, Marker 52/53).
 #  nt_nebelwache() prueft jede Sekunde, dass Kanal 1-13 im Sendepuffer 0 sind (setzt sie sonst auf 0, Zeile "NEBELWACHE VERLETZT").
 # =====================================================================
 esphome:
@@ -61,7 +61,7 @@ dmx:
   rts_pin: 4
 
 output:
-  # Kanal 30: Nebeldichte
+  # Kanal 30: Ausgang 1
   - platform: dmx
     id: o_fog_t15
     dmx_id: dmx_bus

@@ -1,6 +1,6 @@
 // Zusatz fuer T7 / T8 (30.11., neuer Kopf 95ed3eb7): eigener Sender mit fester Rahmenlaenge und Pausen, Empfaengerzaehler je Sensor.
 // Die Komponente `dmx` (mode tx, OHNE Licht / Zahl) installiert nur den Treiber; gesendet wird hier direkt mit der Bibliothek esp_dmx.
-// NEBELMASCHINE: der eigene Puffer schreibt NIE auf Kanal 1-13: vor jedem Schreiben werden sie auf 0 gesetzt, einmal je Sekunde wird geprueft.
+// GESPERRTER BEREICH: der eigene Puffer schreibt NIE auf Kanal 1-13: vor jedem Schreiben werden sie auf 0 gesetzt, einmal je Sekunde wird geprueft.
 #pragma once
 #include "dmx_nachtest.h"
 #include <cstring>
@@ -28,7 +28,7 @@ static inline void nt_eigen_loop(int port, int nslots, uint32_t periode_ms) {
   const uint32_t jetzt = esphome::millis();
   if (jetzt - nt_eig.letzter_ms < periode_ms) return;
   if (!dmx_wait_sent((dmx_port_t) port, 0)) return;
-  memset(nt_eig.buf + 1, 0, 13);   // Kanal 1-13 (Nebelmaschine) immer 0
+  memset(nt_eig.buf + 1, 0, 13);   // Kanal 1-13 (gesperrter Bereich) immer 0
   nt_eig.buf[0] = 0;
   const size_t n = (size_t) nslots + 1;
   dmx_write((dmx_port_t) port, nt_eig.buf, n);

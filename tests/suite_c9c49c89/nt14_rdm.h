@@ -4,7 +4,7 @@
 //   - alle 30 ms ein DMX-Rahmen (513 Bytes = Startcode + 512 Kanaele, dauert ~23 ms), dazwischen genau EIN RDM-Schritt je Durchlauf
 //   - Entdeckung alle 20 s, danach je gefundener fremder UID: DEVICE_INFO, SOFTWARE_VERSION_LABEL, GET 0x8001/2/3, SET 0x8001 (40/41), GET 0x8001
 //   - GET QUEUED_MESSAGE (0x0020, Status-Typ 0x02) erst nach 90 s Laufzeit, danach alle 30 s (abschaltbar ueber den Schalter)
-// NEBELMASCHINE: Kanal 1-13 immer 0 (Puffer nt_eig.buf, vor JEDEM Rahmen genullt, Nebelwache 1x je Sekunde).
+// GESPERRTER BEREICH: Kanal 1-13 immer 0 (Puffer nt_eig.buf, vor JEDEM Rahmen genullt, Nebelwache 1x je Sekunde).
 // SICHERHEIT: alle Anfragen laufen durch nt14_anfrage(); dort wird alles verworfen ausser GET beliebiger PIDs und SET 0x8001 (2 Byte)
 // an eine UNICAST-UID (nie Broadcast). Discovery-Befehle kommen nur aus der Bibliothek (DISC_UNIQUE_BRANCH / MUTE / UN_MUTE).
 #pragma once
@@ -111,7 +111,7 @@ static void nt14_rahmen_senden() {
     nt_eig.fehler++;
     return;
   }
-  memset(nt_eig.buf + 1, 0, 13);  // Kanal 1-13 (Nebelmaschine) immer 0
+  memset(nt_eig.buf + 1, 0, 13);  // Kanal 1-13 (gesperrter Bereich) immer 0
   nt_eig.buf[0] = 0;
   nt_eig.buf[30] = 77;
   nt_eig.buf[60] = 120;

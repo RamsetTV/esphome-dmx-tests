@@ -21,7 +21,7 @@
 #include "esphome/components/fan/fan.h"
 #endif
 
-static const int T15_N = 13;   // Ausgaenge Kanal 30..42 (Nachbildung der 13 Kanaele der Nebelmaschine)
+static const int T15_N = 13;   // Ausgaenge Kanal 30..42 (Nachbildung eines Geraets mit 13 Kanaelen)
 
 struct T15Ctx {
   esphome::output::FloatOutput *out[T15_N] = {nullptr};

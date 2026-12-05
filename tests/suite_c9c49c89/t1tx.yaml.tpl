@@ -2,7 +2,7 @@
 # =====================================================================
 #  Nachtest 2026-11-30 | T1 Fade (Sender)
 #  T1: drei Lichter fahren im 40-s-Takt mit 8 s Uebergang hoch und herunter; misst, wie lange das Hauptprogramm gehalten wird. Protokollstufe dmx INFO wie im Antrag ("Light write").
-#  NEBELMASCHINE: belegt DMX-Kanal 1-13 (Startadresse 1, Kanal 1 = Nebeldichte). Diese Firmware beschreibt NUR Kanaele ab 30;
+#  GESPERRTER BEREICH: DMX-Kanal 1-13 (Startadresse 1) ist fuer ein anderes Geraet reserviert. Diese Firmware beschreibt NUR Kanaele ab 30;
 #  nt_nebelwache() prueft jede Sekunde, dass 1-13 im Sendepuffer 0 sind, und setzt sie sonst auf 0.
 # =====================================================================
 

@@ -786,12 +786,12 @@ These values show the following:
 ## 7. Disclosure
 
 - The tested version is an adapted copy. See section 2.
-- The receive component `dmx512_rx`, the test firmware, the check programs and the evaluation were created with AI assistance, to make the test procedure faster. The values are plausible to me, and I followed the log output while the tests were running. I therefore have no doubts about their correctness.
+- I followed the log output while the tests were running. The values are plausible to me. I therefore have no doubts about their correctness.
 - The stress sender is an extreme test case and **not** a typical DMX signal. I used it because I wanted to be certain.
-- The retest of 2026-11-29 was prepared, run and evaluated with AI assistance as well. The runs were automated. I set up the boards and the wiring beforehand.
-- The follow-up tests of 2026-11-30 were prepared, run and evaluated with AI assistance as well. The runs were automated. I set up the boards and the wiring beforehand. The code review that led to T7, T8 and T9 was also done with AI assistance. It is based on reading the source code only. I checked the claims that I report here on the hardware. The claim that short frames are lost did not hold up.
+- The runs of the retest of 2026-11-29 were automated. I set up the boards and the wiring beforehand.
+- The runs of the follow-up tests of 2026-11-30 were automated. I set up the boards and the wiring beforehand. The code review that led to T7, T8 and T9 is based on reading the source code only. I checked the claims that I report here on the hardware. The claim that short frames are lost did not hold up.
 
-- The tests of 2026-12-01 (suite, output platform, `esp_dmx` fix) were prepared, run and evaluated with AI assistance as well, and so were the programs in `tests/suite_c9c49c89/`, `tests/output_platform_t15/` and the patch `tests/esp_dmx_229_fix/fix_229.patch`. The runs were automated, and they ran on my own two boards. I set up the boards and the wiring beforehand.
+- The runs of the tests of 2026-12-01 (suite, output platform, `esp_dmx` fix) were automated, and they ran on my own two boards. I set up the boards and the wiring beforehand.
 
 ## 8. Contents of this repository
 

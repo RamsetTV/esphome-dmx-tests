@@ -1,8 +1,8 @@
 # =====================================================================
-#  T15 | Sender-Vergleich mit der Komponente andyboeh/esphome-dmx512 (die Komponente des Nebel-Controllers), Einstellungen wie im Controller:
+#  T15 | Sender-Vergleich mit der Komponente andyboeh/esphome-dmx512 (die Komponente des nachgebildeten Controllers), Einstellungen wie im Controller:
 #  dmx512: uart_num 1, enable_pin GPIO4, tx_pin GPIO17, periodic_update true, update_interval 30.
 #  Dieselben 13 Ausgaenge auf Kanal 30..42 (gleiche min_power / max_power / inverted / zero_means_zero wie nt15tx) und dieselben Marker 52/53,
-#  derselbe Schrittablauf (t15_tx.h), aber OHNE Lichter und Luefter (die Komponente hat keine). Keine Nebelmaschine an der Leitung.
+#  derselbe Schrittablauf (t15_tx.h), aber OHNE Lichter und Luefter (die Komponente hat keine). Kein weiteres Geraet an der Leitung.
 #  SICHERHEIT: die Komponente hat keinen Lesezugriff auf ihren Sendepuffer (device_values_ ist protected), nt_nebelwache() ist hier nicht moeglich.
 #  Kanal >= 30 ist aber festgelegt: (1) alle Ausgaenge dieser Datei haben channel >= 30 (t15.py prueft das vor jedem Aufspielen, Abbruch sonst),
 #  (2) es gibt keinen anderen Weg in den Puffer (write_channel wird nur von den Ausgaengen gerufen), (3) der Puffer beginnt mit 0,
@@ -72,7 +72,7 @@ dmx512:
   update_interval: 30
 
 output:
-  # Kanal 30: Nebeldichte
+  # Kanal 30: Ausgang 1
   - platform: dmx512
     id: o_fog_t15
     universe: dmx

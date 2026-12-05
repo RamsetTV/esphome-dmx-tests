@@ -3,7 +3,7 @@
 // nt_loop_probe():  wird aus on_loop jeden Durchlauf des Hauptprogramms einmal gerufen und misst den Abstand zwischen zwei
 //                   Aufrufen (= Dauer eines ganzen Durchlaufs einschliesslich aller Komponenten und der Ruhepause).
 //                   Einmal je Sekunde eine Zeile "[dmxtest] LOOP: ...". ESPHome selbst warnt erst ab 50 ms.
-// nt_nebelwache():  prueft, dass die DMX-Kanaele 1 bis 13 (Nebelmaschine, Startadresse 1) im Sendepuffer 0 sind.
+// nt_nebelwache():  prueft, dass die DMX-Kanaele 1 bis 13 (gesperrter Bereich, Startadresse 1) im Sendepuffer 0 sind.
 //                   Sonst wird eine Fehlerzeile geschrieben UND der Puffer dort auf 0 gesetzt.
 #pragma once
 #include <cstdint>
@@ -53,7 +53,7 @@ static inline void nt_loop_probe() {
   }
 }
 
-// Nebelmaschine: Kanaele 1-13 muessen im Sendepuffer 0 bleiben. Aufruf alle 1 s; Ausgabe "ok" nur alle 5 Pruefungen.
+// Gesperrter Bereich: Kanaele 1-13 muessen im Sendepuffer 0 bleiben. Aufruf alle 1 s; Ausgabe "ok" nur alle 5 Pruefungen.
 static inline void nt_nebelwache(esphome::dmx::DMXComponent *d) {
   NtLoopProbe &p = nt_probe;
   unsigned summe = 0;

@@ -2,7 +2,7 @@
 # =====================================================================
 #  Nachtest 2026-11-30 | T2 tx_interval (Sender)
 #  T2: tx_interval 1s. 60-s-Takt: 8 s Fade hoch (6 s), ruhig, 8 s Fade herunter, ruhig. Der Empfaenger zaehlt Rahmen je Sekunde je Phase.
-#  NEBELMASCHINE: belegt DMX-Kanal 1-13 (Startadresse 1, Kanal 1 = Nebeldichte). Diese Firmware beschreibt NUR Kanaele ab 30;
+#  GESPERRTER BEREICH: DMX-Kanal 1-13 (Startadresse 1) ist fuer ein anderes Geraet reserviert. Diese Firmware beschreibt NUR Kanaele ab 30;
 #  nt_nebelwache() prueft jede Sekunde, dass 1-13 im Sendepuffer 0 sind, und setzt sie sonst auf 0.
 # =====================================================================
 

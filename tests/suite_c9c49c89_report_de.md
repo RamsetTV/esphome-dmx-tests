@@ -16,7 +16,7 @@ Kopf-Angaben: esp_dmx bec2584e4b17770d48a11e7fca9d17d3baa90424, RDM-Option False
 | t13a | Empfaenger auf UART2 sieht N30/N60 vom UART1-Sender | 2 von 2 Pruefungen bestanden, 0 nicht, 0 ohne Daten | BESTANDEN |
 | t13b | Sender auf UART2 erreicht Empfaenger auf UART1 | 4 von 4 Pruefungen bestanden, 0 nicht, 0 ohne Daten | BESTANDEN |
 | Sicherheit | Nebelwache | Kanal 1-13 blieben in allen Stufen 0 | 0 Verletzungen in 10 Sender-Protokollen | BESTANDEN |
-| Sicherheit | Rueckweg | Nebel-Controller wiederhergestellt, Stand gleich dem gesicherten | ende ausgefuehrt: True, Abweichungen: 0, Fehler: keine | BESTANDEN |
+| Sicherheit | Rueckweg | Controller wiederhergestellt, Stand gleich dem gesicherten | ende ausgefuehrt: True, Abweichungen: 0, Fehler: keine | BESTANDEN |
 | Pruefen | Konfig-Matrix | alle 21 Faelle wie erwartet | 21 von 21 wie erwartet | BESTANDEN |
 | Pruefen | Compile-Matrix | alle 6 Faelle wie erwartet | 6 von 6 wie erwartet | BESTANDEN |
 | Bauen | alle Pruef-Firmware baut | 9 ERFOLG, 0 FEHLER | BESTANDEN |

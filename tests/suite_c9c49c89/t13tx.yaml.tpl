@@ -1,5 +1,5 @@
 # Suite-Vorlage t13tx | Kopf {{SHA8}} | abgeleitet von nachtest_2026-11-30\nt13tx_u2.yaml (Platzhalter: NAME, SHA8, KOMPONENTE, TIMEOUT)
-# NEBELMASCHINE: Kanal 1-13 werden nie beschrieben (nur 30/60), nt_nebelwache prueft es jede Sekunde.
+# GESPERRTER BEREICH: Kanal 1-13 werden nie beschrieben (nur 30/60), nt_nebelwache prueft es jede Sekunde.
 esphome:
   name: {{NAME}}
   friendly_name: T10 Sender Zahl
